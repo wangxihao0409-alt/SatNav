@@ -63,6 +63,9 @@ if __name__=="__main__":
     p=argparse.ArgumentParser()
     p.add_argument("--goal",default=DEFAULT)
     modes=p.add_mutually_exclusive_group()
+    modes.add_argument("--desk",action="store_true",help="Build an offline review page")
+    p.add_argument("--papers",type=Path,help="Run directory containing ranked.json")
+    p.add_argument("--claims",type=Path,help="Run directory containing patent-audit.json")
     modes.add_argument("--semantic",type=Path,help="Locally rerank a saved online search")
     p.add_argument("--download-model",action="store_true",help="Download fixed MiniLM files if missing")
     p.add_argument("--focus",help="Extra English research question for semantic ranking")
@@ -79,7 +82,15 @@ if __name__=="__main__":
         p.error("--patent-query requires --patents")
     if (args.download_model or args.focus) and not args.semantic:
         p.error("--download-model and --focus require --semantic")
-    if args.semantic:
+    if (args.papers or args.claims) and not args.desk:
+        p.error("--papers and --claims require --desk")
+    if args.desk:
+        if __package__:
+            from . import desk
+        else:
+            import desk
+        desk.run(args.out,args.papers or desk.PAPERS,args.claims or desk.PATENTS)
+    elif args.semantic:
         if __package__:
             from . import semantic
         else:
