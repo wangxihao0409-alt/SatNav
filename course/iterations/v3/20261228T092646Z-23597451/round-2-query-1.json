@@ -1,0 +1,82 @@
+{
+  "source": "OpenAlex",
+  "query": "adaptive sampling trajectory reconstruction GPS",
+  "errors": [],
+  "status": "ok",
+  "hits": [
+    {
+      "title": "Adaptive Coordinate Gap Interpolation (ACGI): a Threshold-based Algorithm for Trajectory Reconstruction from Sparse GPS Mobility Data",
+      "url": "https://doi.org/10.1109/icitee71123.2026.11831745",
+      "year": 2026,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Building real-world trajectory warehouses",
+      "url": "https://doi.org/10.1145/1626536.1626539",
+      "year": 2008,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Fully Sampled Trajectory Reconstruction for Manned Container Trucks in Mixed Traffic Flow at Ports",
+      "url": "https://doi.org/10.1177/03611981261468746",
+      "year": 2026,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "V-Spline: An Adaptive Smoothing Spline for Trajectory Reconstruction",
+      "url": "https://doi.org/10.3390/s21093215",
+      "year": 2021,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "A Framework for Trajectory Data Warehousing",
+      "url": "https://openalex.org/W2253556635",
+      "year": 2008,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "DeepSneak: User GPS Trajectory Reconstruction from Federated Route Recommendation Models",
+      "url": "https://doi.org/10.1145/3670412",
+      "year": 2024,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Enhanced trajectory reconstruction from sparse and noisy GPS data: A progressive chunked transformer approach",
+      "url": "https://doi.org/10.1016/j.commtr.2025.100200",
+      "year": 2025,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Inference and Characterization of Planar Trajectories",
+      "url": "https://openalex.org/W2888684704",
+      "year": 2018,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    }
+  ],
+  "added": 8,
+  "file": "round-2-query-1.json"
+}

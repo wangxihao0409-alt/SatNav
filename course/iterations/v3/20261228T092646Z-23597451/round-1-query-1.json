@@ -1,0 +1,82 @@
+{
+  "source": "OpenAlex",
+  "query": "UAV boundary inspection winding number trajectory uncertainty",
+  "errors": [],
+  "status": "ok",
+  "hits": [
+    {
+      "title": "Retractable Wireless Charging Windings for Inspection Robots",
+      "url": "https://doi.org/10.3390/app15126530",
+      "year": 2025,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "A Comprehensive Review of UAV-UGV Collaboration: Advancements and Challenges",
+      "url": "https://doi.org/10.3390/jsan13060081",
+      "year": 2024,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Indoor Mapping of Magnetic Fields Using UAV Equipped with Fluxgate Magnetometer",
+      "url": "https://doi.org/10.3390/s21124191",
+      "year": 2021,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Fixed-Wing UAV Task Allocation and Base-Return Trajectory Planning via K–β Energy Reformulation",
+      "url": "https://doi.org/10.3390/drones10120942",
+      "year": 2026,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "A short review on recent advances in automated fiber placement and filament winding technologies",
+      "url": "https://doi.org/10.1016/j.compositesb.2024.111843",
+      "year": 2024,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Tethered UAV Autonomous Knotting on Environmental Structures for Transport",
+      "url": "https://doi.org/10.34133/cbsystems.0450",
+      "year": 2025,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Inspection of Floating Offshore Wind Turbines Using Multi-Rotor Unmanned Aerial Vehicles: Literature Review and Trends",
+      "url": "https://doi.org/10.3390/s24030911",
+      "year": 2024,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "A Lightweight Zero-Trust-Based Authentication Framework for UAV Systems",
+      "url": "https://doi.org/10.3390/s26134161",
+      "year": 2026,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    }
+  ],
+  "added": 8,
+  "file": "round-1-query-1.json"
+}

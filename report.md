@@ -1,6 +1,8 @@
 # SatNav 无人机视觉语言导航与整圈任务核验
 
-[汇报 PPT](course/SatNav.pptx) · [课堂讲稿](course/defense.md) · [检索记录](course/evidence/review.md) · [测试明细](course/results/orbit.json) · [原项目说明](README-upstream.md)
+[Agent 使用指南](course/AGENT.md) · [V1 至 V4 过程档案](course/iterations/) · [最新证据与反证](course/iterations/v4/20261228T092950Z-3675f3af/review.md)
+
+[汇报 PPT](course/SatNav.pptx) · [课堂讲稿](course/defense.md) · [首版检索记录](course/evidence/review.md) · [测试明细](course/results/orbit.json) · [原项目说明](README-upstream.md)
 
 **研究问题**　无人机按指令绕楼一圈后应回到起点。只检查是否返回，能区分真正完成一圈和原路折返吗？
 
@@ -74,12 +76,26 @@ SatNav 代码中检索 `SatNav Sec. 5` 可定位新增注释。原文 Boundary �
 
 参照[李宏毅 2026 春季机器学习 HW2，AI Agent as an AI Engineer](https://speech.ee.ntu.edu.tw/~hylee/ml/2026-spring.php)的规划、执行、反馈、修正思路，把任务改为查找能推翻方案的先前工作。实现见 [agent.py](course/agent.py) 和 [研究助手指令](course/AGENT.md)。
 
+### 当前版本 V4
+
+Windows 用户配置好 Python 和 requests 后，在本地项目根目录双击 [Search-SatNav.cmd](Search-SatNav.cmd)。选择 1 联网，选择 2 在已有 75 条在线记录上离线复核，选择 3 阅读背景文献与专利笔记。支持命令行自定义问题。详细操作见 [Agent 使用指南](course/AGENT.md)。
+
+1. **规划。** 把候选方案拆为有向绕行、缺测不确定性与按需补查。第一轮查研究问题和相关术语。可选大模型只生成查询，不执行模型返回的程序。模型格式不符时提示修正，失败回退到规则计划。
+2. **检索。** 每个问题分别查询 OpenAlex 和 Crossref，默认各取前 8 条。按规范化链接去重，合并相同 DOI 的来源。记录题名、年份、标题或摘要的命中原词、请求失败和重试。人工专利笔记分开统计。
+3. **反馈。** 根据第一轮领域内在线结果的最少命中特征补查。同样的题名在多个来源出现只按链接计一次。V4 的[第一轮](course/iterations/v4/20261228T092950Z-3675f3af/round-1.json)中补查命中为 0，[第二轮](course/iterations/v4/20261228T092950Z-3675f3af/plan-2.json)转查误差椭圆、自适应采样、飞行数据和遥测重传。
+4. **反证。** [V4 联网记录](course/iterations/v4/20261228T092950Z-3675f3af/review.md)有 81 条去重在线文献、4 条背景资料、5 条人工核读专利笔记。12 组请求中 11 组成功，1 组超时后遇到 429 限流。Google Patents 自动请求遇到 503，新增专利通过中英文检索链接人工核查。本次运行使用规则规划，模型接口仅通过模拟响应验证。
+5. **纠错。** 在[第三版的固定结果集](course/iterations/v3/20261228T092646Z-23597451/review.md)上重放，修正 6 条标签或领域归属。刀具切削误命中被降权。缺测从 1 条变为 3 条，补查从 0 条变为 3 条。领域内绕向从 1 条变为 0 条，显示检索仍有盲点。详情见[逐条差异](course/iterations/v4/20261228T092939Z-d73a5d02/diff.json)。
+
+**查新后如何修改主张。** [误差椭圆自适应采样](https://doi.org/10.1553/giscience2013s169)已公开利用不确定性控制采样率。[CN114095130B 权项 1](https://patents.google.com/patent/CN114095130B/zh#claims)涉及丢包重传，[CN112180955B 权项 1](https://patents.google.com/patent/CN112180955B/zh#claims)涉及视觉反馈触发复查。因此放弃“误差椭圆加自适应采样”的宽泛主张，聚焦哪些缺测段会改变指定绕行结论、如何选择补读时间戳、何时停止。详见[人工复核和对照理由](course/iterations/v4/notes.md)。
+
+### V1 原始记录（为复现保留）
+
 1. **制定检索计划。** 从原评分反例拆出整圈方向、缺测可达域和任务完成三组特征。先找相同问题，再查构成技术。可选模型生成三条查询，格式错误时反馈重试，仍失败则使用规则计划。网页文字只作为输入数据。
 2. **调用工具。** Crossref 每次取前 10 项，按 URL 去重。另加入 8 条人工整理的论文、数学资料和专利种子。专利通过查询链接人工复查，脚本没有自动解析专利权利要求。
 3. **观察后改写查询。** 统计标题、摘要或种子标签中的特征命中数。证据较少的“缺测可达域”触发第二轮时空棱柱查询。每类命中计 3 分，每个不同目标词计 1 分。排序仅用于决定阅读顺序。
 4. **人工排除误命中。** 例如检索结果中的球头刀具轨迹也有 winding number，不能直接当作无人机现有方案。第二轮找到的时空棱柱工作说明速度上界约束已有先例，因此将候选点缩小到缺测时的多点整圈核验。
 
-本次采用规则规划模式，未连接真实大模型。模型失败重试由模拟响应测试。主记录 6 次请求，5 次成功，1 次超时，合计 39 条去重在线结果与 8 条种子。[单独重试](course/evidence/retry.txt)另得到 10 个标题，未并入 47 条。后续再次请求摘要时仍遇到超时。可查[查询清单](course/evidence/review.md)和[原始记录](course/evidence/audit.json)。
+V1 采用规则规划模式，未连接真实大模型。模型失败重试由模拟响应测试。主记录 6 次请求，5 次成功，1 次超时，合计 39 条去重在线结果与 8 条种子。[单独重试](course/evidence/retry.txt)另得到 10 个标题，未并入 47 条。后续再次请求摘要时仍遇到超时。可查[查询清单](course/evidence/review.md)和[原始记录](course/evidence/audit.json)。
 
 ![检索记录截图](course/results/search.png)
 
@@ -146,6 +162,8 @@ $$
 
 对上表 21 条缺测数据，全部补传需要 21 × 13 = 273 个点。按需补查分别有 5、4、11、1 条轨迹需要读取 1、2、3、4 个点，共 **50 个点，少读取 81.7%**，最终全部通过。[逐条记录](course/results/recovery.txt)列出每次查询的秒数。另在相同观测的反例中，补查后正确区分了上方圆弧和下方折线。此处只统计读取点数，未测量通信字节数、时延或能耗，也未证明该策略最优。
 
+**补充固定间隔对照。** 同一批 21 条正向整圈的缺测记录，每条固定等距补 3 个点仍有 1 条无法确认。固定等距补 4 点共读取 84 点，按需方法读取 50 点，均确认全部 21 条。相对固定 4 点少读取 40.5%。按需方法可能需要更多通信往返。[原始对照表](course/iterations/v4/control.csv)
+
 ## 5　安装、数据和运行
 
 在项目根目录执行。实测 Windows、Python 3.13.15、CPU、Microsoft Edge。[锁定依赖](course/requirements.txt)用于示例、Agent、测试和截图。NumPy 处理坐标，Rasterio 和 pyproj 处理地图，OpenCV、SciPy、ImageIO 与 Pillow 负责图像，OmegaConf 与 PyYAML 加载配置，requests 查询 Crossref，Playwright 调用本机 Edge 截图。仅运行下面的示例无需训练依赖。
@@ -157,14 +175,15 @@ python -m venv .venv
 .venv/Scripts/python -X utf8 examples/reference_follower_example.py
 .venv/Scripts/python -X utf8 -m course.experiment
 .venv/Scripts/python -X utf8 -m course.recover
-.venv/Scripts/python -X utf8 -m unittest -v course.test_course
+.venv/Scripts/python -X utf8 -m course.compare_recovery
+.venv/Scripts/python -X utf8 -m unittest -v course.test_course course.test_research
 .venv/Scripts/python -X utf8 course/agent.py
 .venv/Scripts/python -X utf8 course/agent.py --online --goal "UAV boundary inspection winding number trajectory uncertainty"
 ```
 
 - **示例数据**已在 [applications/resources](applications/resources/) 中，含合成 GeoTIFF、两个样例和 [YAML](applications/resources/satnav_example_task.yaml)。默认跑一条。前进 10 米、转向 15°、输入 224×224、上限 500 步。指定配置可追加 `--config applications/resources/satnav_example_task.yaml`。
 - **整圈数据**由程序生成，无需下载，输出到 `output/orbit.json`。如需真实轨迹，先转为局部米制坐标并记录时间戳。完整基准的[任务标注](https://huggingface.co/datasets/Eku127/SatNav-Episodes-v0.1)与地图分开，依照[上游文档](README-upstream.md)和[数据许可](DATA_LICENSE.md)准备场景。模型训练与 SwiftVLN 依赖另见[作者仓库](https://github.com/Eku127/SwiftVLN)。
-- **Agent** 默认离线读取 8 条种子，联网轮次会覆盖 `output/research` 中的上次结果，使用 `--out output/run2` 可另存。可选环境变量 `PLANNER_URL` 指向可信的 chat completions 完整端点，`PLANNER_MODEL` 设为模型名，`PLANNER_KEY` 只通过环境传入。启用后将发送研究主题和部分标题。未设置时使用规则规划，特征字典专为整圈核验设计。换领域需同步调整 TOPICS、第二轮补搜词和种子。
+- **Agent** 默认离线读取 4 条背景资料和 5 条专利笔记。每次在 `course/iterations/runs` 新建独立子目录，指定 `--out` 也不会复用旧目录。可选环境变量 `PLANNER_URL` 指向可信的 chat completions 完整端点，`PLANNER_MODEL` 设为模型名，`PLANNER_KEY` 只通过环境传入。启用后将发送研究主题和部分标题。未设置时使用规则规划，特征字典专为整圈核验设计。换领域需同步调整 research.py 中的 FEATURES、DOMAIN、第二轮补搜词和种子。
 - **复现截图**在安装 Edge 的机器运行 `.venv/Scripts/python -X utf8 course/capture.py`。脚本重跑官方示例、实验与测试，把程序标准输出交给 Edge 渲染并截图，隐藏绝对路径。检索页从保存的 audit.json 生成。此命令会更新 course/results。针对 Windows 中文路径下 OpenCV 写图失败的问题，[examples.py](satnav/utils/examples.py#L196-L215)已改用编码后写入字节。
 
 ## 6　实测截图
@@ -175,7 +194,7 @@ python -m venv .venv
 
 ![示例运行日志](course/results/reference.png)
 
-**扩展与测试**　9 项测试通过，覆盖原评分反例、五类轨迹、绕行方向、缺测、时间和速度异常、检索排序及模型格式修复。
+**扩展与测试**　下图记录初版 9 项测试。V4 已通过 [18 项测试](course/iterations/v4/tests.txt)。初版测试，覆盖原评分反例、五类轨迹、绕行方向、缺测、时间和速度异常、检索排序及模型格式修复。
 
 ![实验与测试输出](course/results/experiment.png)
 
@@ -192,9 +211,8 @@ git diff --stat 922690d..HEAD
 git diff 922690d..HEAD -- satnav/task/measures.py
 ```
 
-若准备公开，先核对课程及专利要求。在 GitHub 为原项目创建个人 Fork 后，将其地址作为单独的 remote，切勿向作者仓库直接推送。下面命令只适用于保留 Git 历史的工作目录。将 YOUR_ACCOUNT 替换为自己的用户名。推送后在个人 Fork 创建合并到个人默认分支的 PR，或将课程分支设为默认分支。仅推送新分支不会改变主页。
+### GitHub 交付
 
-```bash
-git remote add personal https://github.com/YOUR_ACCOUNT/SatNav.git
-git push -u personal course/satnav
-```
+[个人 Fork](https://github.com/wangxihao0409-alt/SatNav) 的默认分支为 master。原作者仓库为 upstream，个人仓库为 origin。保留 course/satnav 和 feat/research-agent 的提交记录。使用 [Git 提交历史](https://github.com/wangxihao0409-alt/SatNav/commits/master/) 和 [过程档案](course/iterations/) 核对演进。
+
+后续每次运行都会创建新的目录。提交前检查内容，仅添加需要公开的目录。检索词和使用的研究构思会出现在报告内，注意保留未公开方案。

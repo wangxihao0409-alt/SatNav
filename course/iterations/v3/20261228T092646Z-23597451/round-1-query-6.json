@@ -1,0 +1,84 @@
+{
+  "source": "Crossref",
+  "query": "UAV trajectory telemetry missing data",
+  "errors": [
+    "ReadTimeout"
+  ],
+  "status": "ok",
+  "hits": [
+    {
+      "title": "UAV trajectory and radio resource optimization for cached UAV wireless networks : data driven learning approach",
+      "url": "https://doi.org/10.14711/thesis-991013039829003412",
+      "year": null,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Joint User Scheduling and UAV Trajectory Design for UAV-Aided Data Collection",
+      "url": "https://doi.org/10.1007/978-981-96-5988-3_4",
+      "year": 2025,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Analysis of Performance of 433 MHz Telemetry Devices for Data Transmission in Unmanned Aerial Vehicle (UAV)",
+      "url": "https://doi.org/10.31227/osf.io/9bm5g",
+      "year": 2020,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "UAV Trajectory Optimization for Time-Constrained Data Collection in UAV Monitoring Systems",
+      "url": "https://doi.org/10.1109/globecom48099.2022.10001435",
+      "year": 2022,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Validation of a Fuzzy Wind Resistance Risk Index for UAV Energy Consumption Using Telemetry Data",
+      "url": "https://doi.org/10.3390/engproc2025113028",
+      "year": 2025,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Sensing Data Collection, UAV Trajectory Control, and Resource Allocation in UAV-Enabled Federated Learning Systems",
+      "url": "https://doi.org/10.36227/techrxiv.173220828.85143330/v1",
+      "year": 2024,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "3-Dimensional Trajectory Optimization for UAV-Based Post-Disaster Data Collection",
+      "url": "https://doi.org/10.20944/preprints202504.0609.v1",
+      "year": 2025,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Experimental Performance Analysis of Sorting Algorithms on UAV Telemetry Data",
+      "url": "https://doi.org/10.51534/tiha.1918222",
+      "year": 2026,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    }
+  ],
+  "added": 8,
+  "file": "round-1-query-6.json"
+}

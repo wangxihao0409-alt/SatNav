@@ -1,0 +1,86 @@
+{
+  "source": "Crossref",
+  "query": "UAV boundary inspection winding number trajectory uncertainty",
+  "errors": [],
+  "status": "ok",
+  "hits": [
+    {
+      "title": "LiDAR-equipped UAV trajectory planning for quay crane's beam inspection",
+      "url": "https://doi.org/10.22541/au.165069186.63725506/v1",
+      "year": 2022,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Winding Time Reduction in Robotized Filament Winding: Winding Trajectory Planning by Die Boundary Offsetting",
+      "url": "https://doi.org/10.1115/detc2005-85540",
+      "year": 2005,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Cross-Boundary Covert UAV Task Offloading: Risk-Aware Trajectory and Scheduling_supp1-3745408.pdf",
+      "url": "https://doi.org/10.1109/tmc.2026.3745408/mm1",
+      "year": null,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Uncertainty-Calibrated UAV Trajectory Prediction for Beam Management in UAV-Assisted ISAC Scenarios",
+      "url": "https://doi.org/10.3390/drones10060434",
+      "year": 2026,
+      "matches": {
+        "缺测": "trajectory uncertainty"
+      },
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Three-Dimensional Trajectory Design for Post-disaster UAV Video Inspection",
+      "url": "https://doi.org/10.1109/globecom46510.2021.9685720",
+      "year": 2021,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Simulation Study on the Cutting Trajectory of Ball-End Tools Based on Winding Number",
+      "url": "https://doi.org/10.2139/ssrn.4775108",
+      "year": 2024,
+      "matches": {
+        "绕向": "Winding Number"
+      },
+      "domain": true,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Uncertainty Quantification of Expected Time-of-Arrival in UAV Flight Trajectory",
+      "url": "https://doi.org/10.2514/6.2021-2380",
+      "year": 2021,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Research on UAV power inspection trajectory optimization algorithm",
+      "url": "https://doi.org/10.1109/icbase59196.2023.10303154",
+      "year": 2023,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": []
+    }
+  ],
+  "added": 8,
+  "file": "round-1-query-2.json"
+}

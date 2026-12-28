@@ -1,0 +1,82 @@
+{
+  "source": "OpenAlex",
+  "query": "UAV trajectory telemetry missing data",
+  "errors": [],
+  "status": "ok",
+  "hits": [
+    {
+      "title": "A Data-Driven Framework For UAV Trajectory Prediction And Abnormal Motion Detection Using Remote ID Telemetry",
+      "url": "https://openalex.org/W7222377968",
+      "year": 2026,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "RACB: Riemannian metric learning and residual bridging for fixed-wing UAV trajectory imputation",
+      "url": "https://doi.org/10.1016/j.ast.2026.114268",
+      "year": 2026,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Deep learning-based wind estimation from multirotor UAV telemetry",
+      "url": "https://doi.org/10.1016/j.ast.2026.112184",
+      "year": 2026,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "TGTV: Interpretable Multivariate Time-Series Anomaly Detection in UAV Telemetry",
+      "url": "https://doi.org/10.48550/arxiv.2610.38106",
+      "year": 2026,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "UNMANNED AERIAL VEHICLES TRAJECTORY ANALYSIS CONSIDERING MISSING DATA",
+      "url": "https://doi.org/10.3846/transport.2019.8544",
+      "year": 2019,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Advances in Trajectory Prediction for High-Speed UAVs: A Review",
+      "url": "https://doi.org/10.3390/drones10070553",
+      "year": 2026,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Data-driven Anomaly Detection for Quadcopter UAV Indoor Flight Platform",
+      "url": "https://doi.org/10.36001/phmap.2025.v5i1.4502",
+      "year": 2026,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Attack Detection and Security Control for UAVs Against Attacks on Desired Trajectory",
+      "url": "https://doi.org/10.1007/s10846-024-02086-3",
+      "year": 2024,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    }
+  ],
+  "added": 8,
+  "file": "round-1-query-5.json"
+}

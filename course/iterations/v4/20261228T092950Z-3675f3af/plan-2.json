@@ -1,0 +1,16 @@
+{
+  "stats": {
+    "绕向": 1,
+    "缺测": 1,
+    "补查": 0
+  },
+  "round": 2,
+  "reason": "上一轮最少命中的是补查（0 条，并列按特征顺序）。补查同义词和重传机制。",
+  "planner": "rules",
+  "plan": [
+    "adaptive sampling trajectory error ellipses",
+    "selective retrieval flight data",
+    "telemetry retransmission UAV"
+  ],
+  "events": []
+}

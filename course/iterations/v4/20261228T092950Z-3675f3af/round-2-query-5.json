@@ -1,0 +1,88 @@
+{
+  "source": "OpenAlex",
+  "query": "telemetry retransmission UAV",
+  "errors": [],
+  "status": "ok",
+  "hits": [
+    {
+      "title": "Implementation of the Distributed Telemetry System Based on Retransmission",
+      "url": "https://doi.org/10.9766/kimst.2014.17.6.821",
+      "year": 2014,
+      "matches": {
+        "补查": "Retransmission"
+      },
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "6.4 - A Study on Implementation of Network Based Telemetry System Using Retransmission",
+      "url": "https://doi.org/10.5162/etc2016/6.4",
+      "year": 2016,
+      "matches": {
+        "补查": "Retransmission"
+      },
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "A Survey of Channel Modeling for UAV Communications",
+      "url": "https://doi.org/10.1109/comst.2018.2856587",
+      "year": 2018,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Embedded Firmware Development for Flight Control, Telemetry, and Video Streaming for DIY UAV Research",
+      "url": "https://doi.org/10.48550/arxiv.2607.23220",
+      "year": 2026,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "A Survey on Machine-Learning Techniques for UAV-Based Communications",
+      "url": "https://doi.org/10.3390/s19235170",
+      "year": 2019,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Radio modem for wireless communication systems with unmanned aerial vehicles based on software-defined radio technology",
+      "url": "https://doi.org/10.18127/j20700814-202504-10",
+      "year": 2025,
+      "matches": {
+        "补查": "retransmission"
+      },
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "A Vulnerability Analysis of the SiK Telemetry Module in the Context of UAV Operation Disruption: A Case Study",
+      "url": "https://doi.org/10.3390/s26237368",
+      "year": 2026,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "A Survey on Spectrum Management for Unmanned Aerial Vehicles (UAVs)",
+      "url": "https://doi.org/10.1109/access.2021.3138048",
+      "year": 2021,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    }
+  ],
+  "added": 8,
+  "file": "round-2-query-5.json"
+}

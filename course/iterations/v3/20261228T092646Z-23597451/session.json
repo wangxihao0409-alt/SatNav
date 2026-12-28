@@ -1,0 +1,11 @@
+{
+  "utc": "2026-12-28T09:26:46.230443+00:00",
+  "git": {
+    "head": "45366171368d63fec66bd1c1d26df0010d2a370a",
+    "changes": ""
+  },
+  "goal": "UAV boundary inspection winding number trajectory uncertainty",
+  "online": true,
+  "limit": 8,
+  "version": 3
+}

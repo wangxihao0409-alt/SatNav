@@ -1,0 +1,16 @@
+{
+  "stats": {
+    "绕向": 0,
+    "缺测": 0,
+    "补查": 0
+  },
+  "round": 1,
+  "reason": "先查原问题、绕行覆盖及遥测缺失。",
+  "planner": "rules",
+  "plan": [
+    "UAV boundary inspection winding number trajectory uncertainty",
+    "robot winding number coverage",
+    "UAV trajectory telemetry missing data"
+  ],
+  "events": []
+}

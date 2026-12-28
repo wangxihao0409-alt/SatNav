@@ -1,0 +1,94 @@
+{
+  "source": "Crossref",
+  "query": "robot winding number coverage",
+  "errors": [],
+  "status": "ok",
+  "hits": [
+    {
+      "title": "The winding number",
+      "url": "https://doi.org/10.1090/stml/076/03",
+      "year": 2015,
+      "matches": {
+        "绕向": "winding number"
+      },
+      "domain": false,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Integrals and the winding number",
+      "url": "https://doi.org/10.1090/stml/076/05",
+      "year": 2015,
+      "matches": {
+        "绕向": "winding number"
+      },
+      "domain": false,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Linking number (L; topological winding number, α)",
+      "url": "https://doi.org/10.1002/9783527678679.dg06867",
+      "year": 2015,
+      "matches": {
+        "绕向": "winding number"
+      },
+      "domain": false,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "The multi-robot coverage problem for optimal coordinated search with an unknown number of robots",
+      "url": "https://doi.org/10.1109/icra.2011.5979995",
+      "year": 2011,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "The winding number in functional analysis",
+      "url": "https://doi.org/10.1090/stml/076/07",
+      "year": 2015,
+      "matches": {
+        "绕向": "winding number"
+      },
+      "domain": false,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Angles, Logarithms, and the Winding Number",
+      "url": "https://doi.org/10.1017/9781108505468.010",
+      "year": 2018,
+      "matches": {
+        "绕向": "Winding Number"
+      },
+      "domain": false,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Supplemental Information 1: Coverage across each chloroplast assembly, number are number of reads",
+      "url": "https://doi.org/10.7717/peerj.10886/supp-1",
+      "year": null,
+      "matches": {},
+      "domain": false,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Angles, logarithms, and the winding number",
+      "url": "https://doi.org/10.1017/cbo9781139171632.009",
+      "year": 1983,
+      "matches": {
+        "绕向": "winding number"
+      },
+      "domain": false,
+      "basis": "仅标题",
+      "sources": []
+    }
+  ],
+  "added": 8,
+  "file": "round-1-query-4.json"
+}

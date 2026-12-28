@@ -1,0 +1,93 @@
+{
+  "source": "Crossref",
+  "query": "adaptive sampling trajectory error ellipses",
+  "errors": [
+    "ReadTimeout"
+  ],
+  "status": "ok",
+  "hits": [
+    {
+      "title": "An Adaptive Sampling Approach for Trajectories Based on the Concept of Error Ellipses",
+      "url": "https://doi.org/10.1553/giscience2013s169",
+      "year": 2013,
+      "matches": {
+        "缺测": "Error Ellipses",
+        "补查": "Adaptive Sampling"
+      },
+      "domain": true,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "An adaptive approach for modelling the movement uncertainty in trajectory data based on the concept of error ellipses",
+      "url": "https://doi.org/10.1080/13658816.2020.1828591",
+      "year": 2020,
+      "matches": {
+        "缺测": "error ellipses"
+      },
+      "domain": true,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "A Spatiotemporal Trajectory Similarity Measurement Based on Error Ellipses and Stability",
+      "url": "https://doi.org/10.1145/3638985.3639023",
+      "year": 2023,
+      "matches": {
+        "缺测": "Error Ellipses"
+      },
+      "domain": true,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Research on Trajectory Error Motion of Manipulator and its Adaptive Evaluation Method",
+      "url": "https://doi.org/10.2139/ssrn.4590570",
+      "year": 2023,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Goal oriented error estimation for adaptive sampling of PINNs",
+      "url": "https://doi.org/10.2139/ssrn.6986551",
+      "year": 2026,
+      "matches": {
+        "补查": "adaptive sampling"
+      },
+      "domain": false,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Asynchronous error event sampling: an adaptive importance sampling technique for fast measurement of low error rates in digital communication systems",
+      "url": "https://doi.org/10.1109/milcom.1998.726961",
+      "year": null,
+      "matches": {},
+      "domain": false,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Evaluating Trajectory Collision Probability through Adaptive Importance Sampling for Safe Motion Planning",
+      "url": "https://doi.org/10.15607/rss.2017.xiii.068",
+      "year": 2017,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Viewport-Adaptive 360° Video Streaming via Stochastic Viewport Trajectory Sampling and Risk-Aware End-to-End Adaptation_supp1-3735604.pdf",
+      "url": "https://doi.org/10.1109/tbc.2026.3735604/mm1",
+      "year": null,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": []
+    }
+  ],
+  "added": 5,
+  "file": "round-2-query-2.json"
+}

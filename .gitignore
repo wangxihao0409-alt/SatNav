@@ -123,6 +123,7 @@ data/datasets/
 data/scene_datasets/
 *.json.gz
 *.json
+!course/iterations/**/*.json
 # Keep example dataset for tests
 !tests/test_data/*.json
 !applications/trajectory_generation/config/traj_gen_example.json

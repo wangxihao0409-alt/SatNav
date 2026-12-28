@@ -1,0 +1,86 @@
+{
+  "source": "Crossref",
+  "query": "UAV trajectory analysis missing data",
+  "errors": [],
+  "status": "ok",
+  "hits": [
+    {
+      "title": "UAV trajectory and radio resource optimization for cached UAV wireless networks : data driven learning approach",
+      "url": "https://doi.org/10.14711/thesis-991013039829003412",
+      "year": null,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "YOLO-Based Pedestrian Trajectory Analysis for Zebra Crossing Safety and Suitability Evaluation Using UAV Data",
+      "url": "https://doi.org/10.70609/g-tech.v10i1.8852",
+      "year": 2026,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Joint User Scheduling and UAV Trajectory Design for UAV-Aided Data Collection",
+      "url": "https://doi.org/10.1007/978-981-96-5988-3_4",
+      "year": 2025,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "UAV Trajectory Optimization for Time-Constrained Data Collection in UAV Monitoring Systems",
+      "url": "https://doi.org/10.1109/globecom48099.2022.10001435",
+      "year": 2022,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "UNMANNED AERIAL VEHICLES TRAJECTORY ANALYSIS CONSIDERING MISSING DATA",
+      "url": "https://doi.org/10.3846/transport.2019.8544",
+      "year": 2019,
+      "matches": {
+        "缺测": "MISSING DATA"
+      },
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Nonignorable Missing Data Mechanisms",
+      "url": "https://doi.org/10.1201/b19428-10",
+      "year": 2015,
+      "matches": {
+        "缺测": "Missing Data"
+      },
+      "domain": false,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Analysis and Comparison of Clothoid and Dubins Algorithms for UAV Trajectory Generation",
+      "url": "https://doi.org/10.33915/etd.7059",
+      "year": null,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Sensing Data Collection, UAV Trajectory Control, and Resource Allocation in UAV-Enabled Federated Learning Systems",
+      "url": "https://doi.org/10.36227/techrxiv.173220828.85143330/v1",
+      "year": 2024,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    }
+  ],
+  "added": 6,
+  "file": "round-1-query-6.json"
+}

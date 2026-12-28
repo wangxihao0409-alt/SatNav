@@ -1,0 +1,82 @@
+{
+  "source": "OpenAlex",
+  "query": "UAV boundary inspection winding number trajectory uncertainty adaptive sampling trajectory reconstruction GPS",
+  "errors": [],
+  "status": "ok",
+  "hits": [
+    {
+      "title": "A Comprehensive Review of UAV-UGV Collaboration: Advancements and Challenges",
+      "url": "https://doi.org/10.3390/jsan13060081",
+      "year": 2024,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Indoor Mapping of Magnetic Fields Using UAV Equipped with Fluxgate Magnetometer",
+      "url": "https://doi.org/10.3390/s21124191",
+      "year": 2021,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Inspection of Floating Offshore Wind Turbines Using Multi-Rotor Unmanned Aerial Vehicles: Literature Review and Trends",
+      "url": "https://doi.org/10.3390/s24030911",
+      "year": 2024,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Stochastic Poisson Surface Reconstruction",
+      "url": "https://doi.org/10.1145/3550454.3555441",
+      "year": 2022,
+      "matches": {},
+      "domain": false,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "A Comprehensive Review of UAV Formation Control from a Mission-Driven Perspective",
+      "url": "https://doi.org/10.3390/drones10040278",
+      "year": 2026,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Design and Evaluation of a Fixed-Pitch Multirotor UAV with a Nonlinear Control Strategy",
+      "url": "https://openalex.org/W2611485712",
+      "year": 2013,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Overview of inspection and evaluation technologies for highway bridges",
+      "url": "https://doi.org/10.1016/j.jtte.2026.10.001",
+      "year": 2026,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Functional observability and subspace reconstruction in nonlinear systems",
+      "url": "https://doi.org/10.1103/physrevresearch.4.043195",
+      "year": 2022,
+      "matches": {},
+      "domain": false,
+      "basis": "标题与摘要",
+      "sources": []
+    }
+  ],
+  "added": 5,
+  "file": "round-2-query-3.json"
+}

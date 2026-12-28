@@ -1,0 +1,82 @@
+{
+  "source": "Crossref",
+  "query": "selective retransmission UAV telemetry trajectory",
+  "errors": [],
+  "status": "ok",
+  "hits": [
+    {
+      "title": "UAV trajectory design based on retransmission",
+      "url": "https://doi.org/10.1117/12.2685480",
+      "year": 2023,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "6.4 - A Study on Implementation of Network Based Telemetry System Using Retransmission",
+      "url": "https://doi.org/10.5162/etc2016/6.4",
+      "year": 2016,
+      "matches": {},
+      "domain": false,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Figure 1: UAV trajectory planning.",
+      "url": "https://doi.org/10.7717/peerjcs.1759/fig-1",
+      "year": null,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Foundation Models for Trajectory-based UAV Location Integrity Checks",
+      "url": "https://doi.org/10.1145/3847193.3847994",
+      "year": 2026,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Burst Retransmission of PCM Telemetry Data",
+      "url": "https://doi.org/10.1109/taes.1966.4501865",
+      "year": 1966,
+      "matches": {},
+      "domain": false,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Joint User Scheduling and UAV Trajectory Design for UAV-Aided Data Collection",
+      "url": "https://doi.org/10.1007/978-981-96-5988-3_4",
+      "year": 2025,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Joint Directional Antenna Orientation and UAV Trajectory Design in UAV-Enabled Networks",
+      "url": "https://doi.org/10.1007/978-981-96-5988-3_9",
+      "year": 2025,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "MSMU-SST-CO and MSMU-UAV-CO: A Dataset Family for Selective Subtask Offloading and Swarm-Trajectory-Aware UAV MEC",
+      "url": "https://doi.org/10.1109/aidml70736.2026.11749120",
+      "year": 2026,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": []
+    }
+  ],
+  "added": 7,
+  "file": "round-2-query-6.json"
+}

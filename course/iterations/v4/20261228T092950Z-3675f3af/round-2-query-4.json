@@ -1,0 +1,12 @@
+{
+  "source": "Crossref",
+  "query": "selective retrieval flight data",
+  "errors": [
+    "ReadTimeout",
+    429
+  ],
+  "status": "failed",
+  "hits": [],
+  "added": 0,
+  "file": "round-2-query-4.json"
+}

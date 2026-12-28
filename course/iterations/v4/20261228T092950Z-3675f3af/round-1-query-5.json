@@ -1,0 +1,84 @@
+{
+  "source": "OpenAlex",
+  "query": "UAV trajectory analysis missing data",
+  "errors": [],
+  "status": "ok",
+  "hits": [
+    {
+      "title": "UNMANNED AERIAL VEHICLES TRAJECTORY ANALYSIS CONSIDERING MISSING DATA",
+      "url": "https://doi.org/10.3846/transport.2019.8544",
+      "year": 2019,
+      "matches": {
+        "缺测": "MISSING DATA"
+      },
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "A Data-Driven Framework For UAV Trajectory Prediction And Abnormal Motion Detection Using Remote ID Telemetry",
+      "url": "https://openalex.org/W7222377968",
+      "year": 2026,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "RACB: Riemannian metric learning and residual bridging for fixed-wing UAV trajectory imputation",
+      "url": "https://doi.org/10.1016/j.ast.2026.114268",
+      "year": 2026,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Deployment and Trajectory Optimization of UAVs: A Quantization Theory Approach",
+      "url": "https://doi.org/10.1109/twc.2018.2878021",
+      "year": 2018,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Investigation of Wind Effects on UAV Adaptive PID Based MPC Control System",
+      "url": "https://doi.org/10.29019/enfoqueute.1032",
+      "year": 2024,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Analysis and Comparison of Clothoid and Dubins Algorithms for UAV Trajectory Generation",
+      "url": "https://doi.org/10.33915/etd.7059",
+      "year": 2014,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "UAV-Assisted Data Collection for Internet of Things: A Survey",
+      "url": "https://doi.org/10.1109/jiot.2022.3176903",
+      "year": 2022,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "ReconTraj4Drones: A Framework for the Reconstruction and Semantic Modeling of UAVs’ Trajectories on MovingPandas",
+      "url": "https://doi.org/10.3390/app13010670",
+      "year": 2023,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    }
+  ],
+  "added": 8,
+  "file": "round-1-query-5.json"
+}

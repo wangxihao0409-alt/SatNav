@@ -1,0 +1,82 @@
+{
+  "source": "Crossref",
+  "query": "winding number coverage mobile robot",
+  "errors": [],
+  "status": "ok",
+  "hits": [
+    {
+      "title": "Terrain coverage of an unknown room by an autonomous mobile robot",
+      "url": "https://doi.org/10.2172/196477",
+      "year": 1995,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Figure 2—source data 1. Copy number estimation used for the geo-climatic associations and GWASs.",
+      "url": "https://doi.org/10.7554/elife.15716.010",
+      "year": null,
+      "matches": {},
+      "domain": false,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Embodied AI in Mobile Robot Simulation with EyeSim: Coverage Path Planning with Large Language Models",
+      "url": "https://doi.org/10.5220/0013455100003970",
+      "year": 2025,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Online Coverage by a Tethered Autonomous Mobile Robot in Planar Unknown Environments",
+      "url": "https://doi.org/10.15607/rss.2013.ix.007",
+      "year": 2013,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Online Coverage by a Tethered Autonomous Mobile Robot in Planar Unknown Environments",
+      "url": "https://doi.org/10.1109/tro.2014.2301534",
+      "year": 2014,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Towards simplicial coverage repair for mobile robot teams",
+      "url": "https://doi.org/10.1109/robot.2010.5509808",
+      "year": 2010,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Coverage path planning for mobile robot based on genetic algorithm",
+      "url": "https://doi.org/10.1109/iweca.2014.6845726",
+      "year": 2014,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Choosing Classification Thresholds for Mobile Robot Coverage",
+      "url": "https://doi.org/10.1109/iros45743.2020.9340969",
+      "year": 2020,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": []
+    }
+  ],
+  "added": 8,
+  "file": "round-1-query-4.json"
+}

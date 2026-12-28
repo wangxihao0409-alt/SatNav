@@ -1,0 +1,84 @@
+{
+  "source": "OpenAlex",
+  "query": "robot trajectory winding number uncertainty",
+  "errors": [],
+  "status": "ok",
+  "hits": [
+    {
+      "title": "Proving the existence of loops in robot trajectories",
+      "url": "https://doi.org/10.1177/0278364918808367",
+      "year": 2018,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Retractable Wireless Charging Windings for Inspection Robots",
+      "url": "https://doi.org/10.3390/app15126530",
+      "year": 2025,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Development of an Impregnation End-Effector with Fiber Tension Monitoring for Robotic Coreless Filament Winding",
+      "url": "https://doi.org/10.3390/pr9050806",
+      "year": 2021,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Investigation of active tension control in robotic coreless filament winding",
+      "url": "https://openalex.org/W7242652176",
+      "year": null,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "An Innovative Winding Number Method for Nonlinear Dynamical System Characterization",
+      "url": "https://doi.org/10.3390/engproc2024076087",
+      "year": 2024,
+      "matches": {
+        "绕向": "Winding Number"
+      },
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "A Walking Trajectory Tracking Control Based on Uncertainties Estimation for a Drilling Robot for Rockburst Prevention",
+      "url": "https://doi.org/10.3390/machines12050298",
+      "year": 2024,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Towards onsite, modular robotic carbon-fibre winding for an integrated ceiling structure",
+      "url": "https://doi.org/10.1007/s41693-019-00019-3",
+      "year": 2019,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "TRAJECTORY CONTROL OF A TWO-WHEELED ROBOT",
+      "url": "https://doi.org/10.23860/thesis-peltier-michael-2012",
+      "year": 2012,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    }
+  ],
+  "added": 8,
+  "file": "round-1-query-1.json"
+}

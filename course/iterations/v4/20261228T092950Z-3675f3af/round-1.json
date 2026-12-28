@@ -1,0 +1,67 @@
+{
+  "round": 1,
+  "reason": "先查原问题、绕行覆盖及遥测缺失。",
+  "planner": "rules",
+  "plan": [
+    "robot trajectory winding number uncertainty",
+    "winding number coverage mobile robot",
+    "UAV trajectory analysis missing data"
+  ],
+  "events": [
+    {
+      "source": "OpenAlex",
+      "query": "robot trajectory winding number uncertainty",
+      "errors": [],
+      "status": "ok",
+      "added": 8,
+      "file": "round-1-query-1.json"
+    },
+    {
+      "source": "Crossref",
+      "query": "robot trajectory winding number uncertainty",
+      "errors": [
+        "ReadTimeout"
+      ],
+      "status": "ok",
+      "added": 8,
+      "file": "round-1-query-2.json"
+    },
+    {
+      "source": "OpenAlex",
+      "query": "winding number coverage mobile robot",
+      "errors": [],
+      "status": "ok",
+      "added": 7,
+      "file": "round-1-query-3.json"
+    },
+    {
+      "source": "Crossref",
+      "query": "winding number coverage mobile robot",
+      "errors": [],
+      "status": "ok",
+      "added": 8,
+      "file": "round-1-query-4.json"
+    },
+    {
+      "source": "OpenAlex",
+      "query": "UAV trajectory analysis missing data",
+      "errors": [],
+      "status": "ok",
+      "added": 8,
+      "file": "round-1-query-5.json"
+    },
+    {
+      "source": "Crossref",
+      "query": "UAV trajectory analysis missing data",
+      "errors": [],
+      "status": "ok",
+      "added": 6,
+      "file": "round-1-query-6.json"
+    }
+  ],
+  "counts": {
+    "绕向": 1,
+    "缺测": 1,
+    "补查": 0
+  }
+}

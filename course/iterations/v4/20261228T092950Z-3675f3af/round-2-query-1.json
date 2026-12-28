@@ -1,0 +1,97 @@
+{
+  "source": "OpenAlex",
+  "query": "adaptive sampling trajectory error ellipses",
+  "errors": [],
+  "status": "ok",
+  "hits": [
+    {
+      "title": "An Adaptive Sampling Approach for Trajectories Based on the Concept of Error Ellipses",
+      "url": "https://doi.org/10.1553/giscience2013s169",
+      "year": 2013,
+      "matches": {
+        "缺测": "Error Ellipses",
+        "补查": "Adaptive Sampling"
+      },
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "An adaptive approach for modelling the movement uncertainty in trajectory data based on the concept of error ellipses",
+      "url": "https://doi.org/10.1080/13658816.2020.1828591",
+      "year": 2020,
+      "matches": {
+        "缺测": "error ellipses"
+      },
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Quantification of Mars Entry Trajectory Uncertainty: Dynamic Adaptive Error Band Modeling and Multiscenario Performance Evaluation",
+      "url": "https://doi.org/10.1109/jstars.2025.3594730",
+      "year": 2025,
+      "matches": {
+        "缺测": "Trajectory Uncertainty"
+      },
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "A Modified Trajectory Error Modeling Method Integrating Moving Object Velocity and Trajectory Geometry",
+      "url": "https://doi.org/10.1109/jstars.2025.3646151",
+      "year": 2025,
+      "matches": {
+        "缺测": "trajectory uncertainty"
+      },
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "A Spatiotemporal Trajectory Similarity Measurement Based on Error Ellipses and Stability",
+      "url": "https://doi.org/10.1145/3638985.3639023",
+      "year": 2023,
+      "matches": {
+        "缺测": "Error Ellipses"
+      },
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Extended Target Adaptive Beamforming for ISAC: A Perspective of Predictive Error Ellipse",
+      "url": "https://doi.org/10.1109/twc.2026.3652714",
+      "year": 2026,
+      "matches": {
+        "缺测": "Error Ellipse"
+      },
+      "domain": false,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "UTSM: A Trajectory Similarity Measure Considering Uncertainty Based on an Amended Ellipse Model",
+      "url": "https://doi.org/10.3390/ijgi8110518",
+      "year": 2019,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Map-Assisted 3D Indoor Localization Using Crowd-Sensing-Based Trajectory Data and Error Ellipse-Enhanced Fusion",
+      "url": "https://doi.org/10.3390/rs14184636",
+      "year": 2022,
+      "matches": {
+        "缺测": "Error Ellipse"
+      },
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    }
+  ],
+  "added": 8,
+  "file": "round-2-query-1.json"
+}
