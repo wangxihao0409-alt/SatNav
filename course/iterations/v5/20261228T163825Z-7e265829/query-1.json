@@ -1,0 +1,19 @@
+{
+  "query": "(\"unmanned aerial vehicle\") (\"flight data\") (\"retransmission\")",
+  "results": [
+    {
+      "number": "US6868314B1",
+      "title": "Unmanned aerial vehicle apparatus, system and method for retrieving data",
+      "published": "2005-03-15",
+      "priority": "2001-06-27",
+      "lang": "en"
+    },
+    {
+      "number": "CN120161761B",
+      "title": "UAV cluster collaborative flight control system and method",
+      "published": "2025-10-21",
+      "priority": "2025-03-13",
+      "lang": "zh"
+    }
+  ]
+}

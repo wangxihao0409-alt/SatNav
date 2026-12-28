@@ -1,0 +1,492 @@
+{
+  "origin": "20261228T092950Z-3675f3af",
+  "criteria": "仅按标题判断是否优先阅读。关注回路判定、轨迹误差及重建、机载日志查询与重传。不表示披露完整技术，也非独立专家标注。",
+  "labels": [
+    {
+      "url": "https://doi.org/10.1553/giscience2013s169",
+      "title": "An Adaptive Sampling Approach for Trajectories Based on the Concept of Error Ellipses",
+      "keep": 1,
+      "reason": "误差椭圆与自适应采样"
+    },
+    {
+      "url": "https://doi.org/10.1080/13658816.2020.1828591",
+      "title": "An adaptive approach for modelling the movement uncertainty in trajectory data based on the concept of error ellipses",
+      "keep": 1,
+      "reason": "误差椭圆与轨迹不确定性"
+    },
+    {
+      "url": "https://doi.org/10.1109/jstars.2025.3594730",
+      "title": "Quantification of Mars Entry Trajectory Uncertainty: Dynamic Adaptive Error Band Modeling and Multiscenario Performance Evaluation",
+      "keep": 0,
+      "reason": ""
+    },
+    {
+      "url": "https://doi.org/10.3390/engproc2024076087",
+      "title": "An Innovative Winding Number Method for Nonlinear Dynamical System Characterization",
+      "keep": 0,
+      "reason": ""
+    },
+    {
+      "url": "https://doi.org/10.1109/jstars.2025.3646151",
+      "title": "A Modified Trajectory Error Modeling Method Integrating Moving Object Velocity and Trajectory Geometry",
+      "keep": 1,
+      "reason": "轨迹误差模型"
+    },
+    {
+      "url": "https://doi.org/10.1117/12.2685480",
+      "title": "UAV trajectory design based on retransmission",
+      "keep": 1,
+      "reason": "无人机轨迹与重传"
+    },
+    {
+      "url": "https://doi.org/10.1145/3638985.3639023",
+      "title": "A Spatiotemporal Trajectory Similarity Measurement Based on Error Ellipses and Stability",
+      "keep": 1,
+      "reason": "误差椭圆度量"
+    },
+    {
+      "url": "https://doi.org/10.3390/rs14184636",
+      "title": "Map-Assisted 3D Indoor Localization Using Crowd-Sensing-Based Trajectory Data and Error Ellipse-Enhanced Fusion",
+      "keep": 0,
+      "reason": ""
+    },
+    {
+      "url": "https://doi.org/10.3846/transport.2019.8544",
+      "title": "UNMANNED AERIAL VEHICLES TRAJECTORY ANALYSIS CONSIDERING MISSING DATA",
+      "keep": 1,
+      "reason": "无人机缺失数据分析"
+    },
+    {
+      "url": "https://doi.org/10.1109/taes.1966.4501865",
+      "title": "Burst Retransmission of PCM Telemetry Data",
+      "keep": 1,
+      "reason": "遥测重传"
+    },
+    {
+      "url": "https://doi.org/10.18127/j20700814-202504-10",
+      "title": "Radio modem for wireless communication systems with unmanned aerial vehicles based on software-defined radio technology",
+      "keep": 0,
+      "reason": ""
+    },
+    {
+      "url": "https://doi.org/10.5162/etc2016/6.4",
+      "title": "6.4 - A Study on Implementation of Network Based Telemetry System Using Retransmission",
+      "keep": 1,
+      "reason": "网络遥测与重传"
+    },
+    {
+      "url": "https://doi.org/10.9766/kimst.2014.17.6.821",
+      "title": "Implementation of the Distributed Telemetry System Based on Retransmission",
+      "keep": 1,
+      "reason": "分布式遥测重传"
+    },
+    {
+      "url": "https://doi.org/10.1007/978-981-32-9941-2_91",
+      "title": "Trajectory Planning for Winding Process of Small-Sized Motor Stator Winding Robot",
+      "keep": 0,
+      "reason": ""
+    },
+    {
+      "url": "https://doi.org/10.1109/cac67268.2025.11487591",
+      "title": "Multi-Robot Trajectory Planning under Stochastic Uncertainty via Linearized Chance Constraints",
+      "keep": 0,
+      "reason": ""
+    },
+    {
+      "url": "https://doi.org/10.1109/iccar.2018.8384640",
+      "title": "NURBS based trajectory generation for an industrial five axis needle winding robot",
+      "keep": 0,
+      "reason": ""
+    },
+    {
+      "url": "https://doi.org/10.1109/lra.2026.3753844/mm1",
+      "title": "SURE: Safe Uncertainty-Aware Robot-Environment Interaction Using Trajectory Optimization_supp1-3753844.mp4",
+      "keep": 0,
+      "reason": ""
+    },
+    {
+      "url": "https://doi.org/10.1117/12.2687089",
+      "title": "Research on trajectory planning of robot automatic winding",
+      "keep": 0,
+      "reason": ""
+    },
+    {
+      "url": "https://doi.org/10.1115/imece2012-85455",
+      "title": "A New Trajectory Control of a Car-Like Wheeled Robot",
+      "keep": 0,
+      "reason": ""
+    },
+    {
+      "url": "https://doi.org/10.23860/thesis-peltier-michael-2012",
+      "title": "TRAJECTORY CONTROL OF A TWO-WHEELED ROBOT",
+      "keep": 0,
+      "reason": ""
+    },
+    {
+      "url": "https://doi.org/10.3390/ijgi8110518",
+      "title": "UTSM: A Trajectory Similarity Measure Considering Uncertainty Based on an Amended Ellipse Model",
+      "keep": 1,
+      "reason": "不确定轨迹与椭圆模型"
+    },
+    {
+      "url": "https://doi.org/10.3390/machines12050298",
+      "title": "A Walking Trajectory Tracking Control Based on Uncertainties Estimation for a Drilling Robot for Rockburst Prevention",
+      "keep": 0,
+      "reason": ""
+    },
+    {
+      "url": "https://doi.org/10.3724/sp.j.1218.2013.00194",
+      "title": "Autonomous Navigation Trajectory Evaluation Method Based on Uncertainty Analysis",
+      "keep": 1,
+      "reason": "导航轨迹不确定性评价"
+    },
+    {
+      "url": "https://doi.org/10.1007/978-981-96-5988-3_4",
+      "title": "Joint User Scheduling and UAV Trajectory Design for UAV-Aided Data Collection",
+      "keep": 0,
+      "reason": ""
+    },
+    {
+      "url": "https://doi.org/10.1007/s41693-019-00019-3",
+      "title": "Towards onsite, modular robotic carbon-fibre winding for an integrated ceiling structure",
+      "keep": 0,
+      "reason": ""
+    },
+    {
+      "url": "https://doi.org/10.1016/j.ast.2026.114268",
+      "title": "RACB: Riemannian metric learning and residual bridging for fixed-wing UAV trajectory imputation",
+      "keep": 0,
+      "reason": ""
+    },
+    {
+      "url": "https://doi.org/10.1109/globecom48099.2022.10001435",
+      "title": "UAV Trajectory Optimization for Time-Constrained Data Collection in UAV Monitoring Systems",
+      "keep": 0,
+      "reason": ""
+    },
+    {
+      "url": "https://doi.org/10.1109/iros45743.2020.9340969",
+      "title": "Choosing Classification Thresholds for Mobile Robot Coverage",
+      "keep": 0,
+      "reason": ""
+    },
+    {
+      "url": "https://doi.org/10.1109/iweca.2014.6845726",
+      "title": "Coverage path planning for mobile robot based on genetic algorithm",
+      "keep": 0,
+      "reason": ""
+    },
+    {
+      "url": "https://doi.org/10.1109/robot.2010.5509808",
+      "title": "Towards simplicial coverage repair for mobile robot teams",
+      "keep": 0,
+      "reason": ""
+    },
+    {
+      "url": "https://doi.org/10.1109/tbc.2026.3735604/mm1",
+      "title": "Viewport-Adaptive 360° Video Streaming via Stochastic Viewport Trajectory Sampling and Risk-Aware End-to-End Adaptation_supp1-3735604.pdf",
+      "keep": 0,
+      "reason": ""
+    },
+    {
+      "url": "https://doi.org/10.1109/tro.2014.2301534",
+      "title": "Online Coverage by a Tethered Autonomous Mobile Robot in Planar Unknown Environments",
+      "keep": 0,
+      "reason": ""
+    },
+    {
+      "url": "https://doi.org/10.1109/twc.2018.2878021",
+      "title": "Deployment and Trajectory Optimization of UAVs: A Quantization Theory Approach",
+      "keep": 0,
+      "reason": ""
+    },
+    {
+      "url": "https://doi.org/10.1109/twc.2026.3652714",
+      "title": "Extended Target Adaptive Beamforming for ISAC: A Perspective of Predictive Error Ellipse",
+      "keep": 0,
+      "reason": ""
+    },
+    {
+      "url": "https://doi.org/10.1177/0278364918808367",
+      "title": "Proving the existence of loops in robot trajectories",
+      "keep": 1,
+      "reason": "验证机器人轨迹中的回路"
+    },
+    {
+      "url": "https://doi.org/10.1201/b19428-10",
+      "title": "Nonignorable Missing Data Mechanisms",
+      "keep": 0,
+      "reason": ""
+    },
+    {
+      "url": "https://doi.org/10.14711/thesis-991013039829003412",
+      "title": "UAV trajectory and radio resource optimization for cached UAV wireless networks : data driven learning approach",
+      "keep": 0,
+      "reason": ""
+    },
+    {
+      "url": "https://doi.org/10.15607/rss.2013.ix.007",
+      "title": "Online Coverage by a Tethered Autonomous Mobile Robot in Planar Unknown Environments",
+      "keep": 0,
+      "reason": ""
+    },
+    {
+      "url": "https://doi.org/10.15607/rss.2017.xiii.068",
+      "title": "Evaluating Trajectory Collision Probability through Adaptive Importance Sampling for Safe Motion Planning",
+      "keep": 0,
+      "reason": ""
+    },
+    {
+      "url": "https://doi.org/10.2139/ssrn.4590570",
+      "title": "Research on Trajectory Error Motion of Manipulator and its Adaptive Evaluation Method",
+      "keep": 0,
+      "reason": ""
+    },
+    {
+      "url": "https://doi.org/10.2139/ssrn.6986551",
+      "title": "Goal oriented error estimation for adaptive sampling of PINNs",
+      "keep": 0,
+      "reason": ""
+    },
+    {
+      "url": "https://doi.org/10.2172/196477",
+      "title": "Terrain coverage of an unknown room by an autonomous mobile robot",
+      "keep": 0,
+      "reason": ""
+    },
+    {
+      "url": "https://doi.org/10.3390/pr9050806",
+      "title": "Development of an Impregnation End-Effector with Fiber Tension Monitoring for Robotic Coreless Filament Winding",
+      "keep": 0,
+      "reason": ""
+    },
+    {
+      "url": "https://doi.org/10.33915/etd.7059",
+      "title": "Analysis and Comparison of Clothoid and Dubins Algorithms for UAV Trajectory Generation",
+      "keep": 0,
+      "reason": ""
+    },
+    {
+      "url": "https://doi.org/10.35632/ajis.v28i1.345",
+      "title": "Modernity and Muslims: Toward a Selective Retrieval",
+      "keep": 0,
+      "reason": ""
+    },
+    {
+      "url": "https://doi.org/10.36227/techrxiv.173220828.85143330/v1",
+      "title": "Sensing Data Collection, UAV Trajectory Control, and Resource Allocation in UAV-Enabled Federated Learning Systems",
+      "keep": 0,
+      "reason": ""
+    },
+    {
+      "url": "https://doi.org/10.5220/0003538202360241",
+      "title": "MULTI-ROBOT COVERAGE WITH DYNAMIC COVERAGE INFORMATION COMPRESSION",
+      "keep": 0,
+      "reason": ""
+    },
+    {
+      "url": "https://doi.org/10.5220/0013455100003970",
+      "title": "Embodied AI in Mobile Robot Simulation with EyeSim: Coverage Path Planning with Large Language Models",
+      "keep": 0,
+      "reason": ""
+    },
+    {
+      "url": "https://doi.org/10.70609/g-tech.v10i1.8852",
+      "title": "YOLO-Based Pedestrian Trajectory Analysis for Zebra Crossing Safety and Suitability Evaluation Using UAV Data",
+      "keep": 0,
+      "reason": ""
+    },
+    {
+      "url": "https://openalex.org/W1488017639",
+      "title": "Gas source localisation by constructing concentration gridmaps with a mobile robot",
+      "keep": 0,
+      "reason": ""
+    },
+    {
+      "url": "https://openalex.org/W7222377968",
+      "title": "A Data-Driven Framework For UAV Trajectory Prediction And Abnormal Motion Detection Using Remote ID Telemetry",
+      "keep": 0,
+      "reason": ""
+    },
+    {
+      "url": "https://openalex.org/W7242652176",
+      "title": "Investigation of active tension control in robotic coreless filament winding",
+      "keep": 0,
+      "reason": ""
+    },
+    {
+      "url": "https://doi.org/10.1002/emp2.12121",
+      "title": "Using publicly available flight data to analyze health disparities in aeromedical retrieval",
+      "keep": 0,
+      "reason": ""
+    },
+    {
+      "url": "https://doi.org/10.1007/978-3-031-93511-4_9",
+      "title": "Forensic Analysis of Drone and UAV Telemetry Logs",
+      "keep": 1,
+      "reason": "无人机遥测日志"
+    },
+    {
+      "url": "https://doi.org/10.1007/978-3-642-41610-1_159-2",
+      "title": "Sensors for Mobile Robots",
+      "keep": 0,
+      "reason": ""
+    },
+    {
+      "url": "https://doi.org/10.1109/access.2021.3138048",
+      "title": "A Survey on Spectrum Management for Unmanned Aerial Vehicles (UAVs)",
+      "keep": 0,
+      "reason": ""
+    },
+    {
+      "url": "https://doi.org/10.1109/comst.2018.2856587",
+      "title": "A Survey of Channel Modeling for UAV Communications",
+      "keep": 0,
+      "reason": ""
+    },
+    {
+      "url": "https://doi.org/10.1109/jiot.2022.3176903",
+      "title": "UAV-Assisted Data Collection for Internet of Things: A Survey",
+      "keep": 0,
+      "reason": ""
+    },
+    {
+      "url": "https://doi.org/10.1109/lra.2018.2803814",
+      "title": "Resource-Performance Tradeoff Analysis for Mobile Robots",
+      "keep": 0,
+      "reason": ""
+    },
+    {
+      "url": "https://doi.org/10.21236/ada623756",
+      "title": "Enhanced Query Data Recorder - A Next Generation Flight Recorder Built Around the iNET Standards",
+      "keep": 1,
+      "reason": "按需查询飞行记录"
+    },
+    {
+      "url": "https://doi.org/10.2139/ssrn.7114098",
+      "title": "Cognitive Denial of Service (C-DoS): Exploiting Operator Trust via Telemetry Manipulation in UAV Ground Control Stations",
+      "keep": 0,
+      "reason": ""
+    },
+    {
+      "url": "https://doi.org/10.2514/6.2005-2659",
+      "title": "Automating CapCom Using Mobile Agents and Robotic Assistants",
+      "keep": 0,
+      "reason": ""
+    },
+    {
+      "url": "https://doi.org/10.29019/enfoqueute.1032",
+      "title": "Investigation of Wind Effects on UAV Adaptive PID Based MPC Control System",
+      "keep": 0,
+      "reason": ""
+    },
+    {
+      "url": "https://doi.org/10.31227/osf.io/9bm5g",
+      "title": "Analysis of Performance of 433 MHz Telemetry Devices for Data Transmission in Unmanned Aerial Vehicle (UAV)",
+      "keep": 0,
+      "reason": ""
+    },
+    {
+      "url": "https://doi.org/10.3390/app13010670",
+      "title": "ReconTraj4Drones: A Framework for the Reconstruction and Semantic Modeling of UAVs’ Trajectories on MovingPandas",
+      "keep": 1,
+      "reason": "无人机轨迹重建"
+    },
+    {
+      "url": "https://doi.org/10.3390/app15126530",
+      "title": "Retractable Wireless Charging Windings for Inspection Robots",
+      "keep": 0,
+      "reason": ""
+    },
+    {
+      "url": "https://doi.org/10.3390/s19235170",
+      "title": "A Survey on Machine-Learning Techniques for UAV-Based Communications",
+      "keep": 0,
+      "reason": ""
+    },
+    {
+      "url": "https://doi.org/10.3390/s26237368",
+      "title": "A Vulnerability Analysis of the SiK Telemetry Module in the Context of UAV Operation Disruption: A Case Study",
+      "keep": 0,
+      "reason": ""
+    },
+    {
+      "url": "https://doi.org/10.48550/arxiv.2607.23220",
+      "title": "Embedded Firmware Development for Flight Control, Telemetry, and Video Streaming for DIY UAV Research",
+      "keep": 0,
+      "reason": ""
+    },
+    {
+      "url": "https://doi.org/10.5162/etc2014/5.1",
+      "title": "5.1 - Academic experiences with an 802.15.4 based telemetry system for UAV applications",
+      "keep": 0,
+      "reason": ""
+    },
+    {
+      "url": "https://doi.org/10.5162/etc2016/5.4",
+      "title": "5.4 - Multi-Band (Ku, C, Wideband - Satcom, Narrowband Satcom) Telemetry Test System for UAV Application",
+      "keep": 0,
+      "reason": ""
+    },
+    {
+      "url": "https://doi.org/10.5194/acp-14-2015-2014",
+      "title": "Comparison of MODIS 3 km and 10 km resolution aerosol optical depth retrievals over land with airborne sunphotometer measurements during ARCTAS summer 2008",
+      "keep": 0,
+      "reason": ""
+    },
+    {
+      "url": "https://doi.org/10.5281/zenodo.24152307",
+      "title": "Data and code for Selectivity and warning-time costs of missing-input tolerance in two insect-inspired looming detectors",
+      "keep": 0,
+      "reason": ""
+    },
+    {
+      "url": "https://openalex.org/W2097189134",
+      "title": "Autonomous Surface Exploration for Mobile Robots",
+      "keep": 0,
+      "reason": ""
+    },
+    {
+      "url": "https://openalex.org/W216278846",
+      "title": "A spatially variable light-frequency-selective component-based, airborne pushbroom imaging spectrometer for the water environment",
+      "keep": 0,
+      "reason": ""
+    },
+    {
+      "url": "https://openalex.org/W2786809553",
+      "title": "Evaluation of on-line topological coverage path planning for mobile cleaning robots",
+      "keep": 0,
+      "reason": ""
+    },
+    {
+      "url": "https://doi.org/10.7554/elife.15716.010",
+      "title": "Figure 2—source data 1. Copy number estimation used for the geo-climatic associations and GWASs.",
+      "keep": 0,
+      "reason": ""
+    },
+    {
+      "url": "https://doi.org/10.1109/milcom.1998.726961",
+      "title": "Asynchronous error event sampling: an adaptive importance sampling technique for fast measurement of low error rates in digital communication systems",
+      "keep": 0,
+      "reason": ""
+    },
+    {
+      "url": "https://doi.org/10.48550/arxiv.2501.00309",
+      "title": "Retrieval-Augmented Generation with Graphs (GraphRAG)",
+      "keep": 0,
+      "reason": ""
+    },
+    {
+      "url": "https://doi.org/10.55708/js0509001",
+      "title": "Retrieval-Augmented Reliability-Aware Selective Inference for Visual Classification",
+      "keep": 0,
+      "reason": ""
+    },
+    {
+      "url": "https://doi.org/10.2139/ssrn.4775108",
+      "title": "Simulation Study on the Cutting Trajectory of Ball-End Tools Based on Winding Number",
+      "keep": 0,
+      "reason": ""
+    }
+  ]
+}

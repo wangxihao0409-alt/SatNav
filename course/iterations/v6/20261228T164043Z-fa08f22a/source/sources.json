@@ -1,0 +1,50 @@
+[
+  [
+    "SatNav",
+    "https://arxiv.org/html/2609.31507#S5",
+    "Boundary full loop UAV STOP",
+    "原评测考察离开与返回，未在 Success 中核对绕数。"
+  ],
+  [
+    "FaB-Fly",
+    "https://arxiv.org/abs/2612.01211",
+    "UAV navigation backtracking",
+    "空中视觉语言导航已有回退策略。"
+  ],
+  [
+    "Winding Number",
+    "https://jeffe.cs.illinois.edu/teaching/comptop/2020/notes/02-winding-number.html",
+    "winding number homotopy",
+    "绕数与同伦是已有数学工具。"
+  ],
+  [
+    "Probabilistic potential path trees",
+    "https://www.sciencedirect.com/science/article/abs/pii/S0966692312000804",
+    "trajectory uncertainty potential path",
+    "跟踪数据已有潜在路径建模。"
+  ],
+  [
+    "CN111928825B",
+    "https://patents.google.com/patent/CN111928825B/en",
+    "UAV orbit inspection circle",
+    "连续环绕倾斜摄影航线。"
+  ],
+  [
+    "WO2020014909A1",
+    "https://patents.google.com/patent/WO2020014909A1/zh",
+    "UAV orbit camera",
+    "多视角目标建模与环绕拍摄调整。"
+  ],
+  [
+    "US11532125B2",
+    "https://patents.google.com/patent/US11532125B2/en",
+    "UAV inspection coverage",
+    "已有三维模型覆盖航线规划。"
+  ],
+  [
+    "CN123195115A",
+    "https://patents.google.com/patent/CN123195115A/zh",
+    "UAV trajectory uncertainty deviation",
+    "视觉轨迹增量偏差修正。"
+  ]
+]

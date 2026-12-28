@@ -1,0 +1,21 @@
+{
+  "utc": "2026-12-28T16:40:43.907825+00:00",
+  "git": {
+    "head": "5bfdabcd42ec01bb527add2239c44b7228668181",
+    "changes": ""
+  },
+  "version": 6,
+  "mode": "semantic",
+  "parent": "20261228T092950Z-3675f3af",
+  "queries": {
+    "回路核验": "Verify that a robot completed a loop around an object under bounded position uncertainty",
+    "缺测重建": "Recover missing GPS samples and reconstruct incomplete drone flight paths",
+    "误差控制": "Adaptive sampling based on trajectory uncertainty and geometric error bounds",
+    "补传": "On demand transmission of lost telemetry packets and flight log data"
+  },
+  "model_revision": "751bff37182d3f1213fa05d7196b954e230abad9",
+  "files": {
+    "tokenizer.json": "da0e79933b9ed51798a3ae27893d3c5fa4a201126cef75586296df9b4d2c62a0",
+    "onnx/model_quantized.onnx": "afdb6f1a0e45b715d0bb9b11772f032c399babd23bfc31fed1c170afc848bdb1"
+  }
+}

@@ -1,0 +1,936 @@
+[
+  {
+    "title": "An Adaptive Sampling Approach for Trajectories Based on the Concept of Error Ellipses",
+    "url": "https://doi.org/10.1553/giscience2013s169",
+    "year": 2013,
+    "matches": {
+      "缺测": "Error Ellipses",
+      "补查": "Adaptive Sampling"
+    },
+    "domain": true,
+    "basis": "标题与摘要",
+    "sources": [
+      "OpenAlex",
+      "Crossref"
+    ]
+  },
+  {
+    "title": "An adaptive approach for modelling the movement uncertainty in trajectory data based on the concept of error ellipses",
+    "url": "https://doi.org/10.1080/13658816.2020.1828591",
+    "year": 2020,
+    "matches": {
+      "缺测": "error ellipses"
+    },
+    "domain": true,
+    "basis": "标题与摘要",
+    "sources": [
+      "OpenAlex",
+      "Crossref"
+    ]
+  },
+  {
+    "title": "Quantification of Mars Entry Trajectory Uncertainty: Dynamic Adaptive Error Band Modeling and Multiscenario Performance Evaluation",
+    "url": "https://doi.org/10.1109/jstars.2025.3594730",
+    "year": 2025,
+    "matches": {
+      "缺测": "Trajectory Uncertainty"
+    },
+    "domain": true,
+    "basis": "标题与摘要",
+    "sources": [
+      "OpenAlex"
+    ]
+  },
+  {
+    "title": "An Innovative Winding Number Method for Nonlinear Dynamical System Characterization",
+    "url": "https://doi.org/10.3390/engproc2024076087",
+    "year": 2024,
+    "matches": {
+      "绕向": "Winding Number"
+    },
+    "domain": true,
+    "basis": "标题与摘要",
+    "sources": [
+      "OpenAlex"
+    ]
+  },
+  {
+    "title": "A Modified Trajectory Error Modeling Method Integrating Moving Object Velocity and Trajectory Geometry",
+    "url": "https://doi.org/10.1109/jstars.2025.3646151",
+    "year": 2025,
+    "matches": {
+      "缺测": "trajectory uncertainty"
+    },
+    "domain": true,
+    "basis": "标题与摘要",
+    "sources": [
+      "OpenAlex"
+    ]
+  },
+  {
+    "title": "UAV trajectory design based on retransmission",
+    "url": "https://doi.org/10.1117/12.2685480",
+    "year": 2023,
+    "matches": {
+      "补查": "retransmission"
+    },
+    "domain": true,
+    "basis": "仅标题",
+    "sources": [
+      "Crossref"
+    ]
+  },
+  {
+    "title": "A Spatiotemporal Trajectory Similarity Measurement Based on Error Ellipses and Stability",
+    "url": "https://doi.org/10.1145/3638985.3639023",
+    "year": 2023,
+    "matches": {
+      "缺测": "Error Ellipses"
+    },
+    "domain": true,
+    "basis": "标题与摘要",
+    "sources": [
+      "OpenAlex",
+      "Crossref"
+    ]
+  },
+  {
+    "title": "Map-Assisted 3D Indoor Localization Using Crowd-Sensing-Based Trajectory Data and Error Ellipse-Enhanced Fusion",
+    "url": "https://doi.org/10.3390/rs14184636",
+    "year": 2022,
+    "matches": {
+      "缺测": "Error Ellipse"
+    },
+    "domain": true,
+    "basis": "标题与摘要",
+    "sources": [
+      "OpenAlex"
+    ]
+  },
+  {
+    "title": "UNMANNED AERIAL VEHICLES TRAJECTORY ANALYSIS CONSIDERING MISSING DATA",
+    "url": "https://doi.org/10.3846/transport.2019.8544",
+    "year": 2019,
+    "matches": {
+      "缺测": "MISSING DATA"
+    },
+    "domain": true,
+    "basis": "标题与摘要",
+    "sources": [
+      "OpenAlex",
+      "Crossref"
+    ]
+  },
+  {
+    "title": "Burst Retransmission of PCM Telemetry Data",
+    "url": "https://doi.org/10.1109/taes.1966.4501865",
+    "year": 1966,
+    "matches": {
+      "补查": "Retransmission"
+    },
+    "domain": true,
+    "basis": "仅标题",
+    "sources": [
+      "Crossref"
+    ]
+  },
+  {
+    "title": "Radio modem for wireless communication systems with unmanned aerial vehicles based on software-defined radio technology",
+    "url": "https://doi.org/10.18127/j20700814-202504-10",
+    "year": 2025,
+    "matches": {
+      "补查": "retransmission"
+    },
+    "domain": true,
+    "basis": "标题与摘要",
+    "sources": [
+      "OpenAlex"
+    ]
+  },
+  {
+    "title": "6.4 - A Study on Implementation of Network Based Telemetry System Using Retransmission",
+    "url": "https://doi.org/10.5162/etc2016/6.4",
+    "year": 2016,
+    "matches": {
+      "补查": "Retransmission"
+    },
+    "domain": true,
+    "basis": "标题与摘要",
+    "sources": [
+      "OpenAlex",
+      "Crossref"
+    ]
+  },
+  {
+    "title": "Implementation of the Distributed Telemetry System Based on Retransmission",
+    "url": "https://doi.org/10.9766/kimst.2014.17.6.821",
+    "year": 2014,
+    "matches": {
+      "补查": "Retransmission"
+    },
+    "domain": true,
+    "basis": "标题与摘要",
+    "sources": [
+      "OpenAlex"
+    ]
+  },
+  {
+    "title": "Trajectory Planning for Winding Process of Small-Sized Motor Stator Winding Robot",
+    "url": "https://doi.org/10.1007/978-981-32-9941-2_91",
+    "year": 2019,
+    "matches": {},
+    "domain": true,
+    "basis": "仅标题",
+    "sources": [
+      "Crossref"
+    ]
+  },
+  {
+    "title": "Multi-Robot Trajectory Planning under Stochastic Uncertainty via Linearized Chance Constraints",
+    "url": "https://doi.org/10.1109/cac67268.2025.11487591",
+    "year": 2025,
+    "matches": {},
+    "domain": true,
+    "basis": "仅标题",
+    "sources": [
+      "Crossref"
+    ]
+  },
+  {
+    "title": "NURBS based trajectory generation for an industrial five axis needle winding robot",
+    "url": "https://doi.org/10.1109/iccar.2018.8384640",
+    "year": 2018,
+    "matches": {},
+    "domain": true,
+    "basis": "仅标题",
+    "sources": [
+      "Crossref"
+    ]
+  },
+  {
+    "title": "SURE: Safe Uncertainty-Aware Robot-Environment Interaction Using Trajectory Optimization_supp1-3753844.mp4",
+    "url": "https://doi.org/10.1109/lra.2026.3753844/mm1",
+    "year": null,
+    "matches": {},
+    "domain": true,
+    "basis": "仅标题",
+    "sources": [
+      "Crossref"
+    ]
+  },
+  {
+    "title": "Research on trajectory planning of robot automatic winding",
+    "url": "https://doi.org/10.1117/12.2687089",
+    "year": 2023,
+    "matches": {},
+    "domain": true,
+    "basis": "仅标题",
+    "sources": [
+      "Crossref"
+    ]
+  },
+  {
+    "title": "A New Trajectory Control of a Car-Like Wheeled Robot",
+    "url": "https://doi.org/10.1115/imece2012-85455",
+    "year": 2012,
+    "matches": {},
+    "domain": true,
+    "basis": "标题与摘要",
+    "sources": [
+      "Crossref"
+    ]
+  },
+  {
+    "title": "TRAJECTORY CONTROL OF A TWO-WHEELED ROBOT",
+    "url": "https://doi.org/10.23860/thesis-peltier-michael-2012",
+    "year": 2012,
+    "matches": {},
+    "domain": true,
+    "basis": "标题与摘要",
+    "sources": [
+      "OpenAlex"
+    ]
+  },
+  {
+    "title": "UTSM: A Trajectory Similarity Measure Considering Uncertainty Based on an Amended Ellipse Model",
+    "url": "https://doi.org/10.3390/ijgi8110518",
+    "year": 2019,
+    "matches": {},
+    "domain": true,
+    "basis": "标题与摘要",
+    "sources": [
+      "OpenAlex"
+    ]
+  },
+  {
+    "title": "A Walking Trajectory Tracking Control Based on Uncertainties Estimation for a Drilling Robot for Rockburst Prevention",
+    "url": "https://doi.org/10.3390/machines12050298",
+    "year": 2024,
+    "matches": {},
+    "domain": true,
+    "basis": "标题与摘要",
+    "sources": [
+      "OpenAlex"
+    ]
+  },
+  {
+    "title": "Autonomous Navigation Trajectory Evaluation Method Based on Uncertainty Analysis",
+    "url": "https://doi.org/10.3724/sp.j.1218.2013.00194",
+    "year": 2013,
+    "matches": {},
+    "domain": true,
+    "basis": "仅标题",
+    "sources": [
+      "Crossref"
+    ]
+  },
+  {
+    "title": "Joint User Scheduling and UAV Trajectory Design for UAV-Aided Data Collection",
+    "url": "https://doi.org/10.1007/978-981-96-5988-3_4",
+    "year": 2025,
+    "matches": {},
+    "domain": true,
+    "basis": "仅标题",
+    "sources": [
+      "Crossref"
+    ]
+  },
+  {
+    "title": "Towards onsite, modular robotic carbon-fibre winding for an integrated ceiling structure",
+    "url": "https://doi.org/10.1007/s41693-019-00019-3",
+    "year": 2019,
+    "matches": {},
+    "domain": true,
+    "basis": "标题与摘要",
+    "sources": [
+      "OpenAlex"
+    ]
+  },
+  {
+    "title": "RACB: Riemannian metric learning and residual bridging for fixed-wing UAV trajectory imputation",
+    "url": "https://doi.org/10.1016/j.ast.2026.114268",
+    "year": 2026,
+    "matches": {},
+    "domain": true,
+    "basis": "仅标题",
+    "sources": [
+      "OpenAlex"
+    ]
+  },
+  {
+    "title": "UAV Trajectory Optimization for Time-Constrained Data Collection in UAV Monitoring Systems",
+    "url": "https://doi.org/10.1109/globecom48099.2022.10001435",
+    "year": 2022,
+    "matches": {},
+    "domain": true,
+    "basis": "仅标题",
+    "sources": [
+      "Crossref"
+    ]
+  },
+  {
+    "title": "Choosing Classification Thresholds for Mobile Robot Coverage",
+    "url": "https://doi.org/10.1109/iros45743.2020.9340969",
+    "year": 2020,
+    "matches": {},
+    "domain": true,
+    "basis": "仅标题",
+    "sources": [
+      "Crossref"
+    ]
+  },
+  {
+    "title": "Coverage path planning for mobile robot based on genetic algorithm",
+    "url": "https://doi.org/10.1109/iweca.2014.6845726",
+    "year": 2014,
+    "matches": {},
+    "domain": true,
+    "basis": "仅标题",
+    "sources": [
+      "Crossref"
+    ]
+  },
+  {
+    "title": "Towards simplicial coverage repair for mobile robot teams",
+    "url": "https://doi.org/10.1109/robot.2010.5509808",
+    "year": 2010,
+    "matches": {},
+    "domain": true,
+    "basis": "仅标题",
+    "sources": [
+      "Crossref"
+    ]
+  },
+  {
+    "title": "Viewport-Adaptive 360° Video Streaming via Stochastic Viewport Trajectory Sampling and Risk-Aware End-to-End Adaptation_supp1-3735604.pdf",
+    "url": "https://doi.org/10.1109/tbc.2026.3735604/mm1",
+    "year": null,
+    "matches": {},
+    "domain": true,
+    "basis": "仅标题",
+    "sources": [
+      "Crossref"
+    ]
+  },
+  {
+    "title": "Online Coverage by a Tethered Autonomous Mobile Robot in Planar Unknown Environments",
+    "url": "https://doi.org/10.1109/tro.2014.2301534",
+    "year": 2014,
+    "matches": {},
+    "domain": true,
+    "basis": "仅标题",
+    "sources": [
+      "Crossref"
+    ]
+  },
+  {
+    "title": "Deployment and Trajectory Optimization of UAVs: A Quantization Theory Approach",
+    "url": "https://doi.org/10.1109/twc.2018.2878021",
+    "year": 2018,
+    "matches": {},
+    "domain": true,
+    "basis": "标题与摘要",
+    "sources": [
+      "OpenAlex"
+    ]
+  },
+  {
+    "title": "Extended Target Adaptive Beamforming for ISAC: A Perspective of Predictive Error Ellipse",
+    "url": "https://doi.org/10.1109/twc.2026.3652714",
+    "year": 2026,
+    "matches": {
+      "缺测": "Error Ellipse"
+    },
+    "domain": false,
+    "basis": "标题与摘要",
+    "sources": [
+      "OpenAlex"
+    ]
+  },
+  {
+    "title": "Proving the existence of loops in robot trajectories",
+    "url": "https://doi.org/10.1177/0278364918808367",
+    "year": 2018,
+    "matches": {},
+    "domain": true,
+    "basis": "标题与摘要",
+    "sources": [
+      "OpenAlex"
+    ]
+  },
+  {
+    "title": "Nonignorable Missing Data Mechanisms",
+    "url": "https://doi.org/10.1201/b19428-10",
+    "year": 2015,
+    "matches": {
+      "缺测": "Missing Data"
+    },
+    "domain": false,
+    "basis": "仅标题",
+    "sources": [
+      "Crossref"
+    ]
+  },
+  {
+    "title": "UAV trajectory and radio resource optimization for cached UAV wireless networks : data driven learning approach",
+    "url": "https://doi.org/10.14711/thesis-991013039829003412",
+    "year": null,
+    "matches": {},
+    "domain": true,
+    "basis": "仅标题",
+    "sources": [
+      "Crossref"
+    ]
+  },
+  {
+    "title": "Online Coverage by a Tethered Autonomous Mobile Robot in Planar Unknown Environments",
+    "url": "https://doi.org/10.15607/rss.2013.ix.007",
+    "year": 2013,
+    "matches": {},
+    "domain": true,
+    "basis": "仅标题",
+    "sources": [
+      "Crossref"
+    ]
+  },
+  {
+    "title": "Evaluating Trajectory Collision Probability through Adaptive Importance Sampling for Safe Motion Planning",
+    "url": "https://doi.org/10.15607/rss.2017.xiii.068",
+    "year": 2017,
+    "matches": {},
+    "domain": true,
+    "basis": "仅标题",
+    "sources": [
+      "Crossref"
+    ]
+  },
+  {
+    "title": "Research on Trajectory Error Motion of Manipulator and its Adaptive Evaluation Method",
+    "url": "https://doi.org/10.2139/ssrn.4590570",
+    "year": 2023,
+    "matches": {},
+    "domain": true,
+    "basis": "仅标题",
+    "sources": [
+      "Crossref"
+    ]
+  },
+  {
+    "title": "Goal oriented error estimation for adaptive sampling of PINNs",
+    "url": "https://doi.org/10.2139/ssrn.6986551",
+    "year": 2026,
+    "matches": {
+      "补查": "adaptive sampling"
+    },
+    "domain": false,
+    "basis": "标题与摘要",
+    "sources": [
+      "Crossref"
+    ]
+  },
+  {
+    "title": "Terrain coverage of an unknown room by an autonomous mobile robot",
+    "url": "https://doi.org/10.2172/196477",
+    "year": 1995,
+    "matches": {},
+    "domain": true,
+    "basis": "标题与摘要",
+    "sources": [
+      "Crossref"
+    ]
+  },
+  {
+    "title": "Development of an Impregnation End-Effector with Fiber Tension Monitoring for Robotic Coreless Filament Winding",
+    "url": "https://doi.org/10.3390/pr9050806",
+    "year": 2021,
+    "matches": {},
+    "domain": true,
+    "basis": "标题与摘要",
+    "sources": [
+      "OpenAlex"
+    ]
+  },
+  {
+    "title": "Analysis and Comparison of Clothoid and Dubins Algorithms for UAV Trajectory Generation",
+    "url": "https://doi.org/10.33915/etd.7059",
+    "year": 2014,
+    "matches": {},
+    "domain": true,
+    "basis": "标题与摘要",
+    "sources": [
+      "OpenAlex",
+      "Crossref"
+    ]
+  },
+  {
+    "title": "Modernity and Muslims: Toward a Selective Retrieval",
+    "url": "https://doi.org/10.35632/ajis.v28i1.345",
+    "year": 2011,
+    "matches": {
+      "补查": "Selective Retrieval"
+    },
+    "domain": false,
+    "basis": "标题与摘要",
+    "sources": [
+      "OpenAlex"
+    ]
+  },
+  {
+    "title": "Sensing Data Collection, UAV Trajectory Control, and Resource Allocation in UAV-Enabled Federated Learning Systems",
+    "url": "https://doi.org/10.36227/techrxiv.173220828.85143330/v1",
+    "year": 2024,
+    "matches": {},
+    "domain": true,
+    "basis": "标题与摘要",
+    "sources": [
+      "Crossref"
+    ]
+  },
+  {
+    "title": "MULTI-ROBOT COVERAGE WITH DYNAMIC COVERAGE INFORMATION COMPRESSION",
+    "url": "https://doi.org/10.5220/0003538202360241",
+    "year": 2011,
+    "matches": {},
+    "domain": true,
+    "basis": "标题与摘要",
+    "sources": [
+      "OpenAlex"
+    ]
+  },
+  {
+    "title": "Embodied AI in Mobile Robot Simulation with EyeSim: Coverage Path Planning with Large Language Models",
+    "url": "https://doi.org/10.5220/0013455100003970",
+    "year": 2025,
+    "matches": {},
+    "domain": true,
+    "basis": "仅标题",
+    "sources": [
+      "Crossref"
+    ]
+  },
+  {
+    "title": "YOLO-Based Pedestrian Trajectory Analysis for Zebra Crossing Safety and Suitability Evaluation Using UAV Data",
+    "url": "https://doi.org/10.70609/g-tech.v10i1.8852",
+    "year": 2026,
+    "matches": {},
+    "domain": true,
+    "basis": "标题与摘要",
+    "sources": [
+      "Crossref"
+    ]
+  },
+  {
+    "title": "Gas source localisation by constructing concentration gridmaps with a mobile robot",
+    "url": "https://openalex.org/W1488017639",
+    "year": 2003,
+    "matches": {},
+    "domain": true,
+    "basis": "标题与摘要",
+    "sources": [
+      "OpenAlex"
+    ]
+  },
+  {
+    "title": "A Data-Driven Framework For UAV Trajectory Prediction And Abnormal Motion Detection Using Remote ID Telemetry",
+    "url": "https://openalex.org/W7222377968",
+    "year": 2026,
+    "matches": {},
+    "domain": true,
+    "basis": "标题与摘要",
+    "sources": [
+      "OpenAlex"
+    ]
+  },
+  {
+    "title": "Investigation of active tension control in robotic coreless filament winding",
+    "url": "https://openalex.org/W7242652176",
+    "year": null,
+    "matches": {},
+    "domain": true,
+    "basis": "标题与摘要",
+    "sources": [
+      "OpenAlex"
+    ]
+  },
+  {
+    "title": "Using publicly available flight data to analyze health disparities in aeromedical retrieval",
+    "url": "https://doi.org/10.1002/emp2.12121",
+    "year": 2020,
+    "matches": {},
+    "domain": true,
+    "basis": "标题与摘要",
+    "sources": [
+      "OpenAlex"
+    ]
+  },
+  {
+    "title": "Forensic Analysis of Drone and UAV Telemetry Logs",
+    "url": "https://doi.org/10.1007/978-3-031-93511-4_9",
+    "year": 2025,
+    "matches": {},
+    "domain": true,
+    "basis": "仅标题",
+    "sources": [
+      "Crossref"
+    ]
+  },
+  {
+    "title": "Sensors for Mobile Robots",
+    "url": "https://doi.org/10.1007/978-3-642-41610-1_159-2",
+    "year": 2022,
+    "matches": {},
+    "domain": true,
+    "basis": "仅标题",
+    "sources": [
+      "OpenAlex"
+    ]
+  },
+  {
+    "title": "A Survey on Spectrum Management for Unmanned Aerial Vehicles (UAVs)",
+    "url": "https://doi.org/10.1109/access.2021.3138048",
+    "year": 2021,
+    "matches": {},
+    "domain": true,
+    "basis": "标题与摘要",
+    "sources": [
+      "OpenAlex"
+    ]
+  },
+  {
+    "title": "A Survey of Channel Modeling for UAV Communications",
+    "url": "https://doi.org/10.1109/comst.2018.2856587",
+    "year": 2018,
+    "matches": {},
+    "domain": true,
+    "basis": "标题与摘要",
+    "sources": [
+      "OpenAlex"
+    ]
+  },
+  {
+    "title": "UAV-Assisted Data Collection for Internet of Things: A Survey",
+    "url": "https://doi.org/10.1109/jiot.2022.3176903",
+    "year": 2022,
+    "matches": {},
+    "domain": true,
+    "basis": "标题与摘要",
+    "sources": [
+      "OpenAlex"
+    ]
+  },
+  {
+    "title": "Resource-Performance Tradeoff Analysis for Mobile Robots",
+    "url": "https://doi.org/10.1109/lra.2018.2803814",
+    "year": 2018,
+    "matches": {},
+    "domain": true,
+    "basis": "标题与摘要",
+    "sources": [
+      "OpenAlex"
+    ]
+  },
+  {
+    "title": "Enhanced Query Data Recorder - A Next Generation Flight Recorder Built Around the iNET Standards",
+    "url": "https://doi.org/10.21236/ada623756",
+    "year": 2014,
+    "matches": {},
+    "domain": true,
+    "basis": "标题与摘要",
+    "sources": [
+      "OpenAlex"
+    ]
+  },
+  {
+    "title": "Cognitive Denial of Service (C-DoS): Exploiting Operator Trust via Telemetry Manipulation in UAV Ground Control Stations",
+    "url": "https://doi.org/10.2139/ssrn.7114098",
+    "year": 2026,
+    "matches": {},
+    "domain": true,
+    "basis": "标题与摘要",
+    "sources": [
+      "Crossref"
+    ]
+  },
+  {
+    "title": "Automating CapCom Using Mobile Agents and Robotic Assistants",
+    "url": "https://doi.org/10.2514/6.2005-2659",
+    "year": 2005,
+    "matches": {},
+    "domain": true,
+    "basis": "标题与摘要",
+    "sources": [
+      "OpenAlex"
+    ]
+  },
+  {
+    "title": "Investigation of Wind Effects on UAV Adaptive PID Based MPC Control System",
+    "url": "https://doi.org/10.29019/enfoqueute.1032",
+    "year": 2024,
+    "matches": {},
+    "domain": true,
+    "basis": "标题与摘要",
+    "sources": [
+      "OpenAlex"
+    ]
+  },
+  {
+    "title": "Analysis of Performance of 433 MHz Telemetry Devices for Data Transmission in Unmanned Aerial Vehicle (UAV)",
+    "url": "https://doi.org/10.31227/osf.io/9bm5g",
+    "year": 2020,
+    "matches": {},
+    "domain": true,
+    "basis": "标题与摘要",
+    "sources": [
+      "Crossref"
+    ]
+  },
+  {
+    "title": "ReconTraj4Drones: A Framework for the Reconstruction and Semantic Modeling of UAVs’ Trajectories on MovingPandas",
+    "url": "https://doi.org/10.3390/app13010670",
+    "year": 2023,
+    "matches": {},
+    "domain": true,
+    "basis": "标题与摘要",
+    "sources": [
+      "OpenAlex"
+    ]
+  },
+  {
+    "title": "Retractable Wireless Charging Windings for Inspection Robots",
+    "url": "https://doi.org/10.3390/app15126530",
+    "year": 2025,
+    "matches": {},
+    "domain": true,
+    "basis": "标题与摘要",
+    "sources": [
+      "OpenAlex"
+    ]
+  },
+  {
+    "title": "A Survey on Machine-Learning Techniques for UAV-Based Communications",
+    "url": "https://doi.org/10.3390/s19235170",
+    "year": 2019,
+    "matches": {},
+    "domain": true,
+    "basis": "标题与摘要",
+    "sources": [
+      "OpenAlex"
+    ]
+  },
+  {
+    "title": "A Vulnerability Analysis of the SiK Telemetry Module in the Context of UAV Operation Disruption: A Case Study",
+    "url": "https://doi.org/10.3390/s26237368",
+    "year": 2026,
+    "matches": {},
+    "domain": true,
+    "basis": "标题与摘要",
+    "sources": [
+      "OpenAlex"
+    ]
+  },
+  {
+    "title": "Embedded Firmware Development for Flight Control, Telemetry, and Video Streaming for DIY UAV Research",
+    "url": "https://doi.org/10.48550/arxiv.2607.23220",
+    "year": 2026,
+    "matches": {},
+    "domain": true,
+    "basis": "标题与摘要",
+    "sources": [
+      "OpenAlex"
+    ]
+  },
+  {
+    "title": "5.1 - Academic experiences with an 802.15.4 based telemetry system for UAV applications",
+    "url": "https://doi.org/10.5162/etc2014/5.1",
+    "year": 2014,
+    "matches": {},
+    "domain": true,
+    "basis": "仅标题",
+    "sources": [
+      "Crossref"
+    ]
+  },
+  {
+    "title": "5.4 - Multi-Band (Ku, C, Wideband - Satcom, Narrowband Satcom) Telemetry Test System for UAV Application",
+    "url": "https://doi.org/10.5162/etc2016/5.4",
+    "year": 2016,
+    "matches": {},
+    "domain": true,
+    "basis": "仅标题",
+    "sources": [
+      "Crossref"
+    ]
+  },
+  {
+    "title": "Comparison of MODIS 3 km and 10 km resolution aerosol optical depth retrievals over land with airborne sunphotometer measurements during ARCTAS summer 2008",
+    "url": "https://doi.org/10.5194/acp-14-2015-2014",
+    "year": 2014,
+    "matches": {},
+    "domain": true,
+    "basis": "标题与摘要",
+    "sources": [
+      "OpenAlex"
+    ]
+  },
+  {
+    "title": "Data and code for Selectivity and warning-time costs of missing-input tolerance in two insect-inspired looming detectors",
+    "url": "https://doi.org/10.5281/zenodo.24152307",
+    "year": 2026,
+    "matches": {},
+    "domain": true,
+    "basis": "标题与摘要",
+    "sources": [
+      "OpenAlex"
+    ]
+  },
+  {
+    "title": "Autonomous Surface Exploration for Mobile Robots",
+    "url": "https://openalex.org/W2097189134",
+    "year": 2011,
+    "matches": {},
+    "domain": true,
+    "basis": "仅标题",
+    "sources": [
+      "OpenAlex"
+    ]
+  },
+  {
+    "title": "A spatially variable light-frequency-selective component-based, airborne pushbroom imaging spectrometer for the water environment",
+    "url": "https://openalex.org/W216278846",
+    "year": 1993,
+    "matches": {},
+    "domain": true,
+    "basis": "标题与摘要",
+    "sources": [
+      "OpenAlex"
+    ]
+  },
+  {
+    "title": "Evaluation of on-line topological coverage path planning for mobile cleaning robots",
+    "url": "https://openalex.org/W2786809553",
+    "year": 2014,
+    "matches": {},
+    "domain": true,
+    "basis": "仅标题",
+    "sources": [
+      "OpenAlex"
+    ]
+  },
+  {
+    "title": "Figure 2—source data 1. Copy number estimation used for the geo-climatic associations and GWASs.",
+    "url": "https://doi.org/10.7554/elife.15716.010",
+    "year": null,
+    "matches": {},
+    "domain": false,
+    "basis": "仅标题",
+    "sources": [
+      "Crossref"
+    ]
+  },
+  {
+    "title": "Asynchronous error event sampling: an adaptive importance sampling technique for fast measurement of low error rates in digital communication systems",
+    "url": "https://doi.org/10.1109/milcom.1998.726961",
+    "year": null,
+    "matches": {},
+    "domain": false,
+    "basis": "仅标题",
+    "sources": [
+      "Crossref"
+    ]
+  },
+  {
+    "title": "Retrieval-Augmented Generation with Graphs (GraphRAG)",
+    "url": "https://doi.org/10.48550/arxiv.2501.00309",
+    "year": 2025,
+    "matches": {},
+    "domain": false,
+    "basis": "标题与摘要",
+    "sources": [
+      "OpenAlex"
+    ]
+  },
+  {
+    "title": "Retrieval-Augmented Reliability-Aware Selective Inference for Visual Classification",
+    "url": "https://doi.org/10.55708/js0509001",
+    "year": 2026,
+    "matches": {},
+    "domain": false,
+    "basis": "标题与摘要",
+    "sources": [
+      "OpenAlex"
+    ]
+  },
+  {
+    "title": "Simulation Study on the Cutting Trajectory of Ball-End Tools Based on Winding Number",
+    "url": "https://doi.org/10.2139/ssrn.4775108",
+    "year": 2024,
+    "matches": {
+      "绕向": "Winding Number"
+    },
+    "domain": false,
+    "basis": "仅标题",
+    "sources": [
+      "Crossref"
+    ]
+  }
+]

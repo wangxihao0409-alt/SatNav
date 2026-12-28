@@ -1,0 +1,221 @@
+{
+  "events": [
+    {
+      "query": "(\"unmanned aerial vehicle\") (\"flight data\") (\"retransmission\")",
+      "results": [
+        {
+          "number": "US6868314B1",
+          "title": "Unmanned aerial vehicle apparatus, system and method for retrieving data",
+          "published": "2005-03-15",
+          "priority": "2001-06-27",
+          "lang": "en"
+        },
+        {
+          "number": "CN120161761B",
+          "title": "UAV cluster collaborative flight control system and method",
+          "published": "2025-10-21",
+          "priority": "2025-03-13",
+          "lang": "zh"
+        }
+      ],
+      "reused": true
+    },
+    {
+      "query": "(\"trajectory\") (\"winding number\") (\"robot\")",
+      "results": [],
+      "error": "503"
+    },
+    {
+      "query": "(\"trajectory\") (\"error ellipse\") (\"adaptive sampling\")",
+      "results": [],
+      "reused": true
+    },
+    {
+      "query": "无人机 航迹 数据 补传",
+      "results": [
+        {
+          "number": "CN108229719B",
+          "title": "无人机编队任务分配与航迹规划的多目标优化方法及装置",
+          "published": "2021-12-14",
+          "priority": "2017-11-29",
+          "lang": "zh"
+        },
+        {
+          "number": "CN106774427B",
+          "title": "基于无人机的水域自动巡检系统及方法",
+          "published": "2020-07-14",
+          "priority": "2017-03-16",
+          "lang": "zh"
+        }
+      ],
+      "reused": true
+    }
+  ],
+  "publications": [
+    {
+      "number": "US6868314B1",
+      "title": "Unmanned aerial vehicle apparatus, system and method for retrieving data",
+      "published": "2005-03-15",
+      "priority": "2001-06-27",
+      "lang": "en",
+      "queries": [
+        1
+      ],
+      "error": "503"
+    },
+    {
+      "number": "CN120161761B",
+      "title": "UAV cluster collaborative flight control system and method",
+      "published": "2025-10-21",
+      "priority": "2025-03-13",
+      "lang": "zh",
+      "queries": [
+        1
+      ],
+      "claims": [
+        {
+          "number": 1,
+          "hits": {}
+        },
+        {
+          "number": 2,
+          "hits": {}
+        },
+        {
+          "number": 3,
+          "hits": {}
+        },
+        {
+          "number": 4,
+          "hits": {}
+        },
+        {
+          "number": 5,
+          "hits": {}
+        },
+        {
+          "number": 6,
+          "hits": {}
+        },
+        {
+          "number": 7,
+          "hits": {}
+        },
+        {
+          "number": 8,
+          "hits": {}
+        }
+      ],
+      "reused": true,
+      "expected": null
+    },
+    {
+      "number": "CN108229719B",
+      "title": "无人机编队任务分配与航迹规划的多目标优化方法及装置",
+      "published": "2021-12-14",
+      "priority": "2017-11-29",
+      "lang": "zh",
+      "queries": [
+        4
+      ],
+      "error": "503"
+    },
+    {
+      "number": "CN106774427B",
+      "title": "基于无人机的水域自动巡检系统及方法",
+      "published": "2020-07-14",
+      "priority": "2017-03-16",
+      "lang": "zh",
+      "queries": [
+        4
+      ],
+      "error": "503"
+    },
+    {
+      "number": "CN114095130B",
+      "title": "无人机、地面站及数据传输",
+      "lang": "zh",
+      "queries": [],
+      "seed": true,
+      "error": "503"
+    },
+    {
+      "number": "CN112180955B",
+      "title": "自动巡检无人机的基于视觉反馈的二次复查方法和系统",
+      "lang": "zh",
+      "queries": [],
+      "seed": true,
+      "claims": [
+        {
+          "number": 1,
+          "hits": {
+            "补查": "复查"
+          }
+        },
+        {
+          "number": 2,
+          "hits": {
+            "补查": "复查"
+          }
+        },
+        {
+          "number": 3,
+          "hits": {
+            "补查": "复查"
+          }
+        },
+        {
+          "number": 4,
+          "hits": {
+            "补查": "复查"
+          }
+        },
+        {
+          "number": 5,
+          "hits": {
+            "补查": "复查"
+          }
+        },
+        {
+          "number": 6,
+          "hits": {
+            "补查": "复查"
+          }
+        },
+        {
+          "number": 7,
+          "hits": {
+            "补查": "复查"
+          }
+        }
+      ],
+      "reused": true,
+      "expected": null
+    },
+    {
+      "number": "CN112823323A",
+      "title": "巡检方法、无人机、地面控制平台、系统及存储介质",
+      "lang": "zh",
+      "queries": [],
+      "seed": true,
+      "error": "503"
+    },
+    {
+      "number": "US11532125B2",
+      "title": "Three-dimensional model-based coverage path planning method for unmanned aerial vehicles",
+      "lang": "en",
+      "queries": [],
+      "seed": true,
+      "error": "503"
+    },
+    {
+      "number": "US20200236174A1",
+      "title": "Managing unmanned aerial vehicle flight data",
+      "lang": "en",
+      "queries": [],
+      "seed": true,
+      "error": "503"
+    }
+  ],
+  "limit": 2
+}

@@ -1,6 +1,6 @@
 # SatNav 无人机视觉语言导航与整圈任务核验
 
-[Agent 使用指南](course/AGENT.md) · [V1 至 V4 过程档案](course/iterations/) · [最新证据与反证](course/iterations/v4/20261228T092950Z-3675f3af/review.md)
+[Agent 使用指南](course/AGENT.md) · [V1 至 V7 过程档案](course/iterations/) · [语义排序](course/iterations/v6/20261228T164043Z-fa08f22a/review.md) · [离线复核页](course/iterations/v7/20261228T164305Z-3779eedc/review.html)
 
 [汇报 PPT](course/SatNav.pptx) · [课堂讲稿](course/defense.md) · [首版检索记录](course/evidence/review.md) · [测试明细](course/results/orbit.json) · [原项目说明](README-upstream.md)
 
@@ -76,7 +76,31 @@ SatNav 代码中检索 `SatNav Sec. 5` 可定位新增注释。原文 Boundary �
 
 参照[李宏毅 2026 春季机器学习 HW2，AI Agent as an AI Engineer](https://speech.ee.ntu.edu.tw/~hylee/ml/2026-spring.php)的规划、执行、反馈、修正思路，把任务改为查找能推翻方案的先前工作。实现见 [agent.py](course/agent.py) 和 [研究助手指令](course/AGENT.md)。
 
-### 当前版本 V4
+### V7 复核入口与查新结论
+
+本地双击 Search-SatNav.cmd 选 6，即可筛选 81 篇论文和 9 件候选专利，核对原文并导出个人笔记。选 4 进行专利检索，选 5 复现语义排序。[安装与参数说明](course/AGENT.md)含完整命令。
+
+![本地复核页截图](course/iterations/v7/20261228T164305Z-3779eedc/desk.png)
+
+**新反证。** [Proving the existence of loops in robot trajectories](https://arxiv.org/abs/1712.01341) 已利用拓扑度和有界误差验证机器人轨迹中存在回路。只声称“能在不确定条件下验证回路”缺乏依据。课程候选点进一步限定为对给定内部点集合及指定绕向，判断哪些日志缺口足以影响结论，并据此选择补读中点及提前停止。仍需逐项核查相近方法和可组合性。
+
+#### V5 专利检索
+
+[首次检索](course/iterations/v5/20261228T163825Z-7e265829/review.md)使用 4 组中英文查询，发现 4 件，合并 5 件已知种子共 9 件。程序只在同一权项内匹配绕向、不确定性、缺测、补查和中点，保留权项编号。[失败重试](course/iterations/v5/20261228T163949Z-ef320471/review.md)复用已成功记录，仍只有 2 件共 15 个权项解析成功。另 7 件出现 HTTP 503，其中 6 件通过网页另行查看了权项 1 的内容或片段。[核读记录](course/checked.json)与自动结果分开保存。US20200236174A1 本轮未重新核实，早期笔记仅涉及首项开头。未展开全部从属关系及全球专利同族。
+
+#### V6 排序对照
+
+在 V4 的 81 篇在线题名中，按主题先标出 15 篇优先阅读资料，见[冻结标签](https://github.com/wangxihao0409-alt/SatNav/blob/77ae8dd/course/benchmark.json)。MiniLM 在本地 CPU 上分别编码标题与四个英文研究问题，对有效词元做均值池化并归一化，以最大余弦相似度排序。设原名次和语义名次为 $r_1,r_2$，倒数排名融合得分为 $1/(8+r_1)+1/(8+r_2)$。指标只针对这批开发集。标签由本次项目按题名制定，未经过独立专家盲评。
+
+|排序|前十优先阅读数|前十精确率|前十召回率|
+|---|---:|---:|---:|
+|V4 原排序|7|70%|46.7%|
+|仅 MiniLM|6|60%|40.0%|
+|倒数排名融合|9|90%|60.0%|
+
+[逐条结果](course/iterations/v6/20261228T164043Z-fa08f22a/review.md)显示，回路论文去掉人工种子后排在原列表第 35 位，语义排序第 3 位，融合第 7 位，在回路问题下第 1 位。融合前十仍漏掉 6 篇优先资料，故保留各子问题的分组列表。MiniLM 用于题名向量计算，本次未调用生成式大模型规划检索词。
+
+### V4 论文检索基线
 
 Windows 用户配置好 Python 和 requests 后，在本地项目根目录双击 [Search-SatNav.cmd](Search-SatNav.cmd)。选择 1 联网，选择 2 在已有 75 条在线记录上离线复核，选择 3 阅读背景文献与专利笔记。支持命令行自定义问题。详细操作见 [Agent 使用指南](course/AGENT.md)。
 
@@ -176,7 +200,7 @@ python -m venv .venv
 .venv/Scripts/python -X utf8 -m course.experiment
 .venv/Scripts/python -X utf8 -m course.recover
 .venv/Scripts/python -X utf8 -m course.compare_recovery
-.venv/Scripts/python -X utf8 -m unittest -v course.test_course course.test_research
+.venv/Scripts/python -X utf8 -m unittest -v course.test_course course.test_research course.test_evidence
 .venv/Scripts/python -X utf8 course/agent.py
 .venv/Scripts/python -X utf8 course/agent.py --online --goal "UAV boundary inspection winding number trajectory uncertainty"
 ```
@@ -194,7 +218,7 @@ python -m venv .venv
 
 ![示例运行日志](course/results/reference.png)
 
-**扩展与测试**　下图记录初版 9 项测试。V4 已通过 [18 项测试](course/iterations/v4/tests.txt)。初版测试，覆盖原评分反例、五类轨迹、绕行方向、缺测、时间和速度异常、检索排序及模型格式修复。
+**扩展与测试**　下图记录初版 9 项测试。V4 已通过 [18 项测试](course/iterations/v4/tests.txt)。本次通过 [26 项测试](course/iterations/v7/tests.txt)。初版测试覆盖原评分反例、五类轨迹、绕行方向、缺测、时间和速度异常、检索排序及模型格式修复。
 
 ![实验与测试输出](course/results/experiment.png)
 
@@ -213,6 +237,6 @@ git diff 922690d..HEAD -- satnav/task/measures.py
 
 ### GitHub 交付
 
-[个人 Fork](https://github.com/wangxihao0409-alt/SatNav) 的默认分支为 master。原作者仓库为 upstream，个人仓库为 origin。保留 course/satnav 和 feat/research-agent 的提交记录。使用 [Git 提交历史](https://github.com/wangxihao0409-alt/SatNav/commits/master/) 和 [过程档案](course/iterations/) 核对演进。
+[个人 Fork](https://github.com/wangxihao0409-alt/SatNav) 的默认分支为 master。原作者仓库为 upstream，个人仓库为 origin。保留 course/satnav 、feat/research-agent 和 feat/evidence-agent 的提交记录。使用 [Git 提交历史](https://github.com/wangxihao0409-alt/SatNav/commits/master/) 和 [过程档案](course/iterations/) 核对演进。
 
 后续每次运行都会创建新的目录。提交前检查内容，仅添加需要公开的目录。检索词和使用的研究构思会出现在报告内，注意保留未公开方案。

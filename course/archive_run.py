@@ -21,7 +21,9 @@ def start(base, config):
     source = out / "source"
     source.mkdir()
     for name in ("agent.py","archive_run.py","research.py","sources.json",
-                 "patents.json","requirements.txt","test_research.py"):
+                 "patents.json","requirements.txt","test_research.py","patent_search.py",
+                 "semantic.py","requirements-semantic.txt","test_evidence.py","benchmark.json",
+                 "desk.py","desk.html","checked.json"):
         if (ROOT/name).is_file():
             shutil.copyfile(ROOT/name, source/name)
     git = {}

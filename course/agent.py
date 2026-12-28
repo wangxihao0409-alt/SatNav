@@ -63,12 +63,46 @@ if __name__=="__main__":
     p=argparse.ArgumentParser()
     p.add_argument("--goal",default=DEFAULT)
     modes=p.add_mutually_exclusive_group()
+    modes.add_argument("--desk",action="store_true",help="Build an offline review page")
+    p.add_argument("--papers",type=Path,help="Run directory containing ranked.json")
+    p.add_argument("--claims",type=Path,help="Run directory containing patent-audit.json")
+    modes.add_argument("--semantic",type=Path,help="Locally rerank a saved online search")
+    p.add_argument("--download-model",action="store_true",help="Download fixed MiniLM files if missing")
+    p.add_argument("--focus",help="Extra English research question for semantic ranking")
+    modes.add_argument("--patents",action="store_true",help="Search patent publications and screen claims")
+    modes.add_argument("--retry-patents",type=Path,help="Only retry failed patent requests from a saved run")
+    p.add_argument("--patent-query",help="Optional custom patent query")
+    p.add_argument("--patent-limit",type=int,default=2,choices=range(1,6))
     modes.add_argument("--online",action="store_true",help="Query OpenAlex and Crossref")
     modes.add_argument("--replay",type=Path,help="Re-screen a V3/V4 run directory without sending requests")
     p.add_argument("--out",type=Path,default=Path("course/iterations/runs"))
     p.add_argument("--limit",type=int,default=8)
     args=p.parse_args()
-    if args.replay:
+    if args.patent_query and not args.patents:
+        p.error("--patent-query requires --patents")
+    if (args.download_model or args.focus) and not args.semantic:
+        p.error("--download-model and --focus require --semantic")
+    if (args.papers or args.claims) and not args.desk:
+        p.error("--papers and --claims require --desk")
+    if args.desk:
+        if __package__:
+            from . import desk
+        else:
+            import desk
+        desk.run(args.out,args.papers or desk.PAPERS,args.claims or desk.PATENTS)
+    elif args.semantic:
+        if __package__:
+            from . import semantic
+        else:
+            import semantic
+        semantic.run(args.semantic,args.out,args.download_model,args.focus)
+    elif args.patents or args.retry_patents:
+        if __package__:
+            from . import patent_search
+        else:
+            import patent_search
+        patent_search.run(args.out,args.patent_query,args.patent_limit,args.retry_patents)
+    elif args.replay:
         replay(args.replay,args.out)
     else:
         run(args.goal,args.online,args.out,args.limit)
