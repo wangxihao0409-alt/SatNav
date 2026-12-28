@@ -1,0 +1,70 @@
+{
+  "round": 2,
+  "reason": "上一轮最少命中的是补查（0 条，并列按特征顺序）。补查同义词和重传机制。",
+  "planner": "rules",
+  "plan": [
+    "adaptive sampling trajectory error ellipses",
+    "selective retrieval flight data",
+    "telemetry retransmission UAV"
+  ],
+  "events": [
+    {
+      "source": "OpenAlex",
+      "query": "adaptive sampling trajectory error ellipses",
+      "errors": [],
+      "status": "ok",
+      "added": 8,
+      "file": "round-2-query-1.json"
+    },
+    {
+      "source": "Crossref",
+      "query": "adaptive sampling trajectory error ellipses",
+      "errors": [
+        "ReadTimeout"
+      ],
+      "status": "ok",
+      "added": 5,
+      "file": "round-2-query-2.json"
+    },
+    {
+      "source": "OpenAlex",
+      "query": "selective retrieval flight data",
+      "errors": [],
+      "status": "ok",
+      "added": 8,
+      "file": "round-2-query-3.json"
+    },
+    {
+      "source": "Crossref",
+      "query": "selective retrieval flight data",
+      "errors": [
+        "ReadTimeout",
+        429
+      ],
+      "status": "failed",
+      "added": 0,
+      "file": "round-2-query-4.json"
+    },
+    {
+      "source": "OpenAlex",
+      "query": "telemetry retransmission UAV",
+      "errors": [],
+      "status": "ok",
+      "added": 8,
+      "file": "round-2-query-5.json"
+    },
+    {
+      "source": "Crossref",
+      "query": "telemetry retransmission UAV",
+      "errors": [],
+      "status": "ok",
+      "added": 7,
+      "file": "round-2-query-6.json"
+    }
+  ],
+  "counts": {
+    "绕向": 1,
+    "缺测": 7,
+    "补查": 6
+  }
+}

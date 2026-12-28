@@ -1,0 +1,82 @@
+{
+  "source": "OpenAlex",
+  "query": "winding number coverage mobile robot",
+  "errors": [],
+  "status": "ok",
+  "hits": [
+    {
+      "title": "Retractable Wireless Charging Windings for Inspection Robots",
+      "url": "https://doi.org/10.3390/app15126530",
+      "year": 2025,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Evaluation of on-line topological coverage path planning for mobile cleaning robots",
+      "url": "https://openalex.org/W2786809553",
+      "year": 2014,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "MULTI-ROBOT COVERAGE WITH DYNAMIC COVERAGE INFORMATION COMPRESSION",
+      "url": "https://doi.org/10.5220/0003538202360241",
+      "year": 2011,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Resource-Performance Tradeoff Analysis for Mobile Robots",
+      "url": "https://doi.org/10.1109/lra.2018.2803814",
+      "year": 2018,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Autonomous Surface Exploration for Mobile Robots",
+      "url": "https://openalex.org/W2097189134",
+      "year": 2011,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Sensors for Mobile Robots",
+      "url": "https://doi.org/10.1007/978-3-642-41610-1_159-2",
+      "year": 2022,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Automating CapCom Using Mobile Agents and Robotic Assistants",
+      "url": "https://doi.org/10.2514/6.2005-2659",
+      "year": 2005,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Gas source localisation by constructing concentration gridmaps with a mobile robot",
+      "url": "https://openalex.org/W1488017639",
+      "year": 2003,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    }
+  ],
+  "added": 7,
+  "file": "round-1-query-3.json"
+}

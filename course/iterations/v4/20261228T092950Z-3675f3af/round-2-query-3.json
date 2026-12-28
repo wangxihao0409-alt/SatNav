@@ -1,0 +1,84 @@
+{
+  "source": "OpenAlex",
+  "query": "selective retrieval flight data",
+  "errors": [],
+  "status": "ok",
+  "hits": [
+    {
+      "title": "Using publicly available flight data to analyze health disparities in aeromedical retrieval",
+      "url": "https://doi.org/10.1002/emp2.12121",
+      "year": 2020,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Enhanced Query Data Recorder - A Next Generation Flight Recorder Built Around the iNET Standards",
+      "url": "https://doi.org/10.21236/ada623756",
+      "year": 2014,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Comparison of MODIS 3 km and 10 km resolution aerosol optical depth retrievals over land with airborne sunphotometer measurements during ARCTAS summer 2008",
+      "url": "https://doi.org/10.5194/acp-14-2015-2014",
+      "year": 2014,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Modernity and Muslims: Toward a Selective Retrieval",
+      "url": "https://doi.org/10.35632/ajis.v28i1.345",
+      "year": 2011,
+      "matches": {
+        "补查": "Selective Retrieval"
+      },
+      "domain": false,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "A spatially variable light-frequency-selective component-based, airborne pushbroom imaging spectrometer for the water environment",
+      "url": "https://openalex.org/W216278846",
+      "year": 1993,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Data and code for Selectivity and warning-time costs of missing-input tolerance in two insect-inspired looming detectors",
+      "url": "https://doi.org/10.5281/zenodo.24152307",
+      "year": 2026,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Retrieval-Augmented Reliability-Aware Selective Inference for Visual Classification",
+      "url": "https://doi.org/10.55708/js0509001",
+      "year": 2026,
+      "matches": {},
+      "domain": false,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Retrieval-Augmented Generation with Graphs (GraphRAG)",
+      "url": "https://doi.org/10.48550/arxiv.2501.00309",
+      "year": 2025,
+      "matches": {},
+      "domain": false,
+      "basis": "标题与摘要",
+      "sources": []
+    }
+  ],
+  "added": 8,
+  "file": "round-2-query-3.json"
+}

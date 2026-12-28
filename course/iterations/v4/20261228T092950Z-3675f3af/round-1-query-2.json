@@ -1,0 +1,86 @@
+{
+  "source": "Crossref",
+  "query": "robot trajectory winding number uncertainty",
+  "errors": [
+    "ReadTimeout"
+  ],
+  "status": "ok",
+  "hits": [
+    {
+      "title": "SURE: Safe Uncertainty-Aware Robot-Environment Interaction Using Trajectory Optimization_supp1-3753844.mp4",
+      "url": "https://doi.org/10.1109/lra.2026.3753844/mm1",
+      "year": null,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Simulation Study on the Cutting Trajectory of Ball-End Tools Based on Winding Number",
+      "url": "https://doi.org/10.2139/ssrn.4775108",
+      "year": 2024,
+      "matches": {
+        "绕向": "Winding Number"
+      },
+      "domain": false,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Autonomous Navigation Trajectory Evaluation Method Based on Uncertainty Analysis",
+      "url": "https://doi.org/10.3724/sp.j.1218.2013.00194",
+      "year": 2013,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "NURBS based trajectory generation for an industrial five axis needle winding robot",
+      "url": "https://doi.org/10.1109/iccar.2018.8384640",
+      "year": 2018,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Multi-Robot Trajectory Planning under Stochastic Uncertainty via Linearized Chance Constraints",
+      "url": "https://doi.org/10.1109/cac67268.2025.11487591",
+      "year": 2025,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Trajectory Planning for Winding Process of Small-Sized Motor Stator Winding Robot",
+      "url": "https://doi.org/10.1007/978-981-32-9941-2_91",
+      "year": 2019,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Research on trajectory planning of robot automatic winding",
+      "url": "https://doi.org/10.1117/12.2687089",
+      "year": 2023,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "A New Trajectory Control of a Car-Like Wheeled Robot",
+      "url": "https://doi.org/10.1115/imece2012-85455",
+      "year": 2012,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    }
+  ],
+  "added": 8,
+  "file": "round-1-query-2.json"
+}

@@ -1,0 +1,88 @@
+{
+  "source": "Crossref",
+  "query": "telemetry retransmission UAV",
+  "errors": [],
+  "status": "ok",
+  "hits": [
+    {
+      "title": "6.4 - A Study on Implementation of Network Based Telemetry System Using Retransmission",
+      "url": "https://doi.org/10.5162/etc2016/6.4",
+      "year": 2016,
+      "matches": {
+        "补查": "Retransmission"
+      },
+      "domain": true,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Burst Retransmission of PCM Telemetry Data",
+      "url": "https://doi.org/10.1109/taes.1966.4501865",
+      "year": 1966,
+      "matches": {
+        "补查": "Retransmission"
+      },
+      "domain": true,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Forensic Analysis of Drone and UAV Telemetry Logs",
+      "url": "https://doi.org/10.1007/978-3-031-93511-4_9",
+      "year": 2025,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "UAV trajectory design based on retransmission",
+      "url": "https://doi.org/10.1117/12.2685480",
+      "year": 2023,
+      "matches": {
+        "补查": "retransmission"
+      },
+      "domain": true,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Cognitive Denial of Service (C-DoS): Exploiting Operator Trust via Telemetry Manipulation in UAV Ground Control Stations",
+      "url": "https://doi.org/10.2139/ssrn.7114098",
+      "year": 2026,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Analysis of Performance of 433 MHz Telemetry Devices for Data Transmission in Unmanned Aerial Vehicle (UAV)",
+      "url": "https://doi.org/10.31227/osf.io/9bm5g",
+      "year": 2020,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "5.4 - Multi-Band (Ku, C, Wideband - Satcom, Narrowband Satcom) Telemetry Test System for UAV Application",
+      "url": "https://doi.org/10.5162/etc2016/5.4",
+      "year": 2016,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "5.1 - Academic experiences with an 802.15.4 based telemetry system for UAV applications",
+      "url": "https://doi.org/10.5162/etc2014/5.1",
+      "year": 2014,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": []
+    }
+  ],
+  "added": 7,
+  "file": "round-2-query-6.json"
+}

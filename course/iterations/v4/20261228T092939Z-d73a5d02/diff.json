@@ -1,0 +1,70 @@
+{
+  "before": {
+    "绕向": 1,
+    "缺测": 1,
+    "补查": 0
+  },
+  "after": {
+    "绕向": 0,
+    "缺测": 3,
+    "补查": 3
+  },
+  "changes": [
+    {
+      "title": "Simulation Study on the Cutting Trajectory of Ball-End Tools Based on Winding Number",
+      "old": {
+        "绕向": "Winding Number"
+      },
+      "new": {
+        "绕向": "Winding Number"
+      },
+      "was_related": true,
+      "now_related": false
+    },
+    {
+      "title": "UAV trajectory design based on retransmission",
+      "old": {},
+      "new": {
+        "补查": "retransmission"
+      },
+      "was_related": true,
+      "now_related": true
+    },
+    {
+      "title": "Adaptive Coordinate Gap Interpolation (ACGI): a Threshold-based Algorithm for Trajectory Reconstruction from Sparse GPS Mobility Data",
+      "old": {},
+      "new": {
+        "缺测": "Gap Interpolation"
+      },
+      "was_related": true,
+      "now_related": true
+    },
+    {
+      "title": "UNMANNED AERIAL VEHICLES TRAJECTORY ANALYSIS CONSIDERING MISSING DATA",
+      "old": {},
+      "new": {
+        "缺测": "MISSING DATA"
+      },
+      "was_related": true,
+      "now_related": true
+    },
+    {
+      "title": "Burst Retransmission of PCM Telemetry Data",
+      "old": {},
+      "new": {
+        "补查": "Retransmission"
+      },
+      "was_related": false,
+      "now_related": true
+    },
+    {
+      "title": "6.4 - A Study on Implementation of Network Based Telemetry System Using Retransmission",
+      "old": {},
+      "new": {
+        "补查": "Retransmission"
+      },
+      "was_related": false,
+      "now_related": true
+    }
+  ]
+}
