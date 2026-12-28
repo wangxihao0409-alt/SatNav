@@ -63,6 +63,9 @@ if __name__=="__main__":
     p=argparse.ArgumentParser()
     p.add_argument("--goal",default=DEFAULT)
     modes=p.add_mutually_exclusive_group()
+    modes.add_argument("--semantic",type=Path,help="Locally rerank a saved online search")
+    p.add_argument("--download-model",action="store_true",help="Download fixed MiniLM files if missing")
+    p.add_argument("--focus",help="Extra English research question for semantic ranking")
     modes.add_argument("--patents",action="store_true",help="Search patent publications and screen claims")
     modes.add_argument("--retry-patents",type=Path,help="Only retry failed patent requests from a saved run")
     p.add_argument("--patent-query",help="Optional custom patent query")
@@ -74,7 +77,15 @@ if __name__=="__main__":
     args=p.parse_args()
     if args.patent_query and not args.patents:
         p.error("--patent-query requires --patents")
-    if args.patents or args.retry_patents:
+    if (args.download_model or args.focus) and not args.semantic:
+        p.error("--download-model and --focus require --semantic")
+    if args.semantic:
+        if __package__:
+            from . import semantic
+        else:
+            import semantic
+        semantic.run(args.semantic,args.out,args.download_model,args.focus)
+    elif args.patents or args.retry_patents:
         if __package__:
             from . import patent_search
         else:
