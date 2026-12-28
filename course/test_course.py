@@ -36,6 +36,14 @@ class Checks(unittest.TestCase):
         alt=p[:3]+segment(p[3],pivot)+segment(pivot,p[17])+p[17:]
         self.assertEqual(alt[:4]+alt[17:],self.paths["gap"])
         self.assertEqual(certify(alt,self.a,original(alt))[0],"FAIL")
+        from course.recover import recover
+        gap=self.paths["gap"]
+        for log,expected in [(p,"PASS"),(alt,"FAIL")]:
+            state,asked=recover(gap,self.a,1,log.__getitem__)
+            self.assertEqual(state,expected)
+            self.assertLess(len(asked),13)
+        self.assertEqual(recover(gap,self.a,1,lambda t:None)[0],"REVIEW")
+        self.assertEqual(recover(gap,self.a,1,p.__getitem__,0),("REVIEW",[]))
 
     def test_bad_times(self):
         with self.assertRaises(ValueError):
