@@ -1,0 +1,8 @@
+2026-12-28T08:58:09.486752+00:00
+Round 1  ok           +10  UAV boundary inspection winding number trajectory uncertainty
+Round 1  ok           +10  robot winding number homotopy path
+Round 1  ReadTimeout  + 0  UAV orbit inspection coverage
+Round 2  ok           +10  space time prism trajectory uncertainty
+Round 2  ok           + 5  UAV boundary inspection winding number trajectory uncertainty space time prism trajectory uncertainty
+Round 2  ok           + 4  UAV inspection trajectory gap winding number
+Unique records: 47

@@ -1,0 +1,1448 @@
+[
+  {
+    "radius": 35,
+    "case": "full",
+    "original": 1,
+    "center": "PASS",
+    "chords": true,
+    "verdict": "PASS",
+    "turns": [
+      1,
+      1
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 35,
+    "case": "return",
+    "original": 1,
+    "center": "FAIL",
+    "chords": false,
+    "verdict": "FAIL",
+    "turns": [
+      0,
+      0
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 35,
+    "case": "reverse",
+    "original": 1,
+    "center": "FAIL",
+    "chords": false,
+    "verdict": "FAIL",
+    "turns": [
+      -1,
+      -1
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 35,
+    "case": "partial",
+    "original": 1,
+    "center": "REVIEW",
+    "chords": false,
+    "verdict": "FAIL",
+    "turns": [
+      0,
+      1
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 35,
+    "case": "gap",
+    "original": 1,
+    "center": "REVIEW",
+    "chords": true,
+    "verdict": "REVIEW",
+    "turns": [
+      1,
+      1
+    ],
+    "gaps": [
+      3
+    ]
+  },
+  {
+    "radius": 36,
+    "case": "full",
+    "original": 1,
+    "center": "PASS",
+    "chords": true,
+    "verdict": "PASS",
+    "turns": [
+      1,
+      1
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 36,
+    "case": "return",
+    "original": 1,
+    "center": "FAIL",
+    "chords": false,
+    "verdict": "FAIL",
+    "turns": [
+      0,
+      0
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 36,
+    "case": "reverse",
+    "original": 1,
+    "center": "FAIL",
+    "chords": false,
+    "verdict": "FAIL",
+    "turns": [
+      -1,
+      -1
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 36,
+    "case": "partial",
+    "original": 1,
+    "center": "REVIEW",
+    "chords": false,
+    "verdict": "FAIL",
+    "turns": [
+      0,
+      1
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 36,
+    "case": "gap",
+    "original": 1,
+    "center": "REVIEW",
+    "chords": true,
+    "verdict": "REVIEW",
+    "turns": [
+      1,
+      1
+    ],
+    "gaps": [
+      3
+    ]
+  },
+  {
+    "radius": 37,
+    "case": "full",
+    "original": 1,
+    "center": "PASS",
+    "chords": true,
+    "verdict": "PASS",
+    "turns": [
+      1,
+      1
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 37,
+    "case": "return",
+    "original": 1,
+    "center": "FAIL",
+    "chords": false,
+    "verdict": "FAIL",
+    "turns": [
+      0,
+      0
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 37,
+    "case": "reverse",
+    "original": 1,
+    "center": "FAIL",
+    "chords": false,
+    "verdict": "FAIL",
+    "turns": [
+      -1,
+      -1
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 37,
+    "case": "partial",
+    "original": 1,
+    "center": "REVIEW",
+    "chords": false,
+    "verdict": "FAIL",
+    "turns": [
+      0,
+      1
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 37,
+    "case": "gap",
+    "original": 1,
+    "center": "REVIEW",
+    "chords": true,
+    "verdict": "REVIEW",
+    "turns": [
+      1,
+      1
+    ],
+    "gaps": [
+      3
+    ]
+  },
+  {
+    "radius": 38,
+    "case": "full",
+    "original": 1,
+    "center": "PASS",
+    "chords": true,
+    "verdict": "PASS",
+    "turns": [
+      1,
+      1
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 38,
+    "case": "return",
+    "original": 1,
+    "center": "FAIL",
+    "chords": false,
+    "verdict": "FAIL",
+    "turns": [
+      0,
+      0
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 38,
+    "case": "reverse",
+    "original": 1,
+    "center": "FAIL",
+    "chords": false,
+    "verdict": "FAIL",
+    "turns": [
+      -1,
+      -1
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 38,
+    "case": "partial",
+    "original": 1,
+    "center": "REVIEW",
+    "chords": false,
+    "verdict": "FAIL",
+    "turns": [
+      0,
+      1
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 38,
+    "case": "gap",
+    "original": 1,
+    "center": "REVIEW",
+    "chords": true,
+    "verdict": "REVIEW",
+    "turns": [
+      1,
+      1
+    ],
+    "gaps": [
+      3
+    ]
+  },
+  {
+    "radius": 39,
+    "case": "full",
+    "original": 1,
+    "center": "PASS",
+    "chords": true,
+    "verdict": "PASS",
+    "turns": [
+      1,
+      1
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 39,
+    "case": "return",
+    "original": 1,
+    "center": "FAIL",
+    "chords": false,
+    "verdict": "FAIL",
+    "turns": [
+      0,
+      0
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 39,
+    "case": "reverse",
+    "original": 1,
+    "center": "FAIL",
+    "chords": false,
+    "verdict": "FAIL",
+    "turns": [
+      -1,
+      -1
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 39,
+    "case": "partial",
+    "original": 1,
+    "center": "PASS",
+    "chords": false,
+    "verdict": "FAIL",
+    "turns": [
+      0,
+      1
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 39,
+    "case": "gap",
+    "original": 1,
+    "center": "REVIEW",
+    "chords": true,
+    "verdict": "REVIEW",
+    "turns": [
+      1,
+      1
+    ],
+    "gaps": [
+      3
+    ]
+  },
+  {
+    "radius": 40,
+    "case": "full",
+    "original": 1,
+    "center": "PASS",
+    "chords": true,
+    "verdict": "PASS",
+    "turns": [
+      1,
+      1
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 40,
+    "case": "return",
+    "original": 1,
+    "center": "FAIL",
+    "chords": false,
+    "verdict": "FAIL",
+    "turns": [
+      0,
+      0
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 40,
+    "case": "reverse",
+    "original": 1,
+    "center": "FAIL",
+    "chords": false,
+    "verdict": "FAIL",
+    "turns": [
+      -1,
+      -1
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 40,
+    "case": "partial",
+    "original": 1,
+    "center": "PASS",
+    "chords": false,
+    "verdict": "FAIL",
+    "turns": [
+      0,
+      1
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 40,
+    "case": "gap",
+    "original": 1,
+    "center": "REVIEW",
+    "chords": true,
+    "verdict": "REVIEW",
+    "turns": [
+      1,
+      1
+    ],
+    "gaps": [
+      3
+    ]
+  },
+  {
+    "radius": 41,
+    "case": "full",
+    "original": 1,
+    "center": "PASS",
+    "chords": true,
+    "verdict": "PASS",
+    "turns": [
+      1,
+      1
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 41,
+    "case": "return",
+    "original": 1,
+    "center": "FAIL",
+    "chords": false,
+    "verdict": "FAIL",
+    "turns": [
+      0,
+      0
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 41,
+    "case": "reverse",
+    "original": 1,
+    "center": "FAIL",
+    "chords": false,
+    "verdict": "FAIL",
+    "turns": [
+      -1,
+      -1
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 41,
+    "case": "partial",
+    "original": 1,
+    "center": "PASS",
+    "chords": false,
+    "verdict": "FAIL",
+    "turns": [
+      0,
+      1
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 41,
+    "case": "gap",
+    "original": 1,
+    "center": "REVIEW",
+    "chords": true,
+    "verdict": "REVIEW",
+    "turns": [
+      1,
+      1
+    ],
+    "gaps": [
+      3
+    ]
+  },
+  {
+    "radius": 42,
+    "case": "full",
+    "original": 1,
+    "center": "PASS",
+    "chords": true,
+    "verdict": "PASS",
+    "turns": [
+      1,
+      1
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 42,
+    "case": "return",
+    "original": 1,
+    "center": "FAIL",
+    "chords": false,
+    "verdict": "FAIL",
+    "turns": [
+      0,
+      0
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 42,
+    "case": "reverse",
+    "original": 1,
+    "center": "FAIL",
+    "chords": false,
+    "verdict": "FAIL",
+    "turns": [
+      -1,
+      -1
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 42,
+    "case": "partial",
+    "original": 1,
+    "center": "PASS",
+    "chords": false,
+    "verdict": "FAIL",
+    "turns": [
+      0,
+      1
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 42,
+    "case": "gap",
+    "original": 1,
+    "center": "REVIEW",
+    "chords": true,
+    "verdict": "REVIEW",
+    "turns": [
+      1,
+      1
+    ],
+    "gaps": [
+      3
+    ]
+  },
+  {
+    "radius": 43,
+    "case": "full",
+    "original": 1,
+    "center": "PASS",
+    "chords": true,
+    "verdict": "PASS",
+    "turns": [
+      1,
+      1
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 43,
+    "case": "return",
+    "original": 1,
+    "center": "FAIL",
+    "chords": false,
+    "verdict": "FAIL",
+    "turns": [
+      0,
+      0
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 43,
+    "case": "reverse",
+    "original": 1,
+    "center": "FAIL",
+    "chords": false,
+    "verdict": "FAIL",
+    "turns": [
+      -1,
+      -1
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 43,
+    "case": "partial",
+    "original": 1,
+    "center": "PASS",
+    "chords": false,
+    "verdict": "REVIEW",
+    "turns": [
+      0,
+      1
+    ],
+    "gaps": [
+      17,
+      18
+    ]
+  },
+  {
+    "radius": 43,
+    "case": "gap",
+    "original": 1,
+    "center": "REVIEW",
+    "chords": true,
+    "verdict": "REVIEW",
+    "turns": [
+      1,
+      1
+    ],
+    "gaps": [
+      3
+    ]
+  },
+  {
+    "radius": 44,
+    "case": "full",
+    "original": 1,
+    "center": "PASS",
+    "chords": true,
+    "verdict": "PASS",
+    "turns": [
+      1,
+      1
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 44,
+    "case": "return",
+    "original": 1,
+    "center": "FAIL",
+    "chords": false,
+    "verdict": "FAIL",
+    "turns": [
+      0,
+      0
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 44,
+    "case": "reverse",
+    "original": 1,
+    "center": "FAIL",
+    "chords": false,
+    "verdict": "FAIL",
+    "turns": [
+      -1,
+      -1
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 44,
+    "case": "partial",
+    "original": 1,
+    "center": "PASS",
+    "chords": false,
+    "verdict": "REVIEW",
+    "turns": [
+      0,
+      1
+    ],
+    "gaps": [
+      17,
+      18
+    ]
+  },
+  {
+    "radius": 44,
+    "case": "gap",
+    "original": 1,
+    "center": "REVIEW",
+    "chords": true,
+    "verdict": "REVIEW",
+    "turns": [
+      1,
+      1
+    ],
+    "gaps": [
+      3
+    ]
+  },
+  {
+    "radius": 45,
+    "case": "full",
+    "original": 1,
+    "center": "PASS",
+    "chords": true,
+    "verdict": "PASS",
+    "turns": [
+      1,
+      1
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 45,
+    "case": "return",
+    "original": 1,
+    "center": "FAIL",
+    "chords": false,
+    "verdict": "FAIL",
+    "turns": [
+      0,
+      0
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 45,
+    "case": "reverse",
+    "original": 1,
+    "center": "FAIL",
+    "chords": false,
+    "verdict": "FAIL",
+    "turns": [
+      -1,
+      -1
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 45,
+    "case": "partial",
+    "original": 1,
+    "center": "PASS",
+    "chords": false,
+    "verdict": "REVIEW",
+    "turns": [
+      0,
+      1
+    ],
+    "gaps": [
+      17,
+      18
+    ]
+  },
+  {
+    "radius": 45,
+    "case": "gap",
+    "original": 1,
+    "center": "REVIEW",
+    "chords": true,
+    "verdict": "REVIEW",
+    "turns": [
+      1,
+      1
+    ],
+    "gaps": [
+      3
+    ]
+  },
+  {
+    "radius": 46,
+    "case": "full",
+    "original": 1,
+    "center": "PASS",
+    "chords": true,
+    "verdict": "PASS",
+    "turns": [
+      1,
+      1
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 46,
+    "case": "return",
+    "original": 1,
+    "center": "FAIL",
+    "chords": false,
+    "verdict": "FAIL",
+    "turns": [
+      0,
+      0
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 46,
+    "case": "reverse",
+    "original": 1,
+    "center": "FAIL",
+    "chords": false,
+    "verdict": "FAIL",
+    "turns": [
+      -1,
+      -1
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 46,
+    "case": "partial",
+    "original": 1,
+    "center": "PASS",
+    "chords": false,
+    "verdict": "REVIEW",
+    "turns": [
+      0,
+      1
+    ],
+    "gaps": [
+      17,
+      18
+    ]
+  },
+  {
+    "radius": 46,
+    "case": "gap",
+    "original": 1,
+    "center": "REVIEW",
+    "chords": true,
+    "verdict": "REVIEW",
+    "turns": [
+      1,
+      1
+    ],
+    "gaps": [
+      3
+    ]
+  },
+  {
+    "radius": 47,
+    "case": "full",
+    "original": 1,
+    "center": "PASS",
+    "chords": true,
+    "verdict": "PASS",
+    "turns": [
+      1,
+      1
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 47,
+    "case": "return",
+    "original": 1,
+    "center": "FAIL",
+    "chords": false,
+    "verdict": "FAIL",
+    "turns": [
+      0,
+      0
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 47,
+    "case": "reverse",
+    "original": 1,
+    "center": "FAIL",
+    "chords": false,
+    "verdict": "FAIL",
+    "turns": [
+      -1,
+      -1
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 47,
+    "case": "partial",
+    "original": 1,
+    "center": "PASS",
+    "chords": false,
+    "verdict": "REVIEW",
+    "turns": [
+      0,
+      1
+    ],
+    "gaps": [
+      17,
+      18
+    ]
+  },
+  {
+    "radius": 47,
+    "case": "gap",
+    "original": 1,
+    "center": "REVIEW",
+    "chords": true,
+    "verdict": "REVIEW",
+    "turns": [
+      1,
+      1
+    ],
+    "gaps": [
+      3
+    ]
+  },
+  {
+    "radius": 48,
+    "case": "full",
+    "original": 1,
+    "center": "PASS",
+    "chords": true,
+    "verdict": "PASS",
+    "turns": [
+      1,
+      1
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 48,
+    "case": "return",
+    "original": 1,
+    "center": "FAIL",
+    "chords": false,
+    "verdict": "FAIL",
+    "turns": [
+      0,
+      0
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 48,
+    "case": "reverse",
+    "original": 1,
+    "center": "FAIL",
+    "chords": false,
+    "verdict": "FAIL",
+    "turns": [
+      -1,
+      -1
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 48,
+    "case": "partial",
+    "original": 1,
+    "center": "PASS",
+    "chords": false,
+    "verdict": "REVIEW",
+    "turns": [
+      0,
+      1
+    ],
+    "gaps": [
+      17,
+      18
+    ]
+  },
+  {
+    "radius": 48,
+    "case": "gap",
+    "original": 1,
+    "center": "REVIEW",
+    "chords": true,
+    "verdict": "REVIEW",
+    "turns": [
+      1,
+      1
+    ],
+    "gaps": [
+      3
+    ]
+  },
+  {
+    "radius": 49,
+    "case": "full",
+    "original": 1,
+    "center": "PASS",
+    "chords": true,
+    "verdict": "PASS",
+    "turns": [
+      1,
+      1
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 49,
+    "case": "return",
+    "original": 1,
+    "center": "FAIL",
+    "chords": false,
+    "verdict": "FAIL",
+    "turns": [
+      0,
+      0
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 49,
+    "case": "reverse",
+    "original": 1,
+    "center": "FAIL",
+    "chords": false,
+    "verdict": "FAIL",
+    "turns": [
+      -1,
+      -1
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 49,
+    "case": "partial",
+    "original": 1,
+    "center": "PASS",
+    "chords": false,
+    "verdict": "REVIEW",
+    "turns": [
+      0,
+      1
+    ],
+    "gaps": [
+      17,
+      18
+    ]
+  },
+  {
+    "radius": 49,
+    "case": "gap",
+    "original": 1,
+    "center": "REVIEW",
+    "chords": true,
+    "verdict": "REVIEW",
+    "turns": [
+      1,
+      1
+    ],
+    "gaps": [
+      3
+    ]
+  },
+  {
+    "radius": 50,
+    "case": "full",
+    "original": 1,
+    "center": "PASS",
+    "chords": true,
+    "verdict": "PASS",
+    "turns": [
+      1,
+      1
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 50,
+    "case": "return",
+    "original": 1,
+    "center": "FAIL",
+    "chords": false,
+    "verdict": "FAIL",
+    "turns": [
+      0,
+      0
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 50,
+    "case": "reverse",
+    "original": 1,
+    "center": "FAIL",
+    "chords": false,
+    "verdict": "FAIL",
+    "turns": [
+      -1,
+      -1
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 50,
+    "case": "partial",
+    "original": 1,
+    "center": "PASS",
+    "chords": false,
+    "verdict": "REVIEW",
+    "turns": [
+      0,
+      1
+    ],
+    "gaps": [
+      17,
+      18
+    ]
+  },
+  {
+    "radius": 50,
+    "case": "gap",
+    "original": 1,
+    "center": "REVIEW",
+    "chords": true,
+    "verdict": "REVIEW",
+    "turns": [
+      1,
+      1
+    ],
+    "gaps": [
+      3
+    ]
+  },
+  {
+    "radius": 51,
+    "case": "full",
+    "original": 1,
+    "center": "PASS",
+    "chords": true,
+    "verdict": "PASS",
+    "turns": [
+      1,
+      1
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 51,
+    "case": "return",
+    "original": 1,
+    "center": "FAIL",
+    "chords": false,
+    "verdict": "FAIL",
+    "turns": [
+      0,
+      0
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 51,
+    "case": "reverse",
+    "original": 1,
+    "center": "FAIL",
+    "chords": false,
+    "verdict": "FAIL",
+    "turns": [
+      -1,
+      -1
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 51,
+    "case": "partial",
+    "original": 1,
+    "center": "PASS",
+    "chords": false,
+    "verdict": "REVIEW",
+    "turns": [
+      0,
+      1
+    ],
+    "gaps": [
+      17,
+      18
+    ]
+  },
+  {
+    "radius": 51,
+    "case": "gap",
+    "original": 1,
+    "center": "REVIEW",
+    "chords": true,
+    "verdict": "REVIEW",
+    "turns": [
+      1,
+      1
+    ],
+    "gaps": [
+      3
+    ]
+  },
+  {
+    "radius": 52,
+    "case": "full",
+    "original": 1,
+    "center": "PASS",
+    "chords": true,
+    "verdict": "PASS",
+    "turns": [
+      1,
+      1
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 52,
+    "case": "return",
+    "original": 1,
+    "center": "FAIL",
+    "chords": false,
+    "verdict": "FAIL",
+    "turns": [
+      0,
+      0
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 52,
+    "case": "reverse",
+    "original": 1,
+    "center": "FAIL",
+    "chords": false,
+    "verdict": "FAIL",
+    "turns": [
+      -1,
+      -1
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 52,
+    "case": "partial",
+    "original": 1,
+    "center": "PASS",
+    "chords": false,
+    "verdict": "REVIEW",
+    "turns": [
+      0,
+      1
+    ],
+    "gaps": [
+      17,
+      18
+    ]
+  },
+  {
+    "radius": 52,
+    "case": "gap",
+    "original": 1,
+    "center": "REVIEW",
+    "chords": true,
+    "verdict": "REVIEW",
+    "turns": [
+      1,
+      1
+    ],
+    "gaps": [
+      3
+    ]
+  },
+  {
+    "radius": 53,
+    "case": "full",
+    "original": 1,
+    "center": "PASS",
+    "chords": true,
+    "verdict": "PASS",
+    "turns": [
+      1,
+      1
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 53,
+    "case": "return",
+    "original": 1,
+    "center": "FAIL",
+    "chords": false,
+    "verdict": "FAIL",
+    "turns": [
+      0,
+      0
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 53,
+    "case": "reverse",
+    "original": 1,
+    "center": "FAIL",
+    "chords": false,
+    "verdict": "FAIL",
+    "turns": [
+      -1,
+      -1
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 53,
+    "case": "partial",
+    "original": 1,
+    "center": "PASS",
+    "chords": false,
+    "verdict": "REVIEW",
+    "turns": [
+      0,
+      1
+    ],
+    "gaps": [
+      17,
+      18
+    ]
+  },
+  {
+    "radius": 53,
+    "case": "gap",
+    "original": 1,
+    "center": "REVIEW",
+    "chords": true,
+    "verdict": "REVIEW",
+    "turns": [
+      1,
+      1
+    ],
+    "gaps": [
+      3
+    ]
+  },
+  {
+    "radius": 54,
+    "case": "full",
+    "original": 1,
+    "center": "PASS",
+    "chords": true,
+    "verdict": "PASS",
+    "turns": [
+      1,
+      1
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 54,
+    "case": "return",
+    "original": 1,
+    "center": "FAIL",
+    "chords": false,
+    "verdict": "FAIL",
+    "turns": [
+      0,
+      0
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 54,
+    "case": "reverse",
+    "original": 1,
+    "center": "FAIL",
+    "chords": false,
+    "verdict": "FAIL",
+    "turns": [
+      -1,
+      -1
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 54,
+    "case": "partial",
+    "original": 1,
+    "center": "PASS",
+    "chords": false,
+    "verdict": "REVIEW",
+    "turns": [
+      0,
+      1
+    ],
+    "gaps": [
+      17,
+      18
+    ]
+  },
+  {
+    "radius": 54,
+    "case": "gap",
+    "original": 1,
+    "center": "REVIEW",
+    "chords": true,
+    "verdict": "REVIEW",
+    "turns": [
+      1,
+      1
+    ],
+    "gaps": [
+      3
+    ]
+  },
+  {
+    "radius": 55,
+    "case": "full",
+    "original": 1,
+    "center": "PASS",
+    "chords": true,
+    "verdict": "PASS",
+    "turns": [
+      1,
+      1
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 55,
+    "case": "return",
+    "original": 1,
+    "center": "FAIL",
+    "chords": false,
+    "verdict": "FAIL",
+    "turns": [
+      0,
+      0
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 55,
+    "case": "reverse",
+    "original": 1,
+    "center": "FAIL",
+    "chords": false,
+    "verdict": "FAIL",
+    "turns": [
+      -1,
+      -1
+    ],
+    "gaps": []
+  },
+  {
+    "radius": 55,
+    "case": "partial",
+    "original": 1,
+    "center": "PASS",
+    "chords": false,
+    "verdict": "REVIEW",
+    "turns": [
+      0,
+      1
+    ],
+    "gaps": [
+      17,
+      18
+    ]
+  },
+  {
+    "radius": 55,
+    "case": "gap",
+    "original": 1,
+    "center": "REVIEW",
+    "chords": true,
+    "verdict": "REVIEW",
+    "turns": [
+      1,
+      1
+    ],
+    "gaps": [
+      3
+    ]
+  }
+]

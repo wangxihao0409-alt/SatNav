@@ -193,7 +193,11 @@ def save_visualizations(
             
             # Save top-down map
             output_path = output_dir / f"topdown_map_{prefix}.png"
-            cv2.imwrite(str(output_path), map_bgr)
+            # Path.write_bytes supports Unicode project paths on Windows.
+            ok, encoded = cv2.imencode(".png", map_bgr)
+            if not ok:
+                raise OSError("Could not encode trajectory")
+            output_path.write_bytes(encoded.tobytes())
             print(f"✓ Top-down map saved to: {output_path}")
             print(f"  Map size: {map_image.shape[1]}x{map_image.shape[0]}")
         else:
@@ -204,7 +208,10 @@ def save_visualizations(
             rgb_image = obs["rgb"]
             rgb_bgr = cv2.cvtColor(rgb_image, cv2.COLOR_RGB2BGR)
             rgb_path = output_dir / f"final_observation_{prefix}.png"
-            cv2.imwrite(str(rgb_path), rgb_bgr)
+            ok, encoded = cv2.imencode(".png", rgb_bgr)
+            if not ok:
+                raise OSError("Could not encode observation")
+            rgb_path.write_bytes(encoded.tobytes())
             print(f"✓ Final observation saved to: {rgb_path}")
             
     except Exception as e:

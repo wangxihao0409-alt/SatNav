@@ -1,0 +1,19 @@
+Episode finished after 68 steps
+
+[6] Saving visualization...
+✓ Top-down map saved to: .\output\examples\reference_follower\topdown_map_example.png
+  Map size: 1024x142
+✓ Final observation saved to: .\output\examples\reference_follower\final_observation_example.png
+
+============================================================
+Final Evaluation Metrics
+============================================================
+Success:           1.0000 ✓
+SPL:               1.0000
+Distance to Goal:  6.27 m
+Path Length:       609.58 m
+Reference Path:    616.19 m (3 waypoints)
+Path Efficiency:   0.99x (lower is better)
+Action Distribution: {'TURN_RIGHT': 6, 'MOVE_FORWARD': 61, 'STOP': 1}
+============================================================
+
