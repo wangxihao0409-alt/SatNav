@@ -1,0 +1,53 @@
+{
+  "number": "CN112180955B",
+  "title": "自动巡检无人机的基于视觉反馈的二次复查方法和系统",
+  "lang": "zh",
+  "queries": [],
+  "seed": true,
+  "claims": [
+    {
+      "number": 1,
+      "hits": {
+        "补查": "复查"
+      }
+    },
+    {
+      "number": 2,
+      "hits": {
+        "补查": "复查"
+      }
+    },
+    {
+      "number": 3,
+      "hits": {
+        "补查": "复查"
+      }
+    },
+    {
+      "number": 4,
+      "hits": {
+        "补查": "复查"
+      }
+    },
+    {
+      "number": 5,
+      "hits": {
+        "补查": "复查"
+      }
+    },
+    {
+      "number": 6,
+      "hits": {
+        "补查": "复查"
+      }
+    },
+    {
+      "number": 7,
+      "hits": {
+        "补查": "复查"
+      }
+    }
+  ],
+  "reused": true,
+  "expected": null
+}
