@@ -136,6 +136,7 @@ class DistanceToGoal(Measure):
         # Always update distance - geodesic distance calculation is fast
         # Previous implementation used np.allclose with atol=1e-4 which was too
         # coarse for geographic coordinates (0.0001 degrees ≈ 11 meters at equator)
+        # SatNav Sec. 5: NE is the last geodesic distance to the goal, in metres.
         self._metric = simulator.geodesic_distance(
             current_position,
             self._goal_position
@@ -232,6 +233,7 @@ class Success(Measure):
                 goal_position
             )
             # If start and goal are within success_distance, it's a boundary task
+            # SatNav Sec. 5: The release infers the return task from endpoint proximity.
             self._is_boundary_task = (distance_start_to_goal < self._success_distance)
         else:
             self._is_boundary_task = False
@@ -286,16 +288,19 @@ class Success(Measure):
                     self._start_position
                 )
                 
+                # SatNav Sec. 5: Departure requires d > 2r by default (20 m when r = 10 m).
                 if distance_from_start > self._departure_threshold:
                     self._has_left_start = True
             
             # Success only if agent has left start area, called STOP, and within success distance
+            # SatNav Sec. 5: S_i requires STOP and d < r after departure. No orbit test here.
             if self._has_left_start and self._is_stop_called and distance_to_target < self._success_distance:
                 self._metric = 1.0
             else:
                 self._metric = 0.0
         else:
             # For normal tasks, standard logic: stop was called and within success distance
+            # SatNav Sec. 5: For ordinary tasks S_i = 1[STOP and d < r].
             if self._is_stop_called and distance_to_target < self._success_distance:
                 self._metric = 1.0
             else:
@@ -386,6 +391,7 @@ class PathLength(Measure):
         )
         
         # Accumulate path length
+        # SatNav Sec. 5: P_i sums successive displacement lengths, including zero on turns.
         self._metric += step_distance
         
         # Update previous position
@@ -463,6 +469,7 @@ class SPL(Measure):
         else:
             # Calculate path length by summing geodesic distances between consecutive points
             self._reference_path_length = 0.0
+            # SatNav Sec. 5: L_i sums reference segments, not start-to-end displacement.
             for i in range(len(episode.reference_path) - 1):
                 self._reference_path_length += sim.geodesic_distance(
                     episode.reference_path[i],
@@ -502,6 +509,7 @@ class SPL(Measure):
             self._metric = 0.0
         else:
             # SPL formula: success * (ref_len / max(ref_len, actual_len))
+            # SatNav Sec. 5: SPL_i = S_i * L_i / max(L_i, P_i). Shortcuts can score 1.
             self._metric = ep_success * (
                 self._reference_path_length / max(
                     self._reference_path_length,
@@ -662,6 +670,7 @@ class OracleSuccess(Measure):
                     self._has_left_start = True
             
             # Only check for oracle success if agent has left start area
+            # SatNav Sec. 5: OS keeps the first qualifying visit even without STOP.
             if self._has_left_start and distance_to_target < self._success_distance:
                 self._metric = 1.0
         else:

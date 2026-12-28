@@ -209,6 +209,7 @@ class Env:
         observations = self._task.step(action)
         
         # Update step count
+        # SatNav Sec. 5: Steps counts all actions including turns and STOP.
         self._elapsed_steps += 1
         
         # Get metrics
