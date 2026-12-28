@@ -63,12 +63,23 @@ if __name__=="__main__":
     p=argparse.ArgumentParser()
     p.add_argument("--goal",default=DEFAULT)
     modes=p.add_mutually_exclusive_group()
+    modes.add_argument("--patents",action="store_true",help="Search patent publications and screen claims")
+    p.add_argument("--patent-query",help="Optional custom patent query")
+    p.add_argument("--patent-limit",type=int,default=2,choices=range(1,6))
     modes.add_argument("--online",action="store_true",help="Query OpenAlex and Crossref")
     modes.add_argument("--replay",type=Path,help="Re-screen a V3/V4 run directory without sending requests")
     p.add_argument("--out",type=Path,default=Path("course/iterations/runs"))
     p.add_argument("--limit",type=int,default=8)
     args=p.parse_args()
-    if args.replay:
+    if args.patent_query and not args.patents:
+        p.error("--patent-query requires --patents")
+    if args.patents:
+        if __package__:
+            from . import patent_search
+        else:
+            import patent_search
+        patent_search.run(args.out,args.patent_query,args.patent_limit)
+    elif args.replay:
         replay(args.replay,args.out)
     else:
         run(args.goal,args.online,args.out,args.limit)
