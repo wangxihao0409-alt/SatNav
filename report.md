@@ -1,0 +1,200 @@
+# SatNav 无人机视觉语言导航与整圈任务核验
+
+[汇报 PPT](course/SatNav.pptx) · [课堂讲稿](course/defense.md) · [检索记录](course/evidence/review.md) · [测试明细](course/results/orbit.json) · [原项目说明](README-upstream.md)
+
+**研究问题**　无人机按指令绕楼一圈后应回到起点。只检查是否返回，能区分真正完成一圈和原路折返吗？
+
+运行 SatNav 的原始成功判定后，21 条原路折返轨迹全部通过。课程扩展增加方向、绕行对象和采样完整性检查，拒绝了这 21 条轨迹。结论仅限本文构造的测试，原论文的成功率定义保持不变。
+
+## 1　项目与论文
+
+- Jiajun Jiang 等，[SatNav: A Scalable Benchmark for Long-Horizon UAV Vision-Language Navigation from Satellite Imagery](https://arxiv.org/html/2609.31507)，[NeurIPS 2026 官方列表](https://neurips.cc/Downloads/2026)，Evaluations & Datasets。
+- [课程指定 CCF 目录](https://ccf.atom.im/)将 NeurIPS 列为人工智能 A 类。课程对该方向的认可、本届和历届选题记录仍需由任课方核查。
+- [上游代码](https://github.com/Eku127/SatNav)采用 MIT 许可。首条可查[代码提交](https://github.com/Eku127/SatNav/commit/da64a4c12edbce8e292b5c29d83c9e4bd1a6b861)在 2026-09-10，距本次实验 2026-12-28 不足 12 个月。提交时间不能单独证明首次公开日期。课程分支从 `922690d` 建立。
+
+### 论文总结
+
+**【困难（问题）】** 城市级长距离导航要求无人机记住经过的地标和路口。重建三维城市成本高，已有基准难以同时覆盖大量城市与长距离任务。
+
+**【创新点（解决方法）】** 道路走向和区域布局在俯视图中仍能辨认。作者按无人机位置与朝向旋转、裁剪卫星影像，模拟俯视观测，再用开放街图（OSM）标注自动生成路线与指令。SwiftVLN 允许更换记忆模块，便于比较长期记忆策略。
+
+**【原文贡献（按[引言](https://arxiv.org/html/2609.31507#S1)三项顺序译述）】**
+
+① 提出面向长距离、依赖记忆的无人机视觉语言导航基准 SatNav，利用卫星影像和 OSM 标注在 18 座城市自动生成约 11.8 万个任务。
+
+② 设计边界、地标和路线三类互补任务，每类提供详细、自然、简洁三种指令，评估长期记忆和空间推理。
+
+③ 评估经典导航模型及大型视觉语言模型，提出 SwiftVLN 并比较记忆增强方案，在真实飞行中验证卫星视角到无人机视角的迁移。
+
+### 论文方法流程图
+
+```mermaid
+flowchart TD
+ A[卫星影像与 OSM 标注] --> B[贡献① 自动生成城市轨迹和任务]
+ B --> C[贡献② 边界、地标、路线任务]
+ C --> D[三种语言风格的指令]
+ A --> E[贡献① 根据位置与航向旋转裁剪]
+ D --> F[贡献③ SwiftVLN 或对比模型]
+ E --> F
+ G[短期对话滑窗] --> F
+ H[长期历史采样或压缩] --> F
+ F --> I{预测动作}
+ I -->|前进或转向| J[更新位置与航向]
+ J --> E
+ J --> G
+ G -->|移出窗口的历史| H
+ I -->|停止或达到上限| K[计算 SR、OS、SPL、NE 和步数]
+ F -.-> L[贡献③ 实飞迁移实验]
+ K -.-> M[课程新增 仅整圈指令核验绕向和缺测段]
+ style M fill:#fff1cb,stroke:#b57300
+```
+
+原文表 2 中，未见城市上的 SwiftVLN 基准成功率为 53.7%，保留四轮重叠上下文后为 60.3%，提高 6.6 个百分点。原文表 3 的实飞实验每组 18 条，视觉适配器使总体成功率从 38.9% 提高到 55.6%。这两组数字均来自[原论文](https://arxiv.org/html/2609.31507#S5)，本次没有训练大模型或进行实飞。
+
+## 2　公式与代码对照
+
+行号以本课程分支添加注释后的文件为准。指标来自论文 §5.1.2，论文明确写出单次 SPL，其他行将文字定义整理为等价表达式。记 $d_t$ 为距目标距离，$r$ 为成功半径，$S_i$ 为单次成功值，$N$ 为任务数。表中聚合按任务取平均，比例以百分数报告。
+
+| 指标或变量 | 数学定义或实现条件 | 文件和行号 |
+|---|---|---|
+| NE | $d_T$，最终测地距离，单位米 | [measures.py 139–145](satnav/task/measures.py#L139-L145) |
+| 闭环分支 | 起终点距离小于 $r$ 时启用，曾离起点超过 $2r$ 才允许成功 | [measures.py 236–237](satnav/task/measures.py#L236-L237)、[291–298](satnav/task/measures.py#L291-L298) |
+| SR | $100\sum_i S_i/N$。普通任务要求 STOP 且 $d_T<r$，闭环还要求已离开 | [measures.py 296–307](satnav/task/measures.py#L296-L307) |
+| OS | 曾满足距离和离开条件即记 1，无需 STOP | [measures.py 644–679](satnav/task/measures.py#L644-L679) |
+| 实际路程 | $P_i=\sum_t d(p_{t-1},p_t)$ | [measures.py 389–395](satnav/task/measures.py#L389-L395) |
+| 参考路程 | $L_i=\sum_j d(q_{j-1},q_j)$，缺少有效路径时另有回退 | [measures.py 461–478](satnav/task/measures.py#L461-L478) |
+| SPL | $S_i L_i/\max(L_i,P_i)$。参考长度非正时实现返回 0 | [measures.py 501–518](satnav/task/measures.py#L501-L518) |
+| Steps | 每执行一次动作加 1，含转向和停止 | [env.py 212–213](satnav/core/env.py#L212-L213) |
+| 短期记忆 $S_t$ | 窗口容量 $N_w$、重叠轮数 $N_o$，每次推进 $N_w-N_o$ 轮 | SwiftVLN [session.py 85–92](https://github.com/Eku127/SwiftVLN/blob/8dbf9248e8ec08c2d1ff89b0f5594f59842a221f/src/swiftvln/evaluation/inference/session.py#L85-L92)、[window.py 107–129](https://github.com/Eku127/SwiftVLN/blob/8dbf9248e8ec08c2d1ff89b0f5594f59842a221f/src/swiftvln/evaluation/inference/window.py#L107-L129) |
+| 长期记忆 $L_t$ | 对窗口外历史采样或聚类压缩 | SwiftVLN [encoding.py 139–267](https://github.com/Eku127/SwiftVLN/blob/8dbf9248e8ec08c2d1ff89b0f5594f59842a221f/src/swiftvln/evaluation/inference/encoding.py#L139-L267)、[per_frame.py 27–67](https://github.com/Eku127/SwiftVLN/blob/8dbf9248e8ec08c2d1ff89b0f5594f59842a221f/src/swiftvln/modeling/history/per_frame.py#L27-L67) |
+
+SatNav 代码中检索 `SatNav Sec. 5` 可定位新增注释。原文 Boundary 和 Route 半径 10 米，Landmark 为 30 米。上游代码按起终点距离判断是否使用闭环逻辑。SwiftVLN 属于独立仓库，上表链接固定到已核对的版本，未修改外部仓库。
+
+## 3　如何用 Agent 寻找创新点
+
+参照[李宏毅 2026 春季机器学习 HW2，AI Agent as an AI Engineer](https://speech.ee.ntu.edu.tw/~hylee/ml/2026-spring.php)的规划、执行、反馈、修正思路，把任务改为查找能推翻方案的先前工作。实现见 [agent.py](course/agent.py) 和 [研究助手指令](course/AGENT.md)。
+
+1. **制定检索计划。** 从原评分反例拆出整圈方向、缺测可达域和任务完成三组特征。先找相同问题，再查构成技术。可选模型生成三条查询，格式错误时反馈重试，仍失败则使用规则计划。网页文字只作为输入数据。
+2. **调用工具。** Crossref 每次取前 10 项，按 URL 去重。另加入 8 条人工整理的论文、数学资料和专利种子。专利通过查询链接人工复查，脚本没有自动解析专利权利要求。
+3. **观察后改写查询。** 统计标题、摘要或种子标签中的特征命中数。证据较少的“缺测可达域”触发第二轮时空棱柱查询。每类命中计 3 分，每个不同目标词计 1 分。排序仅用于决定阅读顺序。
+4. **人工排除误命中。** 例如检索结果中的球头刀具轨迹也有 winding number，不能直接当作无人机现有方案。第二轮找到的时空棱柱工作说明速度上界约束已有先例，因此将候选点缩小到缺测时的多点整圈核验。
+
+本次采用规则规划模式，未连接真实大模型。模型失败重试由模拟响应测试。主记录 6 次请求，5 次成功，1 次超时，合计 39 条去重在线结果与 8 条种子。[单独重试](course/evidence/retry.txt)另得到 10 个标题，未并入 47 条。后续再次请求摘要时仍遇到超时。可查[查询清单](course/evidence/review.md)和[原始记录](course/evidence/audit.json)。
+
+![检索记录截图](course/results/search.png)
+
+### 最接近工作的差异与反证
+
+| 已有工作 | 已有技术 | 对本方案的影响 |
+|---|---|---|
+| [SatNav §5.1.2](https://arxiv.org/html/2609.31507#S5.SS1.SSS2) | 离开、返回和停止 | 保留原判定，增加独立整圈检查 |
+| [绕数与同伦讲义](https://jeffe.cs.illinois.edu/teaching/comptop/2020/notes/02-winding-number.html) | 闭曲线对点的绕数 | 不能把累计有向角本身作为创新 |
+| [平面线扫传感器的覆盖次数与探索面积估计](https://www.sciencedirect.com/science/article/pii/S0888613X24000495) | 通过扩展绕数评估传感器扫过的区域 | 用绕数评估覆盖也有先例，应重点查缺测段触发的按需补查 |
+| [时空棱柱地图匹配](https://www.mdpi.com/2220-9964/5/11/204) | 用时间与速度约束可能路径 | 可达区域本身已有先例，需检验其与绕数判定的结合 |
+| [CN111928825B](https://patents.google.com/patent/CN111928825B/zh) | 连续环绕的倾斜摄影航线 | 规划环绕路线已有公开方案 |
+| [WO2020014909A1](https://patents.google.com/patent/WO2020014909A1/zh) | 多视角模型辅助环绕拍摄和轨迹调整 | 仅增加参考视角不足以支持独创性 |
+| [US11532125B2](https://patents.google.com/patent/US11532125B2/en) | 基于三维模型的覆盖航线规划 | 区分目标表面成像覆盖与轨迹绕行判定 |
+
+补充检索词包括“无人机 环绕 拍摄 角度 一圈 完成 航点”、UAV inspection coverage gap、winding number trajectory uncertainty。上述材料限公开页面和部分正文，未完成全球同族、非英语资料及逐项权利要求检索。
+
+**候选发明构思**　在已有返航判定之后，以目标内部参考点集合、带时间戳的位置、速度上界和定位误差为输入，先逐段排除可能改变绕数的缺测区间。只在全部区间可核验时比较各参考点的有向绕数与指令，否则返回需要补查的区间编号。可验证的效果是阻止折返和部分目标绕行直接获得整圈通过，并把复核定位到具体区间。
+
+**新颖性边界**　在上表已对照的资料中未确认有单篇披露全部组合。绕数与可达域都已知，直接组合的创造性风险仍高。若另一文献已经对不完整轨迹做相同的绕数核验，应撤回或缩小主张。根据[专利法第 22 条](https://www.cnipa.gov.cn/art/2020/11/23/art_97_155167.html)，新颖性、创造性、实用性需要分别判断。有限检索不能证明全球无人做过，也不能保证可授权。若考虑申请，先与学校确认公开和申请顺序。
+
+## 4　课程扩展的算法与实验
+
+仅对明确要求指定方向整圈的任务调用 [certify](course/orbit.py)。传入米制平面坐标和秒级时间戳，不能直接传经纬度。整圈类型、方向和内部点由实验提供，尚未自动解析自然语言或提取建筑轮廓。原始成功值为 0 则直接拒绝。
+
+**步骤一，定位缺测风险。** 设相邻观测为 $a,b$，时间差为 $\Delta t$，速度上界为 $v$，单次位置误差上界为 $e$。对每个固定参考点 $c$ 检查
+
+$$
+\|a-c\|+\|b-c\| > v\Delta t+2e.
+$$
+
+由三角不等式，任意符合假设的真实路径点到两观测的距离和不超过右端，因此真实路径在一个凸椭圆内。若参考点严格位于椭圆外，整段曲线可在避开参考点的情况下连续变为端点连线。若条件不成立，或观测位移超过右端，则标记该区间待复核。首尾之间另加虚拟闭合线，使用首尾距离加 $2e$ 作界。结论只针对按这条线闭合的路径。
+
+**步骤二，检查方向。** 对每个内部点，设 $u=a-c,v'=b-c$，沿闭合折线求
+
+$$
+W(c)=\operatorname{round}\left(\frac{1}{2\pi}\sum \operatorname{atan2}(u_xv'_y-u_yv'_x, u\cdot v')\right).
+$$
+
+无待查段且全部绕数等于指定方向（逆时针 +1，顺时针 −1）才通过。复核状态下输出的绕数仅用于诊断。计算耗时随采样点数和参考点数的乘积增长。净绕数无法排除中途多绕再折返，有限个点也不能保证完整拍摄覆盖。
+
+### 对照设计
+
+[experiment.py](course/experiment.py) 直接调用上游 Success 类，用局部平面欧氏距离和位置接口替代仿真器，逐点回放后提交 STOP。五类各 21 条，均以起点为目标。标准半径 $R$ 从 35 到 55 米，间隔 1 米，每秒转 10°。折返组走四分之一圈再按原路线返回。反向组顺时针。局部组中心偏移 12 米，半径为 $18+(R-35)/5$ 米。缺测组删除第 4 至 16 秒的记录。两个参考点为 (−14,0) 和 (14,0)，速度上界 12 m/s，误差界 1 米。实验未额外注入定位噪声。
+
+| 轨迹 | 原评分通过 | 中心单点加可达域通过 | 双点直接连线通过 | 完整规则通过 | 拒绝 | 复核 |
+|---|---:|---:|---:|---:|---:|---:|
+| 正向整圈 |21|21|21|21|0|0|
+| 原路折返 |21|0|0|0|21|0|
+| 反向绕行 |21|0|0|0|21|0|
+| 局部绕行 |21|17|0|0|8|13|
+| 中途缺测 |21|0|21|0|0|21|
+| 合计 |105|38|42|21|50|34|
+
+**如何解读。** 单点规则仍放行 17 条局部绕行。双点直接连线会对全部 21 条缺测样本给出通过。完整规则要求复核其中全部 21 条，另有 13 条局部绕行也转交复核。缺测组的原始路线确实是整圈，暂缓判定有成本。105 条是参数化反例，不能外推到真实飞行的误判率。
+
+**为何不能直接补直线？** [test_indistinguishable](course/test_course.py) 在半径 40 米的圆上保留第 3 秒及以前、第 17 秒及以后的记录。在隐藏区间可以沿上方圆弧，也可经 (0,−32) 折线经过下方。两条轨迹符合速度上界，完整记录判定不同，删点后的记录却完全相同。程序报告区间编号 3，即第 3 至 17 秒，应优先查该段日志。
+
+### 补查实验：能否少传一些机载记录？
+
+补充检索使用 winding number、coverage、interval analysis 等词，发现已有研究将扩展绕数用于线扫传感器。因而将候选技术进一步限定为**根据多点绕数能否确定来选择补传时间戳**。这一组合仍需与自适应采样、选择性重传和区间分析文献继续比较。
+
+假设遥测链路丢帧，机载端仍保存完整的 1 Hz 日志。[recover.py](course/recover.py) 只在可达域无法排除参考点时，从可疑区间中选时间跨度最长者，读取其中点记录并重新核验。一旦得到确定结论即停止。读不到、预算耗尽或没有可拆区间时保持复核，不虚构轨迹。
+
+对上表 21 条缺测数据，全部补传需要 21 × 13 = 273 个点。按需补查分别有 5、4、11、1 条轨迹需要读取 1、2、3、4 个点，共 **50 个点，少读取 81.7%**，最终全部通过。[逐条记录](course/results/recovery.txt)列出每次查询的秒数。另在相同观测的反例中，补查后正确区分了上方圆弧和下方折线。此处只统计读取点数，未测量通信字节数、时延或能耗，也未证明该策略最优。
+
+## 5　安装、数据和运行
+
+在项目根目录执行。实测 Windows、Python 3.13.15、CPU、Microsoft Edge。[锁定依赖](course/requirements.txt)用于示例、Agent、测试和截图。NumPy 处理坐标，Rasterio 和 pyproj 处理地图，OpenCV、SciPy、ImageIO 与 Pillow 负责图像，OmegaConf 与 PyYAML 加载配置，requests 查询 Crossref，Playwright 调用本机 Edge 截图。仅运行下面的示例无需训练依赖。
+
+```powershell
+python -m venv .venv
+.venv/Scripts/python -m pip install -r course/requirements.txt
+.venv/Scripts/python -m pip check
+.venv/Scripts/python -X utf8 examples/reference_follower_example.py
+.venv/Scripts/python -X utf8 -m course.experiment
+.venv/Scripts/python -X utf8 -m course.recover
+.venv/Scripts/python -X utf8 -m unittest -v course.test_course
+.venv/Scripts/python -X utf8 course/agent.py
+.venv/Scripts/python -X utf8 course/agent.py --online --goal "UAV boundary inspection winding number trajectory uncertainty"
+```
+
+- **示例数据**已在 [applications/resources](applications/resources/) 中，含合成 GeoTIFF、两个样例和 [YAML](applications/resources/satnav_example_task.yaml)。默认跑一条。前进 10 米、转向 15°、输入 224×224、上限 500 步。指定配置可追加 `--config applications/resources/satnav_example_task.yaml`。
+- **整圈数据**由程序生成，无需下载，输出到 `output/orbit.json`。如需真实轨迹，先转为局部米制坐标并记录时间戳。完整基准的[任务标注](https://huggingface.co/datasets/Eku127/SatNav-Episodes-v0.1)与地图分开，依照[上游文档](README-upstream.md)和[数据许可](DATA_LICENSE.md)准备场景。模型训练与 SwiftVLN 依赖另见[作者仓库](https://github.com/Eku127/SwiftVLN)。
+- **Agent** 默认离线读取 8 条种子，联网轮次会覆盖 `output/research` 中的上次结果，使用 `--out output/run2` 可另存。可选环境变量 `PLANNER_URL` 指向可信的 chat completions 完整端点，`PLANNER_MODEL` 设为模型名，`PLANNER_KEY` 只通过环境传入。启用后将发送研究主题和部分标题。未设置时使用规则规划，特征字典专为整圈核验设计。换领域需同步调整 TOPICS、第二轮补搜词和种子。
+- **复现截图**在安装 Edge 的机器运行 `.venv/Scripts/python -X utf8 course/capture.py`。脚本重跑官方示例、实验与测试，把程序标准输出交给 Edge 渲染并截图，隐藏绝对路径。检索页从保存的 audit.json 生成。此命令会更新 course/results。针对 Windows 中文路径下 OpenCV 写图失败的问题，[examples.py](satnav/utils/examples.py#L196-L215)已改用编码后写入字节。
+
+## 6　实测截图
+
+**官方示例**　example_001 已知参考路径，68 步、实际路程 609.58 米、参考路程 616.19 米、终点误差 6.27 米。成功值与 SPL 均为 1，不能据此推断自主导航性能。
+
+![官方轨迹](course/results/topdown_map_example.png)
+
+![示例运行日志](course/results/reference.png)
+
+**扩展与测试**　9 项测试通过，覆盖原评分反例、五类轨迹、绕行方向、缺测、时间和速度异常、检索排序及模型格式修复。
+
+![实验与测试输出](course/results/experiment.png)
+
+[原始示例日志](course/results/reference.txt) · [实验日志](course/results/experiment.txt) · [检索输出](course/results/search.txt)
+
+## 7　Git 与提交
+
+课程分支 `course/satnav` 依次提交指标注释、Agent、检索快照、算法与测试、报告和演示文稿。使用下列命令核对。README.md 同步展示报告正文，使 GitHub 默认页可以直接阅读，原始说明保存在 README-upstream.md。
+
+```bash
+git status -sb
+git log --oneline 922690d..HEAD
+git diff --stat 922690d..HEAD
+git diff 922690d..HEAD -- satnav/task/measures.py
+```
+
+若准备公开，先核对课程及专利要求。在 GitHub 为原项目创建个人 Fork 后，将其地址作为单独的 remote，切勿向作者仓库直接推送。下面命令只适用于保留 Git 历史的工作目录。将 YOUR_ACCOUNT 替换为自己的用户名。推送后在个人 Fork 创建合并到个人默认分支的 PR，或将课程分支设为默认分支。仅推送新分支不会改变主页。
+
+```bash
+git remote add personal https://github.com/YOUR_ACCOUNT/SatNav.git
+git push -u personal course/satnav
+```
