@@ -1,0 +1,1136 @@
+[
+  {
+    "title": "An Adaptive Sampling Approach for Trajectories Based on the Concept of Error Ellipses",
+    "url": "https://doi.org/10.1553/giscience2013s169",
+    "original": 1,
+    "semantic": 1,
+    "similarity": {
+      "回路核验": 0.367768,
+      "缺测重建": 0.347982,
+      "误差控制": 0.809812,
+      "补传": 0.131135
+    },
+    "facet": "误差控制",
+    "fusion": 0.2222222222222222
+  },
+  {
+    "title": "An adaptive approach for modelling the movement uncertainty in trajectory data based on the concept of error ellipses",
+    "url": "https://doi.org/10.1080/13658816.2020.1828591",
+    "original": 2,
+    "semantic": 4,
+    "similarity": {
+      "回路核验": 0.409498,
+      "缺测重建": 0.320852,
+      "误差控制": 0.664394,
+      "补传": 0.159766
+    },
+    "facet": "误差控制",
+    "fusion": 0.18333333333333335
+  },
+  {
+    "title": "UNMANNED AERIAL VEHICLES TRAJECTORY ANALYSIS CONSIDERING MISSING DATA",
+    "url": "https://doi.org/10.3846/transport.2019.8544",
+    "original": 9,
+    "semantic": 2,
+    "similarity": {
+      "回路核验": 0.191092,
+      "缺测重建": 0.690248,
+      "误差控制": 0.393046,
+      "补传": 0.355103
+    },
+    "facet": "缺测重建",
+    "fusion": 0.1588235294117647
+  },
+  {
+    "title": "Quantification of Mars Entry Trajectory Uncertainty: Dynamic Adaptive Error Band Modeling and Multiscenario Performance Evaluation",
+    "url": "https://doi.org/10.1109/jstars.2025.3594730",
+    "original": 3,
+    "semantic": 10,
+    "similarity": {
+      "回路核验": 0.364556,
+      "缺测重建": 0.304534,
+      "误差控制": 0.536206,
+      "补传": 0.139241
+    },
+    "facet": "误差控制",
+    "fusion": 0.14646464646464646
+  },
+  {
+    "title": "A Modified Trajectory Error Modeling Method Integrating Moving Object Velocity and Trajectory Geometry",
+    "url": "https://doi.org/10.1109/jstars.2025.3646151",
+    "original": 5,
+    "semantic": 13,
+    "similarity": {
+      "回路核验": 0.335407,
+      "缺测重建": 0.357086,
+      "误差控制": 0.508247,
+      "补传": 0.145155
+    },
+    "facet": "误差控制",
+    "fusion": 0.12454212454212454
+  },
+  {
+    "title": "Burst Retransmission of PCM Telemetry Data",
+    "url": "https://doi.org/10.1109/taes.1966.4501865",
+    "original": 10,
+    "semantic": 7,
+    "similarity": {
+      "回路核验": 0.08896,
+      "缺测重建": 0.322516,
+      "误差控制": 0.220187,
+      "补传": 0.582177
+    },
+    "facet": "补传",
+    "fusion": 0.12222222222222222
+  },
+  {
+    "title": "Proving the existence of loops in robot trajectories",
+    "url": "https://doi.org/10.1177/0278364918808367",
+    "original": 35,
+    "semantic": 3,
+    "similarity": {
+      "回路核验": 0.683543,
+      "缺测重建": 0.301902,
+      "误差控制": 0.40811,
+      "补传": 0.003387
+    },
+    "facet": "回路核验",
+    "fusion": 0.11416490486257928
+  },
+  {
+    "title": "A Spatiotemporal Trajectory Similarity Measurement Based on Error Ellipses and Stability",
+    "url": "https://doi.org/10.1145/3638985.3639023",
+    "original": 7,
+    "semantic": 14,
+    "similarity": {
+      "回路核验": 0.295026,
+      "缺测重建": 0.298029,
+      "误差控制": 0.506567,
+      "补传": 0.162112
+    },
+    "facet": "误差控制",
+    "fusion": 0.11212121212121212
+  },
+  {
+    "title": "Autonomous Navigation Trajectory Evaluation Method Based on Uncertainty Analysis",
+    "url": "https://doi.org/10.3724/sp.j.1218.2013.00194",
+    "original": 23,
+    "semantic": 5,
+    "similarity": {
+      "回路核验": 0.48044,
+      "缺测重建": 0.337365,
+      "误差控制": 0.602584,
+      "补传": 0.088954
+    },
+    "facet": "误差控制",
+    "fusion": 0.10918114143920596
+  },
+  {
+    "title": "UAV trajectory design based on retransmission",
+    "url": "https://doi.org/10.1117/12.2685480",
+    "original": 6,
+    "semantic": 21,
+    "similarity": {
+      "回路核验": 0.248171,
+      "缺测重建": 0.474517,
+      "误差控制": 0.37604,
+      "补传": 0.288908
+    },
+    "facet": "缺测重建",
+    "fusion": 0.10591133004926108
+  },
+  {
+    "title": "Multi-Robot Trajectory Planning under Stochastic Uncertainty via Linearized Chance Constraints",
+    "url": "https://doi.org/10.1109/cac67268.2025.11487591",
+    "original": 15,
+    "semantic": 9,
+    "similarity": {
+      "回路核验": 0.482713,
+      "缺测重建": 0.246112,
+      "误差控制": 0.54253,
+      "补传": 0.043589
+    },
+    "facet": "误差控制",
+    "fusion": 0.10230179028132992
+  },
+  {
+    "title": "Implementation of the Distributed Telemetry System Based on Retransmission",
+    "url": "https://doi.org/10.9766/kimst.2014.17.6.821",
+    "original": 13,
+    "semantic": 11,
+    "similarity": {
+      "回路核验": 0.105736,
+      "缺测重建": 0.197361,
+      "误差控制": 0.151824,
+      "补传": 0.535012
+    },
+    "facet": "补传",
+    "fusion": 0.10025062656641603
+  },
+  {
+    "title": "An Innovative Winding Number Method for Nonlinear Dynamical System Characterization",
+    "url": "https://doi.org/10.3390/engproc2024076087",
+    "original": 4,
+    "semantic": 75,
+    "similarity": {
+      "回路核验": 0.201522,
+      "缺测重建": 0.041267,
+      "误差控制": 0.083806,
+      "补传": -0.079365
+    },
+    "facet": "回路核验",
+    "fusion": 0.09538152610441766
+  },
+  {
+    "title": "Goal oriented error estimation for adaptive sampling of PINNs",
+    "url": "https://doi.org/10.2139/ssrn.6986551",
+    "original": 41,
+    "semantic": 6,
+    "similarity": {
+      "回路核验": 0.28397,
+      "缺测重建": 0.277931,
+      "误差控制": 0.600133,
+      "补传": 0.199327
+    },
+    "facet": "误差控制",
+    "fusion": 0.09183673469387754
+  },
+  {
+    "title": "6.4 - A Study on Implementation of Network Based Telemetry System Using Retransmission",
+    "url": "https://doi.org/10.5162/etc2016/6.4",
+    "original": 12,
+    "semantic": 17,
+    "similarity": {
+      "回路核验": 0.069705,
+      "缺测重建": 0.182269,
+      "误差控制": 0.106108,
+      "补传": 0.492594
+    },
+    "facet": "补传",
+    "fusion": 0.09
+  },
+  {
+    "title": "Map-Assisted 3D Indoor Localization Using Crowd-Sensing-Based Trajectory Data and Error Ellipse-Enhanced Fusion",
+    "url": "https://doi.org/10.3390/rs14184636",
+    "original": 8,
+    "semantic": 32,
+    "similarity": {
+      "回路核验": 0.278452,
+      "缺测重建": 0.337944,
+      "误差控制": 0.399204,
+      "补传": 0.096709
+    },
+    "facet": "误差控制",
+    "fusion": 0.0875
+  },
+  {
+    "title": "UTSM: A Trajectory Similarity Measure Considering Uncertainty Based on an Amended Ellipse Model",
+    "url": "https://doi.org/10.3390/ijgi8110518",
+    "original": 21,
+    "semantic": 12,
+    "similarity": {
+      "回路核验": 0.350919,
+      "缺测重建": 0.313623,
+      "误差控制": 0.523583,
+      "补传": 0.10284
+    },
+    "facet": "误差控制",
+    "fusion": 0.08448275862068966
+  },
+  {
+    "title": "Evaluating Trajectory Collision Probability through Adaptive Importance Sampling for Safe Motion Planning",
+    "url": "https://doi.org/10.15607/rss.2017.xiii.068",
+    "original": 39,
+    "semantic": 8,
+    "similarity": {
+      "回路核验": 0.325749,
+      "缺测重建": 0.229559,
+      "误差控制": 0.560217,
+      "补传": 0.05966
+    },
+    "facet": "误差控制",
+    "fusion": 0.08377659574468085
+  },
+  {
+    "title": "SURE: Safe Uncertainty-Aware Robot-Environment Interaction Using Trajectory Optimization_supp1-3753844.mp4",
+    "url": "https://doi.org/10.1109/lra.2026.3753844/mm1",
+    "original": 17,
+    "semantic": 20,
+    "similarity": {
+      "回路核验": 0.480719,
+      "缺测重建": 0.260728,
+      "误差控制": 0.47973,
+      "补传": 0.121534
+    },
+    "facet": "回路核验",
+    "fusion": 0.0757142857142857
+  },
+  {
+    "title": "A Walking Trajectory Tracking Control Based on Uncertainties Estimation for a Drilling Robot for Rockburst Prevention",
+    "url": "https://doi.org/10.3390/machines12050298",
+    "original": 22,
+    "semantic": 19,
+    "similarity": {
+      "回路核验": 0.484477,
+      "缺测重建": 0.127262,
+      "误差控制": 0.390472,
+      "补传": -0.09546
+    },
+    "facet": "回路核验",
+    "fusion": 0.07037037037037036
+  },
+  {
+    "title": "RACB: Riemannian metric learning and residual bridging for fixed-wing UAV trajectory imputation",
+    "url": "https://doi.org/10.1016/j.ast.2026.114268",
+    "original": 26,
+    "semantic": 18,
+    "similarity": {
+      "回路核验": 0.180889,
+      "缺测重建": 0.488109,
+      "误差控制": 0.357559,
+      "补传": 0.249471
+    },
+    "facet": "缺测重建",
+    "fusion": 0.06787330316742082
+  },
+  {
+    "title": "Radio modem for wireless communication systems with unmanned aerial vehicles based on software-defined radio technology",
+    "url": "https://doi.org/10.18127/j20700814-202504-10",
+    "original": 11,
+    "semantic": 67,
+    "similarity": {
+      "回路核验": 0.062849,
+      "缺测重建": 0.267043,
+      "误差控制": 0.125022,
+      "补传": 0.26573
+    },
+    "facet": "缺测重建",
+    "fusion": 0.06596491228070175
+  },
+  {
+    "title": "Research on Trajectory Error Motion of Manipulator and its Adaptive Evaluation Method",
+    "url": "https://doi.org/10.2139/ssrn.4590570",
+    "original": 40,
+    "semantic": 15,
+    "similarity": {
+      "回路核验": 0.437749,
+      "缺测重建": 0.208063,
+      "误差控制": 0.505526,
+      "补传": 0.04528
+    },
+    "facet": "误差控制",
+    "fusion": 0.06431159420289854
+  },
+  {
+    "title": "UAV Trajectory Optimization for Time-Constrained Data Collection in UAV Monitoring Systems",
+    "url": "https://doi.org/10.1109/globecom48099.2022.10001435",
+    "original": 27,
+    "semantic": 22,
+    "similarity": {
+      "回路核验": 0.220821,
+      "缺测重建": 0.453143,
+      "误差控制": 0.464706,
+      "补传": 0.354868
+    },
+    "facet": "误差控制",
+    "fusion": 0.06190476190476191
+  },
+  {
+    "title": "Joint User Scheduling and UAV Trajectory Design for UAV-Aided Data Collection",
+    "url": "https://doi.org/10.1007/978-981-96-5988-3_4",
+    "original": 24,
+    "semantic": 25,
+    "similarity": {
+      "回路核验": 0.179048,
+      "缺测重建": 0.441457,
+      "误差控制": 0.37884,
+      "补传": 0.336883
+    },
+    "facet": "缺测重建",
+    "fusion": 0.061553030303030304
+  },
+  {
+    "title": "Trajectory Planning for Winding Process of Small-Sized Motor Stator Winding Robot",
+    "url": "https://doi.org/10.1007/978-981-32-9941-2_91",
+    "original": 14,
+    "semantic": 64,
+    "similarity": {
+      "回路核验": 0.296803,
+      "缺测重建": 0.106607,
+      "误差控制": 0.201597,
+      "补传": -0.071765
+    },
+    "facet": "回路核验",
+    "fusion": 0.059343434343434344
+  },
+  {
+    "title": "Forensic Analysis of Drone and UAV Telemetry Logs",
+    "url": "https://doi.org/10.1007/978-3-031-93511-4_9",
+    "original": 54,
+    "semantic": 16,
+    "similarity": {
+      "回路核验": 0.069366,
+      "缺测重建": 0.492236,
+      "误差控制": 0.060101,
+      "补传": 0.500932
+    },
+    "facet": "补传",
+    "fusion": 0.05779569892473118
+  },
+  {
+    "title": "NURBS based trajectory generation for an industrial five axis needle winding robot",
+    "url": "https://doi.org/10.1109/iccar.2018.8384640",
+    "original": 16,
+    "semantic": 56,
+    "similarity": {
+      "回路核验": 0.320501,
+      "缺测重建": 0.101919,
+      "误差控制": 0.161436,
+      "补传": -0.038638
+    },
+    "facet": "回路核验",
+    "fusion": 0.057291666666666664
+  },
+  {
+    "title": "Research on trajectory planning of robot automatic winding",
+    "url": "https://doi.org/10.1117/12.2687089",
+    "original": 18,
+    "semantic": 46,
+    "similarity": {
+      "回路核验": 0.348437,
+      "缺测重建": 0.109975,
+      "误差控制": 0.193549,
+      "补传": -0.049946
+    },
+    "facet": "回路核验",
+    "fusion": 0.05698005698005698
+  },
+  {
+    "title": "Viewport-Adaptive 360° Video Streaming via Stochastic Viewport Trajectory Sampling and Risk-Aware End-to-End Adaptation_supp1-3735604.pdf",
+    "url": "https://doi.org/10.1109/tbc.2026.3735604/mm1",
+    "original": 31,
+    "semantic": 27,
+    "similarity": {
+      "回路核验": 0.115533,
+      "缺测重建": 0.1732,
+      "误差控制": 0.424623,
+      "补传": 0.160546
+    },
+    "facet": "误差控制",
+    "fusion": 0.054212454212454214
+  },
+  {
+    "title": "A New Trajectory Control of a Car-Like Wheeled Robot",
+    "url": "https://doi.org/10.1115/imece2012-85455",
+    "original": 19,
+    "semantic": 57,
+    "similarity": {
+      "回路核验": 0.3168,
+      "缺测重建": 0.097822,
+      "误差控制": 0.287925,
+      "补传": -0.052108
+    },
+    "facet": "回路核验",
+    "fusion": 0.05242165242165242
+  },
+  {
+    "title": "TRAJECTORY CONTROL OF A TWO-WHEELED ROBOT",
+    "url": "https://doi.org/10.23860/thesis-peltier-michael-2012",
+    "original": 20,
+    "semantic": 62,
+    "similarity": {
+      "回路核验": 0.300726,
+      "缺测重建": 0.064333,
+      "误差控制": 0.241495,
+      "补传": 0.008124
+    },
+    "facet": "回路核验",
+    "fusion": 0.049999999999999996
+  },
+  {
+    "title": "Nonignorable Missing Data Mechanisms",
+    "url": "https://doi.org/10.1201/b19428-10",
+    "original": 36,
+    "semantic": 34,
+    "similarity": {
+      "回路核验": 0.087976,
+      "缺测重建": 0.384578,
+      "误差控制": 0.168905,
+      "补传": 0.329599
+    },
+    "facet": "缺测重建",
+    "fusion": 0.046536796536796536
+  },
+  {
+    "title": "Analysis of Performance of 433 MHz Telemetry Devices for Data Transmission in Unmanned Aerial Vehicle (UAV)",
+    "url": "https://doi.org/10.31227/osf.io/9bm5g",
+    "original": 64,
+    "semantic": 23,
+    "similarity": {
+      "回路核验": 0.08569,
+      "缺测重建": 0.264153,
+      "误差控制": 0.098492,
+      "补传": 0.449382
+    },
+    "facet": "补传",
+    "fusion": 0.04614695340501792
+  },
+  {
+    "title": "ReconTraj4Drones: A Framework for the Reconstruction and Semantic Modeling of UAVs’ Trajectories on MovingPandas",
+    "url": "https://doi.org/10.3390/app13010670",
+    "original": 65,
+    "semantic": 24,
+    "similarity": {
+      "回路核验": 0.188278,
+      "缺测重建": 0.44651,
+      "误差控制": 0.346096,
+      "补传": 0.233303
+    },
+    "facet": "缺测重建",
+    "fusion": 0.0449486301369863
+  },
+  {
+    "title": "UAV trajectory and radio resource optimization for cached UAV wireless networks : data driven learning approach",
+    "url": "https://doi.org/10.14711/thesis-991013039829003412",
+    "original": 37,
+    "semantic": 37,
+    "similarity": {
+      "回路核验": 0.088999,
+      "缺测重建": 0.342141,
+      "误差控制": 0.374706,
+      "补传": 0.288498
+    },
+    "facet": "误差控制",
+    "fusion": 0.044444444444444446
+  },
+  {
+    "title": "Choosing Classification Thresholds for Mobile Robot Coverage",
+    "url": "https://doi.org/10.1109/iros45743.2020.9340969",
+    "original": 28,
+    "semantic": 54,
+    "similarity": {
+      "回路核验": 0.323956,
+      "缺测重建": 0.214604,
+      "误差控制": 0.299564,
+      "补传": 0.063885
+    },
+    "facet": "回路核验",
+    "fusion": 0.04390681003584229
+  },
+  {
+    "title": "Using publicly available flight data to analyze health disparities in aeromedical retrieval",
+    "url": "https://doi.org/10.1002/emp2.12121",
+    "original": 53,
+    "semantic": 29,
+    "similarity": {
+      "回路核验": -0.029823,
+      "缺测重建": 0.279091,
+      "误差控制": 0.174152,
+      "补传": 0.410214
+    },
+    "facet": "补传",
+    "fusion": 0.04342046964997785
+  },
+  {
+    "title": "Towards onsite, modular robotic carbon-fibre winding for an integrated ceiling structure",
+    "url": "https://doi.org/10.1007/s41693-019-00019-3",
+    "original": 25,
+    "semantic": 72,
+    "similarity": {
+      "回路核验": 0.225909,
+      "缺测重建": 0.084053,
+      "误差控制": 0.009499,
+      "补传": -0.029072
+    },
+    "facet": "回路核验",
+    "fusion": 0.0428030303030303
+  },
+  {
+    "title": "A Data-Driven Framework For UAV Trajectory Prediction And Abnormal Motion Detection Using Remote ID Telemetry",
+    "url": "https://openalex.org/W7222377968",
+    "original": 51,
+    "semantic": 31,
+    "similarity": {
+      "回路核验": 0.207818,
+      "缺测重建": 0.401263,
+      "误差控制": 0.371479,
+      "补传": 0.315441
+    },
+    "facet": "缺测重建",
+    "fusion": 0.042590178183398525
+  },
+  {
+    "title": "Deployment and Trajectory Optimization of UAVs: A Quantization Theory Approach",
+    "url": "https://doi.org/10.1109/twc.2018.2878021",
+    "original": 33,
+    "semantic": 47,
+    "similarity": {
+      "回路核验": 0.178849,
+      "缺测重建": 0.319616,
+      "误差控制": 0.347728,
+      "补传": 0.169237
+    },
+    "facet": "误差控制",
+    "fusion": 0.042572062084257206
+  },
+  {
+    "title": "A Vulnerability Analysis of the SiK Telemetry Module in the Context of UAV Operation Disruption: A Case Study",
+    "url": "https://doi.org/10.3390/s26237368",
+    "original": 68,
+    "semantic": 26,
+    "similarity": {
+      "回路核验": 0.120538,
+      "缺测重建": 0.262328,
+      "误差控制": 0.063794,
+      "补传": 0.436978
+    },
+    "facet": "补传",
+    "fusion": 0.04256965944272446
+  },
+  {
+    "title": "Enhanced Query Data Recorder - A Next Generation Flight Recorder Built Around the iNET Standards",
+    "url": "https://doi.org/10.21236/ada623756",
+    "original": 60,
+    "semantic": 28,
+    "similarity": {
+      "回路核验": 0.041692,
+      "缺测重建": 0.217984,
+      "误差控制": 0.185651,
+      "补传": 0.413917
+    },
+    "facet": "补传",
+    "fusion": 0.042483660130718956
+  },
+  {
+    "title": "Online Coverage by a Tethered Autonomous Mobile Robot in Planar Unknown Environments",
+    "url": "https://doi.org/10.1109/tro.2014.2301534",
+    "original": 32,
+    "semantic": 51,
+    "similarity": {
+      "回路核验": 0.314298,
+      "缺测重建": 0.222237,
+      "误差控制": 0.33395,
+      "补传": 0.186198
+    },
+    "facet": "误差控制",
+    "fusion": 0.041949152542372886
+  },
+  {
+    "title": "UAV-Assisted Data Collection for Internet of Things: A Survey",
+    "url": "https://doi.org/10.1109/jiot.2022.3176903",
+    "original": 58,
+    "semantic": 30,
+    "similarity": {
+      "回路核验": 0.053399,
+      "缺测重建": 0.359364,
+      "误差控制": 0.226687,
+      "补传": 0.409389
+    },
+    "facet": "补传",
+    "fusion": 0.04146730462519936
+  },
+  {
+    "title": "Towards simplicial coverage repair for mobile robot teams",
+    "url": "https://doi.org/10.1109/robot.2010.5509808",
+    "original": 30,
+    "semantic": 63,
+    "similarity": {
+      "回路核验": 0.279538,
+      "缺测重建": 0.29902,
+      "误差控制": 0.216396,
+      "补传": 0.144731
+    },
+    "facet": "缺测重建",
+    "fusion": 0.04040029651593773
+  },
+  {
+    "title": "Analysis and Comparison of Clothoid and Dubins Algorithms for UAV Trajectory Generation",
+    "url": "https://doi.org/10.33915/etd.7059",
+    "original": 44,
+    "semantic": 40,
+    "similarity": {
+      "回路核验": 0.252377,
+      "缺测重建": 0.366705,
+      "误差控制": 0.320005,
+      "补传": 0.138978
+    },
+    "facet": "缺测重建",
+    "fusion": 0.04006410256410256
+  },
+  {
+    "title": "Extended Target Adaptive Beamforming for ISAC: A Perspective of Predictive Error Ellipse",
+    "url": "https://doi.org/10.1109/twc.2026.3652714",
+    "original": 34,
+    "semantic": 55,
+    "similarity": {
+      "回路核验": 0.186549,
+      "缺测重建": 0.095892,
+      "误差控制": 0.323465,
+      "补传": 0.020474
+    },
+    "facet": "误差控制",
+    "fusion": 0.03968253968253968
+  },
+  {
+    "title": "Coverage path planning for mobile robot based on genetic algorithm",
+    "url": "https://doi.org/10.1109/iweca.2014.6845726",
+    "original": 29,
+    "semantic": 74,
+    "similarity": {
+      "回路核验": 0.204132,
+      "缺测重建": 0.173694,
+      "误差控制": 0.183328,
+      "补传": -0.034623
+    },
+    "facet": "回路核验",
+    "fusion": 0.03922214897824654
+  },
+  {
+    "title": "Sensors for Mobile Robots",
+    "url": "https://doi.org/10.1007/978-3-642-41610-1_159-2",
+    "original": 55,
+    "semantic": 35,
+    "similarity": {
+      "回路核验": 0.379957,
+      "缺测重建": 0.260426,
+      "误差控制": 0.253947,
+      "补传": 0.14114
+    },
+    "facet": "回路核验",
+    "fusion": 0.039128829826504244
+  },
+  {
+    "title": "Online Coverage by a Tethered Autonomous Mobile Robot in Planar Unknown Environments",
+    "url": "https://doi.org/10.15607/rss.2013.ix.007",
+    "original": 38,
+    "semantic": 53,
+    "similarity": {
+      "回路核验": 0.312862,
+      "缺测重建": 0.221262,
+      "误差控制": 0.327133,
+      "补传": 0.17682
+    },
+    "facet": "误差控制",
+    "fusion": 0.03813257305773343
+  },
+  {
+    "title": "Sensing Data Collection, UAV Trajectory Control, and Resource Allocation in UAV-Enabled Federated Learning Systems",
+    "url": "https://doi.org/10.36227/techrxiv.173220828.85143330/v1",
+    "original": 46,
+    "semantic": 43,
+    "similarity": {
+      "回路核验": 0.133479,
+      "缺测重建": 0.300328,
+      "误差控制": 0.356185,
+      "补传": 0.242594
+    },
+    "facet": "误差控制",
+    "fusion": 0.03812636165577342
+  },
+  {
+    "title": "Terrain coverage of an unknown room by an autonomous mobile robot",
+    "url": "https://doi.org/10.2172/196477",
+    "original": 42,
+    "semantic": 48,
+    "similarity": {
+      "回路核验": 0.346886,
+      "缺测重建": 0.283913,
+      "误差控制": 0.257175,
+      "补传": 0.064604
+    },
+    "facet": "回路核验",
+    "fusion": 0.03785714285714285
+  },
+  {
+    "title": "Embedded Firmware Development for Flight Control, Telemetry, and Video Streaming for DIY UAV Research",
+    "url": "https://doi.org/10.48550/arxiv.2607.23220",
+    "original": 69,
+    "semantic": 33,
+    "similarity": {
+      "回路核验": 0.086718,
+      "缺测重建": 0.360306,
+      "误差控制": 0.150009,
+      "补传": 0.396604
+    },
+    "facet": "补传",
+    "fusion": 0.03737725688945201
+  },
+  {
+    "title": "5.1 - Academic experiences with an 802.15.4 based telemetry system for UAV applications",
+    "url": "https://doi.org/10.5162/etc2014/5.1",
+    "original": 70,
+    "semantic": 36,
+    "similarity": {
+      "回路核验": 0.084881,
+      "缺测重建": 0.271847,
+      "误差控制": 0.110154,
+      "补传": 0.375237
+    },
+    "facet": "补传",
+    "fusion": 0.03554778554778555
+  },
+  {
+    "title": "Resource-Performance Tradeoff Analysis for Mobile Robots",
+    "url": "https://doi.org/10.1109/lra.2018.2803814",
+    "original": 59,
+    "semantic": 41,
+    "similarity": {
+      "回路核验": 0.363131,
+      "缺测重建": 0.182303,
+      "误差控制": 0.218596,
+      "补传": 0.123275
+    },
+    "facet": "回路核验",
+    "fusion": 0.03533353639963448
+  },
+  {
+    "title": "YOLO-Based Pedestrian Trajectory Analysis for Zebra Crossing Safety and Suitability Evaluation Using UAV Data",
+    "url": "https://doi.org/10.70609/g-tech.v10i1.8852",
+    "original": 49,
+    "semantic": 49,
+    "similarity": {
+      "回路核验": 0.192883,
+      "缺测重建": 0.30566,
+      "误差控制": 0.344744,
+      "补传": 0.056871
+    },
+    "facet": "误差控制",
+    "fusion": 0.03508771929824561
+  },
+  {
+    "title": "A Survey of Channel Modeling for UAV Communications",
+    "url": "https://doi.org/10.1109/comst.2018.2856587",
+    "original": 57,
+    "semantic": 44,
+    "similarity": {
+      "回路核验": 0.049601,
+      "缺测重建": 0.325202,
+      "误差控制": 0.21512,
+      "补传": 0.355286
+    },
+    "facet": "补传",
+    "fusion": 0.03461538461538462
+  },
+  {
+    "title": "Autonomous Surface Exploration for Mobile Robots",
+    "url": "https://openalex.org/W2097189134",
+    "original": 74,
+    "semantic": 38,
+    "similarity": {
+      "回路核验": 0.373906,
+      "缺测重建": 0.243533,
+      "误差控制": 0.361584,
+      "补传": 0.039221
+    },
+    "facet": "回路核验",
+    "fusion": 0.03393425238600212
+  },
+  {
+    "title": "Retractable Wireless Charging Windings for Inspection Robots",
+    "url": "https://doi.org/10.3390/app15126530",
+    "original": 66,
+    "semantic": 42,
+    "similarity": {
+      "回路核验": 0.357528,
+      "缺测重建": 0.19619,
+      "误差控制": 0.084897,
+      "补传": 0.027502
+    },
+    "facet": "回路核验",
+    "fusion": 0.03351351351351352
+  },
+  {
+    "title": "Cognitive Denial of Service (C-DoS): Exploiting Operator Trust via Telemetry Manipulation in UAV Ground Control Stations",
+    "url": "https://doi.org/10.2139/ssrn.7114098",
+    "original": 61,
+    "semantic": 45,
+    "similarity": {
+      "回路核验": 0.152076,
+      "缺测重建": 0.221766,
+      "误差控制": 0.188843,
+      "补传": 0.351992
+    },
+    "facet": "补传",
+    "fusion": 0.03336067815149029
+  },
+  {
+    "title": "Asynchronous error event sampling: an adaptive importance sampling technique for fast measurement of low error rates in digital communication systems",
+    "url": "https://doi.org/10.1109/milcom.1998.726961",
+    "original": 78,
+    "semantic": 39,
+    "similarity": {
+      "回路核验": 0.150722,
+      "缺测重建": 0.114127,
+      "误差控制": 0.358125,
+      "补传": 0.372342
+    },
+    "facet": "补传",
+    "fusion": 0.03290450272142503
+  },
+  {
+    "title": "MULTI-ROBOT COVERAGE WITH DYNAMIC COVERAGE INFORMATION COMPRESSION",
+    "url": "https://doi.org/10.5220/0003538202360241",
+    "original": 47,
+    "semantic": 61,
+    "similarity": {
+      "回路核验": 0.311001,
+      "缺测重建": 0.253146,
+      "误差控制": 0.298062,
+      "补传": 0.124488
+    },
+    "facet": "回路核验",
+    "fusion": 0.03267457180500659
+  },
+  {
+    "title": "Embodied AI in Mobile Robot Simulation with EyeSim: Coverage Path Planning with Large Language Models",
+    "url": "https://doi.org/10.5220/0013455100003970",
+    "original": 48,
+    "semantic": 60,
+    "similarity": {
+      "回路核验": 0.311123,
+      "缺测重建": 0.184513,
+      "误差控制": 0.251168,
+      "补传": 0.01012
+    },
+    "facet": "回路核验",
+    "fusion": 0.03256302521008403
+  },
+  {
+    "title": "Development of an Impregnation End-Effector with Fiber Tension Monitoring for Robotic Coreless Filament Winding",
+    "url": "https://doi.org/10.3390/pr9050806",
+    "original": 43,
+    "semantic": 77,
+    "similarity": {
+      "回路核验": 0.15697,
+      "缺测重建": -0.007398,
+      "误差控制": -0.061329,
+      "补传": 0.024073
+    },
+    "facet": "回路核验",
+    "fusion": 0.03137254901960784
+  },
+  {
+    "title": "A Survey on Spectrum Management for Unmanned Aerial Vehicles (UAVs)",
+    "url": "https://doi.org/10.1109/access.2021.3138048",
+    "original": 56,
+    "semantic": 58,
+    "similarity": {
+      "回路核验": 0.065005,
+      "缺测重建": 0.293856,
+      "误差控制": 0.265644,
+      "补传": 0.315268
+    },
+    "facet": "补传",
+    "fusion": 0.030776515151515152
+  },
+  {
+    "title": "Gas source localisation by constructing concentration gridmaps with a mobile robot",
+    "url": "https://openalex.org/W1488017639",
+    "original": 50,
+    "semantic": 68,
+    "similarity": {
+      "回路核验": 0.220206,
+      "缺测重建": 0.138333,
+      "误差控制": 0.262487,
+      "补传": 0.083375
+    },
+    "facet": "误差控制",
+    "fusion": 0.030399274047186932
+  },
+  {
+    "title": "Modernity and Muslims: Toward a Selective Retrieval",
+    "url": "https://doi.org/10.35632/ajis.v28i1.345",
+    "original": 45,
+    "semantic": 80,
+    "similarity": {
+      "回路核验": -0.000792,
+      "缺测重建": 0.10849,
+      "误差控制": -0.031561,
+      "补传": 0.053829
+    },
+    "facet": "缺测重建",
+    "fusion": 0.03023156089193825
+  },
+  {
+    "title": "Investigation of active tension control in robotic coreless filament winding",
+    "url": "https://openalex.org/W7242652176",
+    "original": 52,
+    "semantic": 70,
+    "similarity": {
+      "回路核验": 0.251429,
+      "缺测重建": -0.065447,
+      "误差控制": 0.001824,
+      "补传": -0.061736
+    },
+    "facet": "回路核验",
+    "fusion": 0.029487179487179487
+  },
+  {
+    "title": "5.4 - Multi-Band (Ku, C, Wideband - Satcom, Narrowband Satcom) Telemetry Test System for UAV Application",
+    "url": "https://doi.org/10.5162/etc2016/5.4",
+    "original": 71,
+    "semantic": 52,
+    "similarity": {
+      "回路核验": 0.11377,
+      "缺测重建": 0.259487,
+      "误差控制": 0.095425,
+      "补传": 0.328636
+    },
+    "facet": "补传",
+    "fusion": 0.029324894514767934
+  },
+  {
+    "title": "Evaluation of on-line topological coverage path planning for mobile cleaning robots",
+    "url": "https://openalex.org/W2786809553",
+    "original": 76,
+    "semantic": 50,
+    "similarity": {
+      "回路核验": 0.342953,
+      "缺测重建": 0.244009,
+      "误差控制": 0.226392,
+      "补传": -0.039531
+    },
+    "facet": "回路核验",
+    "fusion": 0.02914614121510673
+  },
+  {
+    "title": "A Survey on Machine-Learning Techniques for UAV-Based Communications",
+    "url": "https://doi.org/10.3390/s19235170",
+    "original": 67,
+    "semantic": 59,
+    "similarity": {
+      "回路核验": 0.035434,
+      "缺测重建": 0.258639,
+      "误差控制": 0.227236,
+      "补传": 0.311359
+    },
+    "facet": "补传",
+    "fusion": 0.028258706467661692
+  },
+  {
+    "title": "Investigation of Wind Effects on UAV Adaptive PID Based MPC Control System",
+    "url": "https://doi.org/10.29019/enfoqueute.1032",
+    "original": 63,
+    "semantic": 66,
+    "similarity": {
+      "回路核验": 0.114644,
+      "缺测重建": 0.173922,
+      "误差控制": 0.276872,
+      "补传": 0.113295
+    },
+    "facet": "误差控制",
+    "fusion": 0.027598020555767037
+  },
+  {
+    "title": "Comparison of MODIS 3 km and 10 km resolution aerosol optical depth retrievals over land with airborne sunphotometer measurements during ARCTAS summer 2008",
+    "url": "https://doi.org/10.5194/acp-14-2015-2014",
+    "original": 72,
+    "semantic": 65,
+    "similarity": {
+      "回路核验": 0.069565,
+      "缺测重建": 0.207908,
+      "误差控制": 0.155037,
+      "补传": 0.280685
+    },
+    "facet": "补传",
+    "fusion": 0.0261986301369863
+  },
+  {
+    "title": "Automating CapCom Using Mobile Agents and Robotic Assistants",
+    "url": "https://doi.org/10.2514/6.2005-2659",
+    "original": 62,
+    "semantic": 76,
+    "similarity": {
+      "回路核验": 0.139272,
+      "缺测重建": 0.183383,
+      "误差控制": 0.119342,
+      "补传": 0.176979
+    },
+    "facet": "缺测重建",
+    "fusion": 0.026190476190476188
+  },
+  {
+    "title": "Data and code for Selectivity and warning-time costs of missing-input tolerance in two insect-inspired looming detectors",
+    "url": "https://doi.org/10.5281/zenodo.24152307",
+    "original": 73,
+    "semantic": 71,
+    "similarity": {
+      "回路核验": 0.179003,
+      "缺测重建": 0.230801,
+      "误差控制": 0.16963,
+      "补传": 0.21908
+    },
+    "facet": "缺测重建",
+    "fusion": 0.025003906860446942
+  },
+  {
+    "title": "Simulation Study on the Cutting Trajectory of Ball-End Tools Based on Winding Number",
+    "url": "https://doi.org/10.2139/ssrn.4775108",
+    "original": 81,
+    "semantic": 69,
+    "similarity": {
+      "回路核验": 0.252189,
+      "缺测重建": 0.072793,
+      "误差控制": 0.072636,
+      "补传": 0.031248
+    },
+    "facet": "回路核验",
+    "fusion": 0.024222968043192763
+  },
+  {
+    "title": "Retrieval-Augmented Reliability-Aware Selective Inference for Visual Classification",
+    "url": "https://doi.org/10.55708/js0509001",
+    "original": 80,
+    "semantic": 73,
+    "similarity": {
+      "回路核验": 0.177564,
+      "缺测重建": 0.118365,
+      "误差控制": 0.214249,
+      "补传": 0.025202
+    },
+    "facet": "误差控制",
+    "fusion": 0.023709315375982042
+  },
+  {
+    "title": "A spatially variable light-frequency-selective component-based, airborne pushbroom imaging spectrometer for the water environment",
+    "url": "https://openalex.org/W216278846",
+    "original": 75,
+    "semantic": 81,
+    "similarity": {
+      "回路核验": 0.004373,
+      "缺测重建": 0.066157,
+      "误差控制": 0.062541,
+      "补传": 0.092625
+    },
+    "facet": "补传",
+    "fusion": 0.023284147827264113
+  },
+  {
+    "title": "Figure 2—source data 1. Copy number estimation used for the geo-climatic associations and GWASs.",
+    "url": "https://doi.org/10.7554/elife.15716.010",
+    "original": 77,
+    "semantic": 79,
+    "similarity": {
+      "回路核验": -0.124678,
+      "缺测重建": 0.142528,
+      "误差控制": 0.106625,
+      "补传": 0.099928
+    },
+    "facet": "缺测重建",
+    "fusion": 0.02325895875591616
+  },
+  {
+    "title": "Retrieval-Augmented Generation with Graphs (GraphRAG)",
+    "url": "https://doi.org/10.48550/arxiv.2501.00309",
+    "original": 79,
+    "semantic": 78,
+    "similarity": {
+      "回路核验": 0.094662,
+      "缺测重建": 0.151626,
+      "误差控制": 0.150469,
+      "补传": 0.133282
+    },
+    "facet": "缺测重建",
+    "fusion": 0.023122159850307404
+  }
+]
