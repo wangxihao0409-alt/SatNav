@@ -7,6 +7,10 @@ from pathlib import Path
 from datetime import datetime, timezone
 from urllib.parse import quote_plus
 import requests
+if __package__:
+    from .archive_run import start, dump
+else:
+    from archive_run import start, dump
 
 ROOT = Path(__file__).resolve().parent
 DEFAULT = "UAV boundary inspection winding number trajectory uncertainty"
@@ -63,6 +67,7 @@ def rank(rows,goal):
     return sorted(rows,key=score,reverse=True)
 
 def run(goal,online,out):
+    out = start(out, dict(goal=goal,online=online,version=2))
     rows = {r[1].lower():r for r in json.loads((ROOT/"sources.json").read_text(encoding="utf8"))}
     trace = []
     plan = [goal, "robot winding number homotopy path", "UAV orbit inspection coverage"]
@@ -88,6 +93,8 @@ def run(goal,online,out):
                 except (requests.RequestException,KeyError,ValueError) as exc:
                     status = type(exc).__name__
             trace.append([i+1,weak,q,status,len(rows)-before])
+        dump(out/f"round-{i+1}.json",dict(before=counts,queries=plan,
+             events=trace[-len(plan):],records=list(rows.values())))
     ranked = rank(rows.values(),goal)
     out.mkdir(parents=True,exist_ok=True)
     (out/"audit.json").write_text(json.dumps(dict(utc=datetime.now(timezone.utc).isoformat(),
@@ -106,10 +113,11 @@ def run(goal,online,out):
     (out/"review.md").write_text("\n".join(lines),encoding="utf8")
     print(*trace,sep="\n")
     print(len(rows),"unique records")
+    return out
 if __name__=="__main__":
     p=argparse.ArgumentParser()
     p.add_argument("--goal",default=DEFAULT)
     p.add_argument("--online",action="store_true")
-    p.add_argument("--out",type=Path,default=Path("output/research"))
+    p.add_argument("--out",type=Path,default=Path("course/iterations/runs"))
     args=p.parse_args()
     run(args.goal,args.online,args.out)
