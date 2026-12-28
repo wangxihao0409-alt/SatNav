@@ -1,0 +1,332 @@
+{
+  "utc": "2026-12-28T08:58:09.486752+00:00",
+  "goal": "UAV boundary inspection winding number trajectory uncertainty",
+  "trace": [
+    [
+      1,
+      "缺测可达域",
+      "UAV boundary inspection winding number trajectory uncertainty",
+      "ok",
+      10
+    ],
+    [
+      1,
+      "缺测可达域",
+      "robot winding number homotopy path",
+      "ok",
+      10
+    ],
+    [
+      1,
+      "缺测可达域",
+      "UAV orbit inspection coverage",
+      "ReadTimeout",
+      0
+    ],
+    [
+      2,
+      "缺测可达域",
+      "space time prism trajectory uncertainty",
+      "ok",
+      10
+    ],
+    [
+      2,
+      "缺测可达域",
+      "UAV boundary inspection winding number trajectory uncertainty space time prism trajectory uncertainty",
+      "ok",
+      5
+    ],
+    [
+      2,
+      "缺测可达域",
+      "UAV inspection trajectory gap winding number",
+      "ok",
+      4
+    ]
+  ],
+  "records": [
+    [
+      "Uncertainty-Calibrated UAV Trajectory Prediction for Beam Management in UAV-Assisted ISAC Scenarios",
+      "https://doi.org/10.3390/drones10060434",
+      " Reliable beam management in Unmanned Aerial Vehicle (UAV)-assisted Integrated Sensing and Communication (ISAC) systems needs accurate trajectory prediction and a clear sense of prediction risk. Most existing methods use deterministic future positions or raw uncalibrated uncertainty. Under high mobility and uncertainty, this leads to unreliable beam decisions. We design a control-oriented probabilistic trajectory prediction framework. It uses calibrated trajectory uncertainty as a risk signal for adaptive beam management. The framework first combines motion history and visual context to predict trajectory distributions. Split conformal calibration turns raw Gaussian uncertainty into statistically reliable risk bounds. A codebook-constrained beam management strategy adjusts beamwidth based on the calibrated spatial risk. This balances beamforming gain, coverage robustness, and switching stability. Tests on UAV data show better prediction accuracy than representative probabilistic baselines. The raw uncertainty remains under-calibrated, and conformal calibration is therefore applied to improve its reliability before beam-control decisions. Using the calibrated uncertainty for beam control improves communication coverage and cuts outages and severe misalignment in high-risk situations. Calibrated predictive uncertainty can serve as an actionable control variable for robust beam management in dynamic UAV-assisted ISAC environments. ",
+      "标题或摘要命中，待核对全文"
+    ],
+    [
+      "Learning adaptive communication and uncertainty-aware coordination for multi-UAV trajectory design",
+      "https://doi.org/10.1038/s41598-026-67987-9",
+      " Abstract \n                   Unmanned aerial vehicles acting as base stations (UAV-BSs) have emerged as an effective solution for providing on-demand communication services, particularly in scenarios where terrestrial infrastructure is unavailable or overloaded. The quality of service (QoS) experienced by ground terminals (GTs) is highly dependent on the coordinated spatial movement of UAV-BSs. In this paper, we study the cooperative trajectory design problem for multiple UAV-BSs with the objective of maximizing fair throughput among GTs. To capture the dynamic interactions between UAV-BSs and GTs, we adopt a graph-based representation of the environment under limited sensing and coverage constraints. Building upon this, we propose a novel framework termed T2MAC-DGL, which enables efficient decentralized coordination through attention-based communication and uncertainty-aware reasoning. Specifically, each UAV-BS first encodes its local observation using a recurrent mechanism, and then selectively exchanges information with neighboring agents via a graph attention module. Unlike conventional message-passing approaches, the proposed method learns adaptive communication patterns through a selector network, allowing agents to focus on the most relevant information sources. Furthermore, to improve robustness under noisy or conflicting information, we introduce an evidence-theoretic fusion mechanism based on Dempster–Shafer theory, which explicitly models uncertainty during multi-agent information aggregation. The entire framework is trained end-to-end using multi-agent reinforcement learning (MARL), enabling UAV-BSs to learn distributed trajectory control policies without centralized coordination. Extensive simulations demonstrate that the proposed approach not only improves the efficiency of processing local observations but also significantly enhances system performance through adaptive and reliable inter-agent cooperation. Compared to existing communication-based MARL frameworks, T2MAC-DGL achieves better results and robustness while maintaining scalable communication overhead. ",
+      "标题或摘要命中，待核对全文"
+    ],
+    [
+      "Research on Trajectory Tracking Control of Inspection UAV Based on Real-Time Sensor Data",
+      "https://doi.org/10.3390/s22103648",
+      " In power inspection, uncertainties, such as wind gusts in the working environment, affect the trajectory of the inspection UAV (unmanned aerial vehicle), and a sliding mode adaptive robust control algorithm is proposed in this paper to solve this problem. For the nonlinear and under-driven characteristics of the inspection UAV system, a double closed-loop control system which includes a position loop and attitude loop is designed. Lyapunov stability analysis is used to determine whether the designed system could finally achieve asymptotic stability. Sliding-mode PID control and a backstepping control algorithm are applied to analyze the superiority of the control algorithm proposed in this paper. A PX4 based experimental platform system is built and experimental tests were carried out under outdoor environment. The effectiveness and superiority of the control algorithm are proposed in this paper. The experimental results show that the sliding mode PID control can achieve good accuracy with smaller computing costs. For nonlinear interference, the sliding mode adaptive robust control strategy can achieve higher trajectory tracking accuracy. ",
+      "标题或摘要命中，待核对全文"
+    ],
+    [
+      "CN111928825B",
+      "https://patents.google.com/patent/CN111928825B/en",
+      "UAV orbit inspection circle",
+      "连续环绕倾斜摄影航线。"
+    ],
+    [
+      "CN123195115A",
+      "https://patents.google.com/patent/CN123195115A/zh",
+      "UAV trajectory uncertainty deviation",
+      "视觉轨迹增量偏差修正。"
+    ],
+    [
+      "LiDAR-equipped UAV trajectory planning for quay crane's beam inspection",
+      "https://doi.org/10.22541/au.165069186.63725506/v1",
+      " In order to plan a safe and effective UAV trajectory for quay crane\ninspection, this paper proposes a UAV trajectory planning method using\nLight Detection and Ranging (LiDAR) scanner. Firstly, viewpoints of UAV\ninspection are selected according to LiDAR and detected surface of quay\ncrane. Secondly, vector jump point search algorithm (VJPS) is proposed\nto generate a collision-free path. Finally, by applying corridor\nconstraints and deviation function, four inspection trajectories are\nsimulated according to the dynamic characteristics of UAV. The\nsimulation results show that the proposed path planning method can\ndecrease 5.79% search time and 15.52% total path length, the proposed\ntrajectory optimization method can generate a trajectory close to the\nplanned path, which reduces the deviation distance between the planned\npath and actual trajectory. Overall, it appears that when tracking the\ntrajectory generated by the above method, a LiDAR-equipped UAV can\naccomplish inspection tasks more effectively and safely in the quay\ncrane environment. ",
+      "标题或摘要命中，待核对全文"
+    ],
+    [
+      "Three-Dimensional Trajectory Design for Post-disaster UAV Video Inspection",
+      "https://doi.org/10.1109/globecom46510.2021.9685720",
+      "",
+      "标题或摘要命中，待核对全文"
+    ],
+    [
+      "Simulation Study on the Cutting Trajectory of Ball-End Tools Based on Winding Number",
+      "https://doi.org/10.2139/ssrn.4775108",
+      "",
+      "标题或摘要命中，待核对全文"
+    ],
+    [
+      "Uncertainty Quantification of Expected Time-of-Arrival in UAV Flight Trajectory",
+      "https://doi.org/10.2514/6.2021-2380",
+      "",
+      "标题或摘要命中，待核对全文"
+    ],
+    [
+      "Research on UAV power inspection trajectory optimization algorithm",
+      "https://doi.org/10.1109/icbase59196.2023.10303154",
+      "",
+      "标题或摘要命中，待核对全文"
+    ],
+    [
+      "Multi-Uav Trajectory Planning for 3d Visual Inspection of Complex Structures",
+      "https://doi.org/10.2139/ssrn.4096560",
+      "",
+      "标题或摘要命中，待核对全文"
+    ],
+    [
+      "Trajectory planning method for UAV inspection of transmission towers based on simulated annealing algorithm",
+      "https://doi.org/10.23977/jeis.2023.080508",
+      "",
+      "标题或摘要命中，待核对全文"
+    ],
+    [
+      "Uncertainty-Based Map Matching: The Space-Time Prism and k-Shortest Path Algorithm",
+      "https://doi.org/10.3390/ijgi5110204",
+      " Location-aware devices can be used to record the positions of moving objects for further spatio-temporal data analysis. For instance, we can analyze the routes followed by a person or a group of people, to discover hidden patterns in trajectory data. Typically, the positions of moving objects are registered by GPS devices, and most of the time, the recorded positions do not match the road actually followed by the object carrying the device, due to different sources of errors. Thus, matching the moving object’s actual position to a location on a digital map is required. The problem of matching GPS-recorded positions to a road network is called map matching (MM). Although many algorithms have been proposed to solve this problem, few of them consider the uncertainty caused by the absence of information about the moving object’s position in-between consecutive recorded locations. In this paper, we study the relationship between map matching and uncertainty, and we propose a novel MM algorithm that uses space-time prisms in combination with weighted k-shortest path algorithms. We applied our algorithm to real-world cases and to computer-generated trajectory samples with a variety of properties. We compare our results against a number of well-known algorithms that we have also implemented and show that it outperforms existing algorithms, allowing us to obtain better matches, with a negligible loss in performance. In addition, we propose a novel accuracy measure that allows a better comparison between different MM algorithms. We applied this novel measure to compare our algorithm against existing algorithms. ",
+      "标题或摘要命中，待核对全文"
+    ],
+    [
+      "Budget-Aligned Epistemic Uncertainty for Onboard UAV Trajectory Prediction via Regression-Adapted Deep Deterministic Uncertainty",
+      "https://doi.org/10.1109/icuas69441.2026.11598646",
+      "",
+      "标题或摘要命中，待核对全文"
+    ],
+    [
+      "UAV-Enabled Inspection System With No-Fly Zones: DRL-Based Joint Mobile Nest Scheduling and UAV Trajectory Design",
+      "https://doi.org/10.1109/access.2025.3529085",
+      "",
+      "标题或摘要命中，待核对全文"
+    ],
+    [
+      "Design and Implementation of a Trajectory Planning Application for UAV Inspection of Telecommunication Masts",
+      "https://doi.org/10.3390/app16031582",
+      " This article covers the rarely focused-on topic of optimizing unmanned aerial vehicle (UAV) flight paths around telecommunication masts. Due to the large variety of structures, along with additional obstacles such as stiffening struts, nearby buildings, and tall vegetation, collecting object data is a complex and demanding problem. One of the main applications of small UAVs is the ability to generate a point cloud of various objects. These are generated using pictures taken by the UAV and information about its position, which are then subjected to special analysis. This article examines the development of an optimal method for conducting flights around telecommunication masts. Many additional difficulties characterize this type of object. Among them, we can include lashings, communication interference caused by wave propagation through antennas, and the high diversity of objects. Finding an optimal, general methodology for performing such flights, taking into account all the difficulties and requirements for the later-generated point cloud, becomes a very complex and complicated problem. In this work, the problems of performing optimal flights around telecommunication masts are described. Then, solutions for taking pictures and different flight paths are considered. An example application for creating flight trajectories around such masts, written in the MATLAB (ver. R2022b) environment, is also presented. Finally, the results and conclusions obtained are described. ",
+      "标题或摘要命中，待核对全文"
+    ],
+    [
+      "Priority-Aware Task Allocation and Safe Trajectory Planning for UAV-Based Ship Inspection",
+      "https://doi.org/10.1109/icoias71675.2026.11755273",
+      "",
+      "标题或摘要命中，待核对全文"
+    ],
+    [
+      "SatNav",
+      "https://arxiv.org/html/2609.31507#S5",
+      "Boundary full loop UAV STOP",
+      "原评测考察离开与返回，未在 Success 中核对绕数。"
+    ],
+    [
+      "Winding Number",
+      "https://jeffe.cs.illinois.edu/teaching/comptop/2020/notes/02-winding-number.html",
+      "winding number homotopy",
+      "绕数与同伦是已有数学工具。"
+    ],
+    [
+      "Probabilistic potential path trees",
+      "https://www.sciencedirect.com/science/article/abs/pii/S0966692312000804",
+      "trajectory uncertainty potential path",
+      "跟踪数据已有潜在路径建模。"
+    ],
+    [
+      "US11532125B2",
+      "https://patents.google.com/patent/US11532125B2/en",
+      "UAV inspection coverage",
+      "已有三维模型覆盖航线规划。"
+    ],
+    [
+      "Homotopy and the Winding Number",
+      "https://doi.org/10.1002/9780470067949.ch4",
+      "",
+      "标题或摘要命中，待核对全文"
+    ],
+    [
+      "Winding number and homotopy for quaternionic curves",
+      "https://doi.org/10.1142/s0219887822500876",
+      "  In this paper, following a recent approach to quaternionic curves, we defined the quaternionic polar angle that enabled us to define global properties of quaternionic curves, namely, the winding number and the homotopy concept. The results admit various applications, including further analogies to plane curves, and physical applications.  ",
+      "标题或摘要命中，待核对全文"
+    ],
+    [
+      "On the winding number and equivariant homotopy classes of maps of manifolds with some finite group actions",
+      "https://doi.org/10.4064/fm-115-3-235-247",
+      "",
+      "标题或摘要命中，待核对全文"
+    ],
+    [
+      "Path integral and winding number in singular magnetic field",
+      "https://doi.org/10.1140/epjp/s13360-022-02775-8",
+      "",
+      "标题或摘要命中，待核对全文"
+    ],
+    [
+      "Path rendering using winding number generator",
+      "https://doi.org/10.1109/icce.2015.7066334",
+      "",
+      "标题或摘要命中，待核对全文"
+    ],
+    [
+      "Robust Optimization of Mars Entry Trajectory under Uncertainty",
+      "https://doi.org/10.2514/6.2018-0721",
+      "",
+      "标题或摘要命中，待核对全文"
+    ],
+    [
+      "Correction: Robust Optimization of Mars Entry Trajectory under Uncertainty",
+      "https://doi.org/10.2514/6.2018-0721.c1",
+      "",
+      "标题或摘要命中，待核对全文"
+    ],
+    [
+      "Space Disturbing Based Uncertainty Trajectory Anonymous Algorithm in Trajectory Databases Publication",
+      "https://doi.org/10.1109/wisa.2016.49",
+      "",
+      "标题或摘要命中，待核对全文"
+    ],
+    [
+      "Trajectory optimization under uncertainty for autonomous vehicles",
+      "https://doi.org/10.70675/2a7d2c9fz08c8z439fza245zb84ef5c3c479",
+      " Optimisation sous incertitude de trajectoires pour le véhicule autonome \n                 Des progrès significatifs ont été réalisés dans le domaine de la conduite autonome et de l'optimisation des trajectoires. L'un des principaux défis dans ce domaine est de faire face à l'incertitude des données d'entrée et de réduire son impact sur le processus de génération de trajectoires. Les chercheurs ont consacré leurs efforts à la construction de différents modèles qui abordent les différents types d'incertitudes liées à la précision des capteurs et aux environnements de conduite complexes, dans le but d'améliorer la sécurité de la technologie des véhicules autonomes. Cette thèse explore différentes méthodes pour traiter les incertitudes dans l'optimisation des trajectoires. Nous commençons par analyser des scénarios de régulateur de vitesse adaptatif (ACC), où les données d'entrée sont traitées comme une variable aléatoire. Deux modèles d'optimisation sont développés pour trouver des trajectoires optimales qui évitent les collisions potentielles et satisfont toutes les contraintes de conduite. La dépendance de la variable aléatoire est également étudiée à travers la théorie des copules. En outre, nous étudions des scénarios dans lesquels seules des informations partielles sur l'incertitude sont disponibles et nous appliquons des techniques d'optimisation distributionnellement robustes (DRO) pour résoudre le problème. En plus du scénario de conduite de l'ACC, nous appliquons des méthodes de contrôle optimal pour créer un modèle plus complet qui prend en compte à la fois les facteurs de sécurité et d'efficacité requis dans différents scénarios de conduite. Des simulations numériques basées sur des scénarios de conduite générés démontrent que le modèle stochastique est plus performant que le modèle déterministe en cas d'incertitude.Nous explorons également les systèmes multi-joueurs afin d'exploiter leurs propriétés dans la prise de décision collective pour les véhicules autonomes. Plus précisément, nous étudions le jeu à contraintes de hasard à n joueurs, en explorant l'existence d'un équilibre de Nash et son lien avec l'inégalité variationnelle. Le jeu est transformé en un problème de complémentarité non linéaire, qui est résolu efficacement. En outre, nous examinons le jeu à contraintes de hasard sous DRO et menons des expériences numériques pour évaluer leur performance. ",
+      "标题或摘要命中，待核对全文"
+    ],
+    [
+      "WO2020014909A1",
+      "https://patents.google.com/patent/WO2020014909A1/zh",
+      "UAV orbit camera",
+      "多视角目标建模与环绕拍摄调整。"
+    ],
+    [
+      "Winding Time Reduction in Robotized Filament Winding: Winding Trajectory Planning by Die Boundary Offsetting",
+      "https://doi.org/10.1115/detc2005-85540",
+      "",
+      "标题或摘要命中，待核对全文"
+    ],
+    [
+      "Cross-Boundary Covert UAV Task Offloading: Risk-Aware Trajectory and Scheduling_supp1-3745408.pdf",
+      "https://doi.org/10.1109/tmc.2026.3745408/mm1",
+      "",
+      "标题或摘要命中，待核对全文"
+    ],
+    [
+      "Homotopy-aware RRT*: Toward human-robot topological path-planning",
+      "https://doi.org/10.1109/hri.2016.7451763",
+      "",
+      "标题或摘要命中，待核对全文"
+    ],
+    [
+      "Narrow Passage Path Planning via Homotopy-Preserving Collision Constraint Interpolation",
+      "https://doi.org/10.1109/tro.2025.3641759",
+      "",
+      "标题或摘要命中，待核对全文"
+    ],
+    [
+      "Guaranteed Global Optimal Path Planning Through Convex Segmentation and Homotopy Guidance",
+      "https://doi.org/10.1109/lra.2026.3669766",
+      "",
+      "标题或摘要命中，待核对全文"
+    ],
+    [
+      "Space-Time Prism",
+      "https://doi.org/10.1007/978-3-319-17885-1_101216",
+      "",
+      "标题或摘要命中，待核对全文"
+    ],
+    [
+      "Space-Time Prism Model",
+      "https://doi.org/10.1007/978-3-319-23519-6_1599-1",
+      "",
+      "标题或摘要命中，待核对全文"
+    ],
+    [
+      "Space-Time Prism",
+      "https://doi.org/10.1007/978-3-031-92524-5_300594",
+      "",
+      "标题或摘要命中，待核对全文"
+    ],
+    [
+      "Space-Time Prism Model",
+      "https://doi.org/10.1007/978-3-319-17885-1_1599",
+      "",
+      "标题或摘要命中，待核对全文"
+    ],
+    [
+      "space–time prism",
+      "https://doi.org/10.4337/9781849804714.chapter152",
+      "",
+      "标题或摘要命中，待核对全文"
+    ],
+    [
+      "Winding-number effect in path-integral simulations",
+      "https://doi.org/10.1103/physreve.49.882",
+      "",
+      "标题或摘要命中，待核对全文"
+    ],
+    [
+      "FaB-Fly",
+      "https://arxiv.org/abs/2612.01211",
+      "UAV navigation backtracking",
+      "空中视觉语言导航已有回退策略。"
+    ],
+    [
+      "A Winding Path",
+      "https://doi.org/10.1093/med/9780190051853.003.0036",
+      " Anticipatory grief and bereavement include a range of emotional reactions leading up to and following the loss of a child. Grief often involves reactions related to both the loss of life and other losses, such as expectations, hopes, and dreams that the child and their family had. Individual family members express grief in different ways. Medical teams have the opportunity to help prepare families and guide them through the grief process. Medical teams may be particularly helpful in guiding parents about what reactions to expect in themselves, how to support their dying child, and how to support surviving siblings. Medical teams also have the opportunity to identify individuals who are exhibiting more extreme, impairing, persistent reactions and refer these individuals for additional services. ",
+      "标题或摘要命中，待核对全文"
+    ],
+    [
+      "Prism, Space-Time",
+      "https://doi.org/10.1007/springerreference_62672",
+      "",
+      "标题或摘要命中，待核对全文"
+    ],
+    [
+      "Prism, Space-Time",
+      "https://doi.org/10.1007/978-3-319-17885-1_100997",
+      "",
+      "标题或摘要命中，待核对全文"
+    ],
+    [
+      "Space-Time Fresnel Prism for Practical Dynamic Systems",
+      "https://doi.org/10.31224/2896",
+      "",
+      "标题或摘要命中，待核对全文"
+    ]
+  ]
+}
