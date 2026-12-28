@@ -21,7 +21,12 @@ FEATURES={
     "补查":(r"selective retransmission|retransmit\w*|adaptive (?:sampling|quer\w+)|on.demand retrieval|重传|补查|复查",
             "adaptive sampling trajectory reconstruction GPS"),
 }
-DOMAIN=r"\b(?:uavs?|drones?|aerial|trajectory|trajectories|robot\w*|navigation|gps|flight)\b|无人机|轨迹"
+DOMAIN=r"\b(?:uavs?|drones?|aerial|trajectory|trajectories|robot\w*|navigation|gps|flight|telemetry)\b|无人机|轨迹"
+UNRELATED=r"ball.end tools?|cutting trajectory|point clouds?|functional analysis|electric motor"
+FEATURES["缺测"]=(FEATURES["缺测"][0]+r"|missing data|error ellipses?|gap interpolation|sparse gps",
+                  "trajectory missing data error ellipses")
+FEATURES["补查"]=(FEATURES["补查"][0]+r"|retransmissions?|adaptive.sampling|selective retrieval",
+                  "adaptive sampling trajectory error ellipses")
 SOURCES=("OpenAlex","Crossref")
 
 
@@ -37,7 +42,8 @@ def item(title,url,body,year=None):
     title,body=plain(title),plain(body)
     raw=title+" "+body
     matches={k:m[0] for k,(pattern,_) in FEATURES.items() if (m:=re.search(pattern,raw,re.I))}
-    return dict(title=title,url=url,year=year,matches=matches,domain=bool(re.search(DOMAIN,raw,re.I)),
+    related=bool(re.search(DOMAIN,raw,re.I)) and not re.search(UNRELATED,title,re.I)
+    return dict(title=title,url=url,year=year,matches=matches,domain=related,
                 basis="标题与摘要" if body else "仅标题",sources=[])
 
 
@@ -96,7 +102,7 @@ def rank(rows,goal):
     words=set(re.findall(r"\w{3,}",goal.lower()))
     def score(row):
         overlap=len(words.intersection(re.findall(r"\w{3,}",row["title"].lower())))
-        return 4*len(row["matches"])+3*int(row["domain"])+overlap
+        return 4*len(row["matches"])+3*int(row["domain"])+overlap-12*bool(re.search(UNRELATED,row["title"],re.I))
     return sorted(rows,key=lambda row:(-score(row),row["url"]))
 
 
@@ -126,18 +132,20 @@ def seed():
 def run(goal,online,out,propose,limit=8):
     if not goal.strip() or len(goal)>300 or not 1<=limit<=30:
         raise ValueError("Provide 1–300 characters and a limit between 1 and 30.")
-    folder=start(out,dict(goal=goal,online=online,limit=limit,version=3))
+    folder=start(out,dict(goal=goal,online=online,limit=limit,version=4))
     records,claims=seed()
     rounds=[]
     for n in (1,2):
         stats=counts(records.values())
         weak=min(stats,key=stats.get)
         if n==1:
-            plan=[goal,"robot winding number coverage","UAV trajectory telemetry missing data"]
+            plan=[goal,"winding number coverage mobile robot","UAV trajectory analysis missing data"]
             reason="先查原问题、绕行覆盖及遥测缺失。"
         else:
             key=FEATURES[weak][1]
-            plan=[key,goal+" "+key,"selective retransmission UAV telemetry trajectory"]
+            plan=[key,"adaptive sampling trajectory error ellipses","telemetry retransmission UAV"]
+            if weak=="补查":
+                plan[1]="selective retrieval flight data"
             reason=f"上一轮最少命中的是{weak}（{stats[weak]} 条，并列按特征顺序）。补查同义词和重传机制。"
         planner="rules"
         if online:
@@ -185,6 +193,8 @@ def markdown(goal,rows,claims,rounds):
     if papers:
         lines += [f"同条文献命中三组关键词的有 {len(complete)} 条。零命中也不能推断新颖性。",
                   "命中只用于排序。核读原文，检查词语是否描述同一方法，尤其要排除电机绕组等歧义。"]
+    if papers:
+        lines += priorities(papers)
     lines += ["","## 检索决策",""]
     for rnd in rounds:
         lines.extend([f"### 第 {rnd['round']} 轮","",rnd["reason"],"",
@@ -194,7 +204,7 @@ def markdown(goal,rows,claims,rounds):
         lines+=["","本轮后，与领域相关的在线记录中各特征命中数为 "+
                 "、".join(f"{k} {v}" for k,v in rnd["counts"].items())+"。",""]
     lines+=["## 论文与背景资料","",
-            "排序规则为每组特征 4 分，领域相关 3 分，标题与目标每个共同词 1 分。分数不代表专利性。",
+            "每组特征 4 分，领域相关 3 分，标题与目标每个共同词 1 分。刀具切削、点云、泛函分析和电机标题减 12 分。分数不代表专利性。",
             "","文献 | 年份 | 命中原词 | 依据 | 检索来源","---|---|---|---|---"]
     for r in rows:
         evidence="、".join(k+"="+safe(v) for k,v in r["matches"].items()) or "待人工判断"
@@ -214,3 +224,64 @@ def markdown(goal,rows,claims,rounds):
     lines+=["","逐篇核对在先公开日期、技术条件及其因果关系。若单篇完整披露，撤回候选点。"
             "若能由多篇直接组合，记录创造性风险。对缺测组比较固定间隔、全量和按需补查。"]
     return "\n".join(lines)
+
+
+def priorities(papers):
+    lines=["","## 先读哪些文献",""]
+    questions={"绕向":"是否按指令同时核对多个内部点的有向绕数？",
+               "缺测":"是否用误差界判断缺测段能否改变绕数？",
+               "补查":"是否仅从影响判定的区间补读中点，并在结论确定时停止？"}
+    for key,q in questions.items():
+        found=[r for r in papers if r["domain"] and key in r["matches"]]
+        lines.append("**"+key+"**　"+q)
+        lines.append("")
+        for r in found[:3]:
+            lines.append("- ["+safe(r["title"])+"]("+quote(r["url"],safe=":/._-")+")，命中 "+safe(r["matches"][key]))
+        if not found:
+            lines.append("当前检索没有领域内候选。建议改查 "+FEATURES[key][1]+"。")
+        lines.append("")
+    lines+=["## 候选点处置",""]
+    for k in FEATURES:
+        if any(k in r["matches"] and r["domain"] for r in papers):
+            lines.append("- "+k+"已有相邻工作线索，先排除单一模块的首创主张。")
+    linked=[r for r in papers if len(r["matches"])>=2 and r["domain"]]
+    if linked:
+        lines+=["","优先检查以下跨特征文献，若全文将相同手段用于相同问题，应收缩候选点。"]
+        lines.extend("- ["+safe(r["title"])+"]("+quote(r["url"],safe=":/._-")+")" for r in linked[:5])
+    else:
+        lines.append("- 暂无领域内多标签文献。继续补查组合技术与引用链，不能认定创新成立。")
+    return lines
+
+
+def replay(previous,out):
+    """Freeze the old retrieval set. Reassess titles without inventing abstract evidence."""
+    data=json.loads((Path(previous)/"audit.json").read_text(encoding="utf8"))
+    if "rounds" not in data or not data["records"]:
+        raise ValueError("Choose a V3 or newer folder with audit.json")
+    folder=start(out,dict(version=4,online=False,mode="replay",parent=Path(previous).name))
+    dump(folder/"input.json",data)
+    before=counts(data["records"])
+    rows=[]
+    changes=[]
+    for old in data["records"]:
+        row=dict(old)
+        update=item(row["title"],row["url"],"")
+        row["matches"]={**old["matches"],**update["matches"]}
+        row["domain"]=(update["domain"] or old["domain"]) and not re.search(UNRELATED,row["title"],re.I)
+        if row!=old:
+            changes.append(dict(title=row["title"],old=old["matches"],new=row["matches"],
+                                was_related=old["domain"],now_related=row["domain"]))
+        rows.append(row)
+    rows=rank(rows,data["goal"])
+    stats=counts(rows)
+    dump(folder/"diff.json",dict(before=before,after=stats,changes=changes))
+    dump(folder/"audit.json",dict(data,records=rows))
+    report=markdown(data["goal"],rows,data["claims"],data["rounds"])
+    header=["# 离线复核","", "来源目录 "+safe(Path(previous).name)+"。未发起网络请求。下文请求和分轮命中数均沿用原检索记录。仅在原摘要命中基础上重查标题并调整领域权重。","",
+            "特征 | 原领域命中 | 修正后","---|---:|---:"]
+    header.extend(f"{k}|{before[k]}|{stats[k]}" for k in FEATURES)
+    header+=["","[逐条差异](diff.json) · [原始输入](input.json)","","---",""]
+    (folder/"review.md").write_text("\n".join(header)+report,encoding="utf8")
+    print(before,"->",stats,"records changed",len(changes))
+    return folder
+

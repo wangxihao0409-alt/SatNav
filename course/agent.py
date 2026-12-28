@@ -4,13 +4,11 @@ import json
 import os
 import re
 from pathlib import Path
-from datetime import datetime, timezone
-from urllib.parse import quote_plus
 import requests
 if __package__:
-    from .research import run as search
+    from .research import run as search, replay
 else:
-    from research import run as search
+    from research import run as search, replay
 
 ROOT = Path(__file__).resolve().parent
 DEFAULT = "UAV boundary inspection winding number trajectory uncertainty"
@@ -64,8 +62,13 @@ def run(goal,online,out,limit=8):
 if __name__=="__main__":
     p=argparse.ArgumentParser()
     p.add_argument("--goal",default=DEFAULT)
-    p.add_argument("--online",action="store_true")
+    modes=p.add_mutually_exclusive_group()
+    modes.add_argument("--online",action="store_true",help="Query OpenAlex and Crossref")
+    modes.add_argument("--replay",type=Path,help="Re-screen a V3/V4 run directory without sending requests")
     p.add_argument("--out",type=Path,default=Path("course/iterations/runs"))
     p.add_argument("--limit",type=int,default=8)
     args=p.parse_args()
-    run(args.goal,args.online,args.out,args.limit)
+    if args.replay:
+        replay(args.replay,args.out)
+    else:
+        run(args.goal,args.online,args.out,args.limit)

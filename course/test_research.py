@@ -47,7 +47,20 @@ class ResearchTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp,patch.object(a,"fetch",side_effect=mock),contextlib.redirect_stdout(io.StringIO()):
             p=a.run("UAV",True,tmp,lambda g,h,plan:plan)
             plan=json.loads((p/"plan-2.json").read_text(encoding="utf8"))
-            self.assertIn("space time prism",plan["plan"][0])
+            self.assertIn("missing data",plan["plan"][0])
+
+    def test_missed_titles(self):
+        a1=a.item("UAV trajectory analysis considering missing data","test1","")
+        a2=a.item("Telemetry system using retransmission","test2","")
+        self.assertIn("缺测",a1["matches"])
+        self.assertIn("补查",a2["matches"])
+        self.assertTrue(a2["domain"])
+
+    def test_false_match(self):
+        cutting=a.item("Cutting trajectory based on winding number","test1","")
+        flight=a.item("UAV trajectory","test2","")
+        self.assertFalse(cutting["domain"])
+        self.assertEqual(a.rank([cutting,flight],"trajectory")[0],flight)
 
     def test_empty_search(self):
         with self.assertRaises(ValueError):
