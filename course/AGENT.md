@@ -1,6 +1,30 @@
 # SatNav 相关工作检索助手
 
-[最新结果](iterations/v4/20261228T092950Z-3675f3af/review.md) · [历次运行](iterations/) · [人工反证笔记](iterations/v4/notes.md)
+**最快体验**　下载并解压项目，双击 Search-SatNav.cmd 选 6，或用浏览器打开 [review.html](iterations/v7/20261228T164305Z-3779eedc/review.html)。GitHub 文件页只能查看源码。页面完全离线，链接在点击后打开原文。筛选“回路核验”可查看机器人回路验证的近似工作。笔记保存在当前页面，关闭前请导出 JSON。导入不会替换已有记录。
+
+## V5 至 V7 复现实验
+
+以下均从仓库根目录运行。选择 4 检索专利。选择 5 在 V4 的 81 篇固定题名上运行语义复核，首次需安装可选依赖并下载模型。
+
+```powershell
+python -m pip install requests
+python course/agent.py --patents
+python course/agent.py --patents --patent-query "无人机 遥测 数据 补传" --patent-limit 3
+python course/agent.py --retry-patents course/iterations/v5/20261228T163825Z-7e265829
+python -m pip install -r course/requirements-semantic.txt
+python course/agent.py --semantic course/iterations/v4/20261228T092950Z-3675f3af --download-model
+python course/agent.py --desk --papers course/iterations/v6/20261228T164043Z-fa08f22a --claims course/iterations/v5/20261228T163949Z-ef320471
+```
+
+- 专利模式从公开检索页取每个查询的前 2 件，支持每组 1–5 件。取同一权项的特征命中，不跨权项合并。Google Patents 页面和检索端点可能变化或限流。失败、无结果和未匹配分别处理。--retry-patents 只用于可信的本地记录。
+- 语义模式可把参数路径换成任一带 audit.json 的 V3/V4 联网结果目录。可用 --focus 添加一个英文问题。首次使用 --download-model，之后可离线。约 24 MB 的 [英文 MiniLM 模型](https://huggingface.co/Xenova/all-MiniLM-L6-v2/tree/751bff37182d3f1213fa05d7196b954e230abad9)保存在 output/minilm，固定版本并验证两个文件的校验值。不会发送论文标题给模型服务。可选依赖在 Windows Python 3.13.15 上测试。
+- --desk 接受语义运行目录和专利运行目录，生成新的 review.html。省略 --papers 和 --claims 会使用已归档示例。Windows 选项 6 始终打开已验证的版本，新生成的页面按命令打印的路径打开。
+- 复核笔记只记录在浏览器与用户导出的文件中，不会自动提交到 Git。主检索脚本支持直接执行和 python -m course.agent 两种方式。
+
+## 基础论文检索
+
+
+[V4 论文检索](iterations/v4/20261228T092950Z-3675f3af/review.md) · [历次运行](iterations/) · [人工反证笔记](iterations/v4/notes.md)
 
 只使用检索功能时需要 Python 3.10+ 和 requests。无需 GPU、模型权重和会员账号。Windows 可在项目根目录双击 Search-SatNav.cmd。若只想看已有研究，请直接打开上面的最新结果。
 
@@ -13,7 +37,7 @@ python course/agent.py
 
 第一条检索命令调用 OpenAlex 和 Crossref。第二条离线重放旧记录，不重新请求摘要。第三条只列出背景资料和专利笔记。终端会打印运行目录，默认位于 course/iterations/runs。先看 review.md，再按命中文献打开原文核对。可选模型配置见 [report.md](../report.md)。不要把访问令牌写进文件或检索词。
 
-每次运行单独保存 source、session.json 和 audit.json。在线额外记录 plan、round、query。即使中断，已写入的文件也不会在下一次运行时覆盖。离线复核保留 input.json 和 diff.json。主体代码为 [agent.py](agent.py)、[research.py](research.py)、[archive_run.py](archive_run.py)。固定领域规则适用于无人机整圈核验，修改目标词不会自动切换到其他学科。
+每次运行单独保存 source、session.json 和该模式的结果，论文检索会写入 audit.json。在线额外记录 plan、round、query。即使中断，已写入的文件也不会在下一次运行时覆盖。离线复核保留 input.json 和 diff.json。主体代码为 [agent.py](agent.py)、[research.py](research.py)、[archive_run.py](archive_run.py)。固定领域规则适用于无人机整圈核验，修改目标词不会自动切换到其他学科。
 
 本地归档不会自动推送。检索主题和输入文件可能包含尚未公开的构思，提交前应核查具体目录。历史运行中的脚本是当时的版本。
 
