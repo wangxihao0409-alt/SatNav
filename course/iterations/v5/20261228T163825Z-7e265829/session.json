@@ -1,0 +1,16 @@
+{
+  "utc": "2026-12-28T16:38:25.724585+00:00",
+  "git": {
+    "head": "ead3b7acb764bfadc0af05accfb997c758e1e2e1",
+    "changes": ""
+  },
+  "version": 5,
+  "mode": "patents",
+  "queries": [
+    "(\"unmanned aerial vehicle\") (\"flight data\") (\"retransmission\")",
+    "(\"trajectory\") (\"winding number\") (\"robot\")",
+    "(\"trajectory\") (\"error ellipse\") (\"adaptive sampling\")",
+    "无人机 航迹 数据 补传"
+  ],
+  "limit": 2
+}
