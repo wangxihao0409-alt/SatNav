@@ -64,6 +64,7 @@ if __name__=="__main__":
     p.add_argument("--goal",default=DEFAULT)
     modes=p.add_mutually_exclusive_group()
     modes.add_argument("--patents",action="store_true",help="Search patent publications and screen claims")
+    modes.add_argument("--retry-patents",type=Path,help="Only retry failed patent requests from a saved run")
     p.add_argument("--patent-query",help="Optional custom patent query")
     p.add_argument("--patent-limit",type=int,default=2,choices=range(1,6))
     modes.add_argument("--online",action="store_true",help="Query OpenAlex and Crossref")
@@ -73,12 +74,12 @@ if __name__=="__main__":
     args=p.parse_args()
     if args.patent_query and not args.patents:
         p.error("--patent-query requires --patents")
-    if args.patents:
+    if args.patents or args.retry_patents:
         if __package__:
             from . import patent_search
         else:
             import patent_search
-        patent_search.run(args.out,args.patent_query,args.patent_limit)
+        patent_search.run(args.out,args.patent_query,args.patent_limit,args.retry_patents)
     elif args.replay:
         replay(args.replay,args.out)
     else:
