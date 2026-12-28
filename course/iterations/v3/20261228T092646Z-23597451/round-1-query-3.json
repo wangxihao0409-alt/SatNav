@@ -1,0 +1,84 @@
+{
+  "source": "OpenAlex",
+  "query": "robot winding number coverage",
+  "errors": [],
+  "status": "ok",
+  "hits": [
+    {
+      "title": "Retractable Wireless Charging Windings for Inspection Robots",
+      "url": "https://doi.org/10.3390/app15126530",
+      "year": 2025,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Winding fibre thread for 3D concrete robotic printing",
+      "url": "https://doi.org/10.1201/9781003658641-117",
+      "year": 2025,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "MULTI-ROBOT COVERAGE WITH DYNAMIC COVERAGE INFORMATION COMPRESSION",
+      "url": "https://doi.org/10.5220/0003538202360241",
+      "year": 2011,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Material Monitoring of a Composite Dome Pavilion Made by Robotic Coreless Filament Winding",
+      "url": "https://doi.org/10.3390/ma14195509",
+      "year": 2021,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Globally Consistent Normal Orientation for Point Clouds by Regularizing the Winding-Number Field",
+      "url": "https://doi.org/10.1145/3592129",
+      "year": 2023,
+      "matches": {
+        "绕向": "winding number"
+      },
+      "domain": false,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "A Non-Geodesic Trajectory Design Method and Its Post-Processing for Robotic Filament Winding of Composite Tee Pipes",
+      "url": "https://doi.org/10.3390/ma14040847",
+      "year": 2021,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "A novel and flexible path planning algorithm for robotic filament winding of non-axisymmetric tubular structures",
+      "url": "https://doi.org/10.1016/j.compstruct.2025.119647",
+      "year": 2025,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Winding Pattern Planning and Control of a Filament Winding Machine for Gas-Cylinders",
+      "url": "https://doi.org/10.3390/machines11060635",
+      "year": 2023,
+      "matches": {},
+      "domain": false,
+      "basis": "标题与摘要",
+      "sources": []
+    }
+  ],
+  "added": 7,
+  "file": "round-1-query-3.json"
+}

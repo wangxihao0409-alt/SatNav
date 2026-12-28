@@ -1,0 +1,71 @@
+{
+  "round": 2,
+  "reason": "上一轮最少命中的是补查（0 条，并列按特征顺序）。补查同义词和重传机制。",
+  "planner": "rules",
+  "plan": [
+    "adaptive sampling trajectory reconstruction GPS",
+    "UAV boundary inspection winding number trajectory uncertainty adaptive sampling trajectory reconstruction GPS",
+    "selective retransmission UAV telemetry trajectory"
+  ],
+  "events": [
+    {
+      "source": "OpenAlex",
+      "query": "adaptive sampling trajectory reconstruction GPS",
+      "errors": [],
+      "status": "ok",
+      "added": 8,
+      "file": "round-2-query-1.json"
+    },
+    {
+      "source": "Crossref",
+      "query": "adaptive sampling trajectory reconstruction GPS",
+      "errors": [
+        "ReadTimeout",
+        "ReadTimeout"
+      ],
+      "status": "failed",
+      "added": 0,
+      "file": "round-2-query-2.json"
+    },
+    {
+      "source": "OpenAlex",
+      "query": "UAV boundary inspection winding number trajectory uncertainty adaptive sampling trajectory reconstruction GPS",
+      "errors": [],
+      "status": "ok",
+      "added": 5,
+      "file": "round-2-query-3.json"
+    },
+    {
+      "source": "Crossref",
+      "query": "UAV boundary inspection winding number trajectory uncertainty adaptive sampling trajectory reconstruction GPS",
+      "errors": [
+        429,
+        429
+      ],
+      "status": "failed",
+      "added": 0,
+      "file": "round-2-query-4.json"
+    },
+    {
+      "source": "OpenAlex",
+      "query": "selective retransmission UAV telemetry trajectory",
+      "errors": [],
+      "status": "ok",
+      "added": 8,
+      "file": "round-2-query-5.json"
+    },
+    {
+      "source": "Crossref",
+      "query": "selective retransmission UAV telemetry trajectory",
+      "errors": [],
+      "status": "ok",
+      "added": 7,
+      "file": "round-2-query-6.json"
+    }
+  ],
+  "counts": {
+    "绕向": 1,
+    "缺测": 1,
+    "补查": 0
+  }
+}

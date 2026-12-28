@@ -1,0 +1,1082 @@
+{
+  "goal": "UAV boundary inspection winding number trajectory uncertainty",
+  "rounds": [
+    {
+      "round": 1,
+      "reason": "先查原问题、绕行覆盖及遥测缺失。",
+      "planner": "rules",
+      "plan": [
+        "UAV boundary inspection winding number trajectory uncertainty",
+        "robot winding number coverage",
+        "UAV trajectory telemetry missing data"
+      ],
+      "events": [
+        {
+          "source": "OpenAlex",
+          "query": "UAV boundary inspection winding number trajectory uncertainty",
+          "errors": [],
+          "status": "ok",
+          "added": 8,
+          "file": "round-1-query-1.json"
+        },
+        {
+          "source": "Crossref",
+          "query": "UAV boundary inspection winding number trajectory uncertainty",
+          "errors": [],
+          "status": "ok",
+          "added": 8,
+          "file": "round-1-query-2.json"
+        },
+        {
+          "source": "OpenAlex",
+          "query": "robot winding number coverage",
+          "errors": [],
+          "status": "ok",
+          "added": 7,
+          "file": "round-1-query-3.json"
+        },
+        {
+          "source": "Crossref",
+          "query": "robot winding number coverage",
+          "errors": [],
+          "status": "ok",
+          "added": 8,
+          "file": "round-1-query-4.json"
+        },
+        {
+          "source": "OpenAlex",
+          "query": "UAV trajectory telemetry missing data",
+          "errors": [],
+          "status": "ok",
+          "added": 8,
+          "file": "round-1-query-5.json"
+        },
+        {
+          "source": "Crossref",
+          "query": "UAV trajectory telemetry missing data",
+          "errors": [
+            "ReadTimeout"
+          ],
+          "status": "ok",
+          "added": 8,
+          "file": "round-1-query-6.json"
+        }
+      ],
+      "counts": {
+        "绕向": 1,
+        "缺测": 1,
+        "补查": 0
+      }
+    },
+    {
+      "round": 2,
+      "reason": "上一轮最少命中的是补查（0 条，并列按特征顺序）。补查同义词和重传机制。",
+      "planner": "rules",
+      "plan": [
+        "adaptive sampling trajectory reconstruction GPS",
+        "UAV boundary inspection winding number trajectory uncertainty adaptive sampling trajectory reconstruction GPS",
+        "selective retransmission UAV telemetry trajectory"
+      ],
+      "events": [
+        {
+          "source": "OpenAlex",
+          "query": "adaptive sampling trajectory reconstruction GPS",
+          "errors": [],
+          "status": "ok",
+          "added": 8,
+          "file": "round-2-query-1.json"
+        },
+        {
+          "source": "Crossref",
+          "query": "adaptive sampling trajectory reconstruction GPS",
+          "errors": [
+            "ReadTimeout",
+            "ReadTimeout"
+          ],
+          "status": "failed",
+          "added": 0,
+          "file": "round-2-query-2.json"
+        },
+        {
+          "source": "OpenAlex",
+          "query": "UAV boundary inspection winding number trajectory uncertainty adaptive sampling trajectory reconstruction GPS",
+          "errors": [],
+          "status": "ok",
+          "added": 5,
+          "file": "round-2-query-3.json"
+        },
+        {
+          "source": "Crossref",
+          "query": "UAV boundary inspection winding number trajectory uncertainty adaptive sampling trajectory reconstruction GPS",
+          "errors": [
+            429,
+            429
+          ],
+          "status": "failed",
+          "added": 0,
+          "file": "round-2-query-4.json"
+        },
+        {
+          "source": "OpenAlex",
+          "query": "selective retransmission UAV telemetry trajectory",
+          "errors": [],
+          "status": "ok",
+          "added": 8,
+          "file": "round-2-query-5.json"
+        },
+        {
+          "source": "Crossref",
+          "query": "selective retransmission UAV telemetry trajectory",
+          "errors": [],
+          "status": "ok",
+          "added": 7,
+          "file": "round-2-query-6.json"
+        }
+      ],
+      "counts": {
+        "绕向": 1,
+        "缺测": 1,
+        "补查": 0
+      }
+    }
+  ],
+  "records": [
+    {
+      "title": "Simulation Study on the Cutting Trajectory of Ball-End Tools Based on Winding Number",
+      "url": "https://doi.org/10.2139/ssrn.4775108",
+      "year": 2024,
+      "matches": {
+        "绕向": "Winding Number"
+      },
+      "domain": true,
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "Uncertainty-Calibrated UAV Trajectory Prediction for Beam Management in UAV-Assisted ISAC Scenarios",
+      "url": "https://doi.org/10.3390/drones10060434",
+      "year": 2026,
+      "matches": {
+        "缺测": "trajectory uncertainty"
+      },
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "Probabilistic potential path trees",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0966692312000804",
+      "year": null,
+      "matches": {
+        "缺测": "potential path"
+      },
+      "domain": true,
+      "basis": "人工标签",
+      "sources": [
+        "Seed"
+      ],
+      "note": "跟踪数据已有潜在路径建模。"
+    },
+    {
+      "title": "Linking number (L; topological winding number, α)",
+      "url": "https://doi.org/10.1002/9783527678679.dg06867",
+      "year": 2015,
+      "matches": {
+        "绕向": "winding number"
+      },
+      "domain": false,
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "Angles, Logarithms, and the Winding Number",
+      "url": "https://doi.org/10.1017/9781108505468.010",
+      "year": 2018,
+      "matches": {
+        "绕向": "Winding Number"
+      },
+      "domain": false,
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "Angles, logarithms, and the winding number",
+      "url": "https://doi.org/10.1017/cbo9781139171632.009",
+      "year": 1983,
+      "matches": {
+        "绕向": "winding number"
+      },
+      "domain": false,
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "The winding number",
+      "url": "https://doi.org/10.1090/stml/076/03",
+      "year": 2015,
+      "matches": {
+        "绕向": "winding number"
+      },
+      "domain": false,
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "Integrals and the winding number",
+      "url": "https://doi.org/10.1090/stml/076/05",
+      "year": 2015,
+      "matches": {
+        "绕向": "winding number"
+      },
+      "domain": false,
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "The winding number in functional analysis",
+      "url": "https://doi.org/10.1090/stml/076/07",
+      "year": 2015,
+      "matches": {
+        "绕向": "winding number"
+      },
+      "domain": false,
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "Three-Dimensional Trajectory Design for Post-disaster UAV Video Inspection",
+      "url": "https://doi.org/10.1109/globecom46510.2021.9685720",
+      "year": 2021,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "Research on UAV power inspection trajectory optimization algorithm",
+      "url": "https://doi.org/10.1109/icbase59196.2023.10303154",
+      "year": 2023,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "Cross-Boundary Covert UAV Task Offloading: Risk-Aware Trajectory and Scheduling_supp1-3745408.pdf",
+      "url": "https://doi.org/10.1109/tmc.2026.3745408/mm1",
+      "year": null,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "Winding Time Reduction in Robotized Filament Winding: Winding Trajectory Planning by Die Boundary Offsetting",
+      "url": "https://doi.org/10.1115/detc2005-85540",
+      "year": 2005,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "Globally Consistent Normal Orientation for Point Clouds by Regularizing the Winding-Number Field",
+      "url": "https://doi.org/10.1145/3592129",
+      "year": 2023,
+      "matches": {
+        "绕向": "winding number"
+      },
+      "domain": false,
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "LiDAR-equipped UAV trajectory planning for quay crane's beam inspection",
+      "url": "https://doi.org/10.22541/au.165069186.63725506/v1",
+      "year": 2022,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "Uncertainty Quantification of Expected Time-of-Arrival in UAV Flight Trajectory",
+      "url": "https://doi.org/10.2514/6.2021-2380",
+      "year": 2021,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "Winding Number",
+      "url": "https://jeffe.cs.illinois.edu/teaching/comptop/2020/notes/02-winding-number.html",
+      "year": null,
+      "matches": {
+        "绕向": "Winding Number"
+      },
+      "domain": false,
+      "basis": "人工标签",
+      "sources": [
+        "Seed"
+      ],
+      "note": "绕数与同伦是已有数学工具。"
+    },
+    {
+      "title": "Joint User Scheduling and UAV Trajectory Design for UAV-Aided Data Collection",
+      "url": "https://doi.org/10.1007/978-981-96-5988-3_4",
+      "year": 2025,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "Joint Directional Antenna Orientation and UAV Trajectory Design in UAV-Enabled Networks",
+      "url": "https://doi.org/10.1007/978-981-96-5988-3_9",
+      "year": 2025,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "RACB: Riemannian metric learning and residual bridging for fixed-wing UAV trajectory imputation",
+      "url": "https://doi.org/10.1016/j.ast.2026.114268",
+      "year": 2026,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "MSMU-SST-CO and MSMU-UAV-CO: A Dataset Family for Selective Subtask Offloading and Swarm-Trajectory-Aware UAV MEC",
+      "url": "https://doi.org/10.1109/aidml70736.2026.11749120",
+      "year": 2026,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "UAV Trajectory Optimization for Time-Constrained Data Collection in UAV Monitoring Systems",
+      "url": "https://doi.org/10.1109/globecom48099.2022.10001435",
+      "year": 2022,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "UAV trajectory design based on retransmission",
+      "url": "https://doi.org/10.1117/12.2685480",
+      "year": 2023,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "Foundation Models for Trajectory-based UAV Location Integrity Checks",
+      "url": "https://doi.org/10.1145/3847193.3847994",
+      "year": 2026,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "UAV trajectory and radio resource optimization for cached UAV wireless networks : data driven learning approach",
+      "url": "https://doi.org/10.14711/thesis-991013039829003412",
+      "year": null,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "3-Dimensional Trajectory Optimization for UAV-Based Post-Disaster Data Collection",
+      "url": "https://doi.org/10.20944/preprints202504.0609.v1",
+      "year": 2025,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "Fixed-Wing UAV Task Allocation and Base-Return Trajectory Planning via K–β Energy Reformulation",
+      "url": "https://doi.org/10.3390/drones10120942",
+      "year": 2026,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "A Non-Geodesic Trajectory Design Method and Its Post-Processing for Robotic Filament Winding of Composite Tee Pipes",
+      "url": "https://doi.org/10.3390/ma14040847",
+      "year": 2021,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "Sensing Data Collection, UAV Trajectory Control, and Resource Allocation in UAV-Enabled Federated Learning Systems",
+      "url": "https://doi.org/10.36227/techrxiv.173220828.85143330/v1",
+      "year": 2024,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "Figure 1: UAV trajectory planning.",
+      "url": "https://doi.org/10.7717/peerjcs.1759/fig-1",
+      "year": null,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "A Data-Driven Framework For UAV Trajectory Prediction And Abnormal Motion Detection Using Remote ID Telemetry",
+      "url": "https://openalex.org/W7222377968",
+      "year": 2026,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "Attack Detection and Security Control for UAVs Against Attacks on Desired Trajectory",
+      "url": "https://doi.org/10.1007/s10846-024-02086-3",
+      "year": 2024,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "Deep learning-based wind estimation from multirotor UAV telemetry",
+      "url": "https://doi.org/10.1016/j.ast.2026.112184",
+      "year": 2026,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "Enhanced trajectory reconstruction from sparse and noisy GPS data: A progressive chunked transformer approach",
+      "url": "https://doi.org/10.1016/j.commtr.2025.100200",
+      "year": 2025,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "A short review on recent advances in automated fiber placement and filament winding technologies",
+      "url": "https://doi.org/10.1016/j.compositesb.2024.111843",
+      "year": 2024,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "A novel and flexible path planning algorithm for robotic filament winding of non-axisymmetric tubular structures",
+      "url": "https://doi.org/10.1016/j.compstruct.2025.119647",
+      "year": 2025,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "Overview of inspection and evaluation technologies for highway bridges",
+      "url": "https://doi.org/10.1016/j.jtte.2026.10.001",
+      "year": 2026,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "Reliable and Efficient Data Collection in UAV-Based IoT Networks",
+      "url": "https://doi.org/10.1109/comst.2025.3550274",
+      "year": 2025,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "Adaptive Coordinate Gap Interpolation (ACGI): a Threshold-based Algorithm for Trajectory Reconstruction from Sparse GPS Mobility Data",
+      "url": "https://doi.org/10.1109/icitee71123.2026.11831745",
+      "year": 2026,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "The multi-robot coverage problem for optimal coordinated search with an unknown number of robots",
+      "url": "https://doi.org/10.1109/icra.2011.5979995",
+      "year": 2011,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "Building real-world trajectory warehouses",
+      "url": "https://doi.org/10.1145/1626536.1626539",
+      "year": 2008,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "DeepSneak: User GPS Trajectory Reconstruction from Federated Route Recommendation Models",
+      "url": "https://doi.org/10.1145/3670412",
+      "year": 2024,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "Fully Sampled Trajectory Reconstruction for Manned Container Trucks in Mixed Traffic Flow at Ports",
+      "url": "https://doi.org/10.1177/03611981261468746",
+      "year": 2026,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "Winding fibre thread for 3D concrete robotic printing",
+      "url": "https://doi.org/10.1201/9781003658641-117",
+      "year": 2025,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "Analysis of Performance of 433 MHz Telemetry Devices for Data Transmission in Unmanned Aerial Vehicle (UAV)",
+      "url": "https://doi.org/10.31227/osf.io/9bm5g",
+      "year": 2020,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "Retractable Wireless Charging Windings for Inspection Robots",
+      "url": "https://doi.org/10.3390/app15126530",
+      "year": 2025,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "A Comprehensive Review of UAV Formation Control from a Mission-Driven Perspective",
+      "url": "https://doi.org/10.3390/drones10040278",
+      "year": 2026,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "Advances in Trajectory Prediction for High-Speed UAVs: A Review",
+      "url": "https://doi.org/10.3390/drones10070553",
+      "year": 2026,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "A Study of the Data Security Attack and Defense Pattern in a Centralized UAV–Cloud Architecture",
+      "url": "https://doi.org/10.3390/drones7050289",
+      "year": 2023,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "A Survey on Unauthorized UAV Threats to Smart Farming",
+      "url": "https://doi.org/10.3390/drones9040251",
+      "year": 2025,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "AI-Enhanced Intrusion Detection for UAV Systems: A Taxonomy and Comparative Review",
+      "url": "https://doi.org/10.3390/drones9100682",
+      "year": 2025,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "Validation of a Fuzzy Wind Resistance Risk Index for UAV Energy Consumption Using Telemetry Data",
+      "url": "https://doi.org/10.3390/engproc2025113028",
+      "year": 2025,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "A Comprehensive Review of UAV-UGV Collaboration: Advancements and Challenges",
+      "url": "https://doi.org/10.3390/jsan13060081",
+      "year": 2024,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "Material Monitoring of a Composite Dome Pavilion Made by Robotic Coreless Filament Winding",
+      "url": "https://doi.org/10.3390/ma14195509",
+      "year": 2021,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "V-Spline: An Adaptive Smoothing Spline for Trajectory Reconstruction",
+      "url": "https://doi.org/10.3390/s21093215",
+      "year": 2021,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "Indoor Mapping of Magnetic Fields Using UAV Equipped with Fluxgate Magnetometer",
+      "url": "https://doi.org/10.3390/s21124191",
+      "year": 2021,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "Inspection of Floating Offshore Wind Turbines Using Multi-Rotor Unmanned Aerial Vehicles: Literature Review and Trends",
+      "url": "https://doi.org/10.3390/s24030911",
+      "year": 2024,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "A Lightweight Zero-Trust-Based Authentication Framework for UAV Systems",
+      "url": "https://doi.org/10.3390/s26134161",
+      "year": 2026,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "Tethered UAV Autonomous Knotting on Environmental Structures for Transport",
+      "url": "https://doi.org/10.34133/cbsystems.0450",
+      "year": 2025,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "Data-driven Anomaly Detection for Quadcopter UAV Indoor Flight Platform",
+      "url": "https://doi.org/10.36001/phmap.2025.v5i1.4502",
+      "year": 2026,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "UNMANNED AERIAL VEHICLES TRAJECTORY ANALYSIS CONSIDERING MISSING DATA",
+      "url": "https://doi.org/10.3846/transport.2019.8544",
+      "year": 2019,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "UAV-CAS: A Calibrated Digital-Twin Dataset for Intrusion Detection in UAV Swarm Networks",
+      "url": "https://doi.org/10.48550/arxiv.2606.17845",
+      "year": 2026,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "TGTV: Interpretable Multivariate Time-Series Anomaly Detection in UAV Telemetry",
+      "url": "https://doi.org/10.48550/arxiv.2610.38106",
+      "year": 2026,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "Experimental Performance Analysis of Sorting Algorithms on UAV Telemetry Data",
+      "url": "https://doi.org/10.51534/tiha.1918222",
+      "year": 2026,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "A Framework for Trajectory Data Warehousing",
+      "url": "https://openalex.org/W2253556635",
+      "year": 2008,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "Design and Evaluation of a Fixed-Pitch Multirotor UAV with a Nonlinear Control Strategy",
+      "url": "https://openalex.org/W2611485712",
+      "year": 2013,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "Simulation and Control Architecture for Autonomous UAV Missions to Oceanic Sensor Buoys",
+      "url": "https://openalex.org/W7236986401",
+      "year": 2025,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "A Covert Physical-Layer Communication Channel in UAV Systems",
+      "url": "https://openalex.org/W7250480424",
+      "year": 2024,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "FaB-Fly",
+      "url": "https://arxiv.org/abs/2612.01211",
+      "year": null,
+      "matches": {},
+      "domain": true,
+      "basis": "人工标签",
+      "sources": [
+        "Seed"
+      ],
+      "note": "空中视觉语言导航已有回退策略。"
+    },
+    {
+      "title": "SatNav",
+      "url": "https://arxiv.org/html/2609.31507#S5",
+      "year": null,
+      "matches": {},
+      "domain": true,
+      "basis": "人工标签",
+      "sources": [
+        "Seed"
+      ],
+      "note": "原评测考察离开与返回，未在 Success 中核对绕数。"
+    },
+    {
+      "title": "A Survey on Spectrum Management for Unmanned Aerial Vehicles (UAVs)",
+      "url": "https://doi.org/10.1109/access.2021.3138048",
+      "year": 2021,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "MULTI-ROBOT COVERAGE WITH DYNAMIC COVERAGE INFORMATION COMPRESSION",
+      "url": "https://doi.org/10.5220/0003538202360241",
+      "year": 2011,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "Inference and Characterization of Planar Trajectories",
+      "url": "https://openalex.org/W2888684704",
+      "year": 2018,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "Winding Pattern Planning and Control of a Filament Winding Machine for Gas-Cylinders",
+      "url": "https://doi.org/10.3390/machines11060635",
+      "year": 2023,
+      "matches": {},
+      "domain": false,
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "Supplemental Information 1: Coverage across each chloroplast assembly, number are number of reads",
+      "url": "https://doi.org/10.7717/peerj.10886/supp-1",
+      "year": null,
+      "matches": {},
+      "domain": false,
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "Functional observability and subspace reconstruction in nonlinear systems",
+      "url": "https://doi.org/10.1103/physrevresearch.4.043195",
+      "year": 2022,
+      "matches": {},
+      "domain": false,
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "Burst Retransmission of PCM Telemetry Data",
+      "url": "https://doi.org/10.1109/taes.1966.4501865",
+      "year": 1966,
+      "matches": {},
+      "domain": false,
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "Stochastic Poisson Surface Reconstruction",
+      "url": "https://doi.org/10.1145/3550454.3555441",
+      "year": 2022,
+      "matches": {},
+      "domain": false,
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "6.4 - A Study on Implementation of Network Based Telemetry System Using Retransmission",
+      "url": "https://doi.org/10.5162/etc2016/6.4",
+      "year": 2016,
+      "matches": {},
+      "domain": false,
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "number": "CN114095130B",
+      "url": "https://patents.google.com/patent/CN114095130B/zh#claims",
+      "title": "无人机、地面站及数据传输",
+      "section": "权利要求 1",
+      "summary": "地面站检测丢失数据包并请求重传。机端缓存无对应包时停止请求并处理丢帧。",
+      "check": "已知有条件重传。核查是否由多参考点绕数的不确定性选择日志时间戳。"
+    },
+    {
+      "number": "CN112180955B",
+      "url": "https://patents.google.com/patent/CN112180955B/zh#claims",
+      "title": "自动巡检无人机的基于视觉反馈的二次复查方法和系统",
+      "section": "权利要求 1",
+      "summary": "首次巡检无法判断时标记疑似点，利用位姿和巡检点编号重规划局部航线并再次拍照。",
+      "check": "已知反馈触发复查。区分再次飞行拍照与读取既存位置记录。"
+    },
+    {
+      "number": "CN112823323A",
+      "url": "https://patents.google.com/patent/CN112823323A/zh#claims",
+      "title": "巡检方法、无人机、地面控制平台、系统及存储介质",
+      "section": "权利要求 1",
+      "summary": "平台按巡检区域和航线下发任务，取得图像并分析隐患。",
+      "check": "核查其余权项是否涉及航迹完整性判定。"
+    },
+    {
+      "number": "US11532125B2",
+      "url": "https://patents.google.com/patent/US11532125B2/en#claims",
+      "title": "Three-dimensional model-based coverage path planning method for unmanned aerial vehicles",
+      "section": "Claim 1",
+      "summary": "根据视锥和三维包围盒安排测量点，再规划覆盖航线。",
+      "check": "规划测量点与事后核对航迹目的不同，继续检查覆盖判定步骤。"
+    },
+    {
+      "number": "US20200236174A1",
+      "url": "https://patents.google.com/patent/US20200236174A1/en#claims",
+      "title": "Managing unmanned aerial vehicle flight data",
+      "section": "Claim 1（开头）",
+      "summary": "设备接收飞行数据和带有飞行标识及请求方信息的请求，识别请求方角色。",
+      "check": "飞行数据请求是已知手段，需阅读全文核实请求粒度与触发依据。"
+    }
+  ]
+}

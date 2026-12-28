@@ -1,0 +1,82 @@
+{
+  "source": "OpenAlex",
+  "query": "selective retransmission UAV telemetry trajectory",
+  "errors": [],
+  "status": "ok",
+  "hits": [
+    {
+      "title": "A Survey on Spectrum Management for Unmanned Aerial Vehicles (UAVs)",
+      "url": "https://doi.org/10.1109/access.2021.3138048",
+      "year": 2021,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Reliable and Efficient Data Collection in UAV-Based IoT Networks",
+      "url": "https://doi.org/10.1109/comst.2025.3550274",
+      "year": 2025,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "UAV-CAS: A Calibrated Digital-Twin Dataset for Intrusion Detection in UAV Swarm Networks",
+      "url": "https://doi.org/10.48550/arxiv.2606.17845",
+      "year": 2026,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "AI-Enhanced Intrusion Detection for UAV Systems: A Taxonomy and Comparative Review",
+      "url": "https://doi.org/10.3390/drones9100682",
+      "year": 2025,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "A Covert Physical-Layer Communication Channel in UAV Systems",
+      "url": "https://openalex.org/W7250480424",
+      "year": 2024,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "A Survey on Unauthorized UAV Threats to Smart Farming",
+      "url": "https://doi.org/10.3390/drones9040251",
+      "year": 2025,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "A Study of the Data Security Attack and Defense Pattern in a Centralized UAV–Cloud Architecture",
+      "url": "https://doi.org/10.3390/drones7050289",
+      "year": 2023,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Simulation and Control Architecture for Autonomous UAV Missions to Oceanic Sensor Buoys",
+      "url": "https://openalex.org/W7236986401",
+      "year": 2025,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    }
+  ],
+  "added": 8,
+  "file": "round-2-query-5.json"
+}

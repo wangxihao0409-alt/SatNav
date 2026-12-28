@@ -1,0 +1,12 @@
+{
+  "source": "Crossref",
+  "query": "adaptive sampling trajectory reconstruction GPS",
+  "errors": [
+    "ReadTimeout",
+    "ReadTimeout"
+  ],
+  "status": "failed",
+  "hits": [],
+  "added": 0,
+  "file": "round-2-query-2.json"
+}
