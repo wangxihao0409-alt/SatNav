@@ -1,0 +1,13 @@
+{
+  "content": "{\"category\": \"adaptive_winding\", \"sentence\": \"4\"}",
+  "model": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+  "finish": "stop",
+  "usage": {
+    "completion_tokens": 15,
+    "prompt_tokens": 181,
+    "total_tokens": 196,
+    "prompt_tokens_details": {
+      "cached_tokens": 38
+    }
+  }
+}

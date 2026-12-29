@@ -1,0 +1,13 @@
+{
+  "content": "{\"category\": \"other\", \"sentence\": \"2\"}",
+  "model": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+  "finish": "stop",
+  "usage": {
+    "completion_tokens": 13,
+    "prompt_tokens": 173,
+    "total_tokens": 186,
+    "prompt_tokens_details": {
+      "cached_tokens": 115
+    }
+  }
+}

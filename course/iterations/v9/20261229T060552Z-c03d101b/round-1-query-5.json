@@ -1,0 +1,70 @@
+{
+  "source": "OpenAlex",
+  "query": "winding number robot trajectory",
+  "errors": [],
+  "status": "ok",
+  "hits": [
+    {
+      "title": "Influence of winding speed and winding trajectory on tension in robotized filament winding of full section parts",
+      "url": "https://doi.org/10.1016/j.compscitech.2005.01.007",
+      "year": 2005,
+      "matches": {},
+      "domain": true,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Fabrication of High-Quality Polymer Composite Frame by a New Method of Fiber Winding Process",
+      "url": "https://doi.org/10.3390/polym12051037",
+      "year": 2020,
+      "matches": {},
+      "domain": true,
+      "excerpt": "of accurate and optimum method of winding process that lead to preparation of uniform fiber arrangement in critical",
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Symmetry-Breaking in Multi-Agent Navigation: Winding Number-Aware MPC with a Learned Topological Strategy",
+      "url": "https://doi.org/10.1109/iros61738.2026.11776354",
+      "year": 2026,
+      "matches": {
+        "绕向": "Winding Number"
+      },
+      "domain": true,
+      "excerpt": "strategies via a topological invariant, the winding number, and learns such strategies through reinforcement learning. The learning-based Planner",
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Motion and Trajectory Planning and Simulation of a High Frequency Transformer Winding Robot Pose",
+      "url": "https://doi.org/10.1088/1742-6596/2501/1/012044",
+      "year": 2023,
+      "matches": {},
+      "domain": true,
+      "excerpt": "the fast and agile performance of winding knots in the system operation platform is crucial to the production",
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Proving the existence of loops in robot trajectories",
+      "url": "https://doi.org/10.1177/0278364918808367",
+      "year": 2018,
+      "matches": {},
+      "domain": true,
+      "excerpt": "the existence of loops along the uncertain trajectory of a robot, based on proprioceptive measurements only, within a",
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "A Non-Geodesic Trajectory Design Method and Its Post-Processing for Robotic Filament Winding of Composite Tee Pipes",
+      "url": "https://doi.org/10.3390/ma14040847",
+      "year": 2021,
+      "matches": {},
+      "domain": true,
+      "excerpt": "and civilian fields. The robotic filament winding technology is suitable for forming complex shape parts. This paper aims",
+      "basis": "标题与摘要",
+      "sources": []
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "utc": "2026-12-29T06:05:52.250903+00:00",
+  "git": {
+    "head": "2d68ccc5bfe4de0de10d25cb636e5ccc5f2e0787",
+    "changes": ""
+  },
+  "version": 9,
+  "mode": "local-llm",
+  "goal": "Verify a UAV inspection loop with a specified winding vector around multiple targets. Bound position error and speed. If an ellipse for a missing segment could change winding, request a stored log sample at the midpoint, repeat until resolved, else defer on budget exhaustion.",
+  "online": true,
+  "model": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+  "revision": "91cad51170dc346986eccefdc2dd33a9da36ead9",
+  "build": "b13792",
+  "temperature": 0,
+  "seed": 42
+}

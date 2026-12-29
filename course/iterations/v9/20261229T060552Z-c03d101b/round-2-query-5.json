@@ -1,0 +1,80 @@
+{
+  "source": "OpenAlex",
+  "query": "homotopy trajectory uncertainty",
+  "errors": [],
+  "status": "ok",
+  "hits": [
+    {
+      "title": "Aircraft trajectory planning under wind uncertainties",
+      "url": "https://doi.org/10.1109/dasc.2016.7777955",
+      "year": 2016,
+      "matches": {
+        "绕向": "homotopy"
+      },
+      "domain": true,
+      "excerpt": "planning is difficult due to the uncertainties linked to wind data. Based on the current weather situation, weather",
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Three-stage homotopy approach for asteroid landing desensitized trajectory optimization initialized via quadratic programming",
+      "url": "https://doi.org/10.1016/j.asr.2025.11.117",
+      "year": 2025,
+      "matches": {
+        "绕向": "homotopy"
+      },
+      "domain": true,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Homotopy Route Generation Model for Robust Trajectory Planning",
+      "url": "https://doi.org/10.1007/978-4-431-56423-2_4",
+      "year": 2017,
+      "matches": {
+        "绕向": "Homotopy"
+      },
+      "domain": true,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Topological Trajectory Prediction with Homotopy Classes",
+      "url": "https://doi.org/10.1109/icra48891.2023.10160250",
+      "year": 2023,
+      "matches": {
+        "绕向": "Homotopy"
+      },
+      "domain": true,
+      "excerpt": "of trajectories under consideration, we utilise homotopy classes to partition the space into countably many mathematically equivalent classes.",
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Homotopy-Aware Corridor Generation Without Predefined Reference Paths",
+      "url": "https://doi.org/10.1109/lra.2026.3723318",
+      "year": 2026,
+      "matches": {
+        "绕向": "Homotopy"
+      },
+      "domain": true,
+      "excerpt": "corridor geometry and implicitly limit the homotopy classes that can be explored. We propose a reference-path-free corridor generation",
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "A Unified Closed-Loop Motion Planning Approach For An I-AUV In Cluttered Environment With Localization Uncertainty",
+      "url": "https://doi.org/10.1109/icra.2019.8794300",
+      "year": 2019,
+      "matches": {
+        "绕向": "homotopy"
+      },
+      "domain": true,
+      "excerpt": "in a cluttered environment with localization uncertainty. With the uncertainty being propagated by an information filter, a trajectory",
+      "basis": "标题与摘要",
+      "sources": []
+    }
+  ]
+}

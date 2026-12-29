@@ -1,0 +1,68 @@
+{
+  "source": "Crossref",
+  "query": "drone flight log retrieval",
+  "errors": [],
+  "status": "ok",
+  "hits": [
+    {
+      "title": "DFLER: Drone Flight Log Entity Recognizer to support forensic investigation on drone device",
+      "url": "https://doi.org/10.1016/j.simpa.2022.100457",
+      "year": 2023,
+      "matches": {},
+      "domain": true,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "A Metamorphic Artificial Age Score (AAS) Decision-Support Prototype for Flight-Log-Based Drone Propeller Health Monitoring",
+      "url": "https://doi.org/10.21203/rs.3.rs-9907110/v1",
+      "year": 2026,
+      "matches": {},
+      "domain": true,
+      "excerpt": "Abstract Drone propeller faults can create safety and reliability risks when their effects are distributed across multiple flight-log",
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Drone Flight Log Forensics with BERT-based Entity Recognition",
+      "url": "https://doi.org/10.1109/asiancomnet68615.2025.11579570",
+      "year": 2025,
+      "matches": {},
+      "domain": true,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Multi-Functional Autonomous Power Line Retrieval Drone with In-Flight Charging for Enhanced Emergency Response and Smart City Applications",
+      "url": "https://doi.org/10.2514/6.2024-85684",
+      "year": 2024,
+      "matches": {},
+      "domain": true,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Drone Flight Log Anomaly Severity Classification via Sentence Embedding",
+      "url": "https://doi.org/10.1109/icoabcd59879.2023.10390959",
+      "year": 2023,
+      "matches": {},
+      "domain": true,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Figure 2: Drone flight protocols for the three drone approach tests.",
+      "url": "https://doi.org/10.7717/peerj.8129/fig-2",
+      "year": null,
+      "matches": {},
+      "domain": true,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": []
+    }
+  ]
+}

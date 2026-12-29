@@ -1,0 +1,80 @@
+{
+  "source": "Crossref",
+  "query": "UAV selective retransmission",
+  "errors": [],
+  "status": "ok",
+  "hits": [
+    {
+      "title": "UAV trajectory design based on retransmission",
+      "url": "https://doi.org/10.1117/12.2685480",
+      "year": 2023,
+      "matches": {
+        "补查": "retransmission"
+      },
+      "domain": true,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Consideration of SCTP selective retransmission under the endpoints time non-synchronization",
+      "url": "https://doi.org/10.1109/isac.2010.5671370",
+      "year": 2010,
+      "matches": {
+        "补查": "selective retransmission"
+      },
+      "domain": false,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Design Choices for Selective-Repeat Retransmission Protocols",
+      "url": "https://doi.org/10.1109/tcom.1981.1095078",
+      "year": 1981,
+      "matches": {
+        "补查": "Retransmission"
+      },
+      "domain": false,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "TFRC and RTT thresholds interdependence in a selective retransmission scheme",
+      "url": "https://doi.org/10.1109/iscc.2009.5202239",
+      "year": 2009,
+      "matches": {
+        "补查": "selective retransmission"
+      },
+      "domain": false,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Analysis of Selective Retransmission Techniques for Differentially Encoded Data",
+      "url": "https://doi.org/10.1109/icc.2009.5198746",
+      "year": 2009,
+      "matches": {
+        "补查": "Selective Retransmission"
+      },
+      "domain": false,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "A performance analysis of selective-repeat ARQ with multicopy retransmission",
+      "url": "https://doi.org/10.1109/icupc.1995.496944",
+      "year": null,
+      "matches": {
+        "补查": "retransmission"
+      },
+      "domain": false,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": []
+    }
+  ]
+}

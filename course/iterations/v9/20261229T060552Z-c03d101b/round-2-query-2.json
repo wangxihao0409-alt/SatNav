@@ -1,0 +1,80 @@
+{
+  "source": "Crossref",
+  "query": "winding number adaptive sampling",
+  "errors": [],
+  "status": "ok",
+  "hits": [
+    {
+      "title": "Error-Bounded Adaptive Generalized Winding Number Evaluation for B-Reps_supp1-3744785.pdf",
+      "url": "https://doi.org/10.1109/tvcg.2026.3744785/mm1",
+      "year": null,
+      "matches": {
+        "绕向": "Winding Number"
+      },
+      "domain": false,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Vinnicombe's winding number condition is not transitive: Impacts for adaptive control",
+      "url": "https://doi.org/10.1016/s1474-6670(17)31565-3",
+      "year": 2004,
+      "matches": {
+        "绕向": "winding number"
+      },
+      "domain": false,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "The winding number",
+      "url": "https://doi.org/10.1090/stml/076/03",
+      "year": 2015,
+      "matches": {
+        "绕向": "winding number"
+      },
+      "domain": false,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Integrals and the winding number",
+      "url": "https://doi.org/10.1090/stml/076/05",
+      "year": 2015,
+      "matches": {
+        "绕向": "winding number"
+      },
+      "domain": false,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Need for Adaptive Sampling",
+      "url": "https://doi.org/10.1201/b15675-5",
+      "year": 2014,
+      "matches": {
+        "补查": "Adaptive Sampling"
+      },
+      "domain": false,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Linking number (L; topological winding number, α)",
+      "url": "https://doi.org/10.1002/9783527678679.dg06867",
+      "year": 2015,
+      "matches": {
+        "绕向": "winding number"
+      },
+      "domain": false,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": []
+    }
+  ]
+}

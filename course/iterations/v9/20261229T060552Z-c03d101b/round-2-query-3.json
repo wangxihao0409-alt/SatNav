@@ -1,0 +1,68 @@
+{
+  "source": "OpenAlex",
+  "query": "drone flight log retrieval",
+  "errors": [],
+  "status": "ok",
+  "hits": [
+    {
+      "title": "Drone Forensics: Investigating the Challenges and Solutions in the Age of UAVs",
+      "url": "https://doi.org/10.46254/in04.20240186",
+      "year": 2024,
+      "matches": {},
+      "domain": true,
+      "excerpt": "nature of these devices, including data retrieval, analysis of flight logs, and evidence preservation. This paper explores the",
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Severity-Oriented Multiclass Drone Flight Logs Anomaly Detection",
+      "url": "https://doi.org/10.1109/access.2024.3396926",
+      "year": 2024,
+      "matches": {},
+      "domain": true,
+      "excerpt": "The availability of log data recorded by computer-based systems such as operating system and network logs, makes it",
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Beyond Flight: Enhancing the Internet of Drones with Blockchain Technologies",
+      "url": "https://doi.org/10.3390/drones8060219",
+      "year": 2024,
+      "matches": {},
+      "domain": true,
+      "excerpt": "The Internet of Drones (IoD) is a decentralized network linking drones’ access to controlled airspace, providing high adaptability",
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Monitoring Selective Logging in a Pine-Dominated Forest in Central Germany with Repeated Drone Flights Utilizing A Low Cost RTK Quadcopter",
+      "url": "https://doi.org/10.3390/drones4020011",
+      "year": 2020,
+      "matches": {},
+      "domain": true,
+      "excerpt": "There is no doubt that unmanned aerial systems (UAS) will play an increasing role in Earth observation in",
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Autonomous drone system with integrated vision-based control for marine buoy retrieval",
+      "url": "https://doi.org/10.1051/matecconf/202541710003",
+      "year": 2025,
+      "matches": {},
+      "domain": true,
+      "excerpt": "Retrieving marine drifter buoys is often resource-intensive, requiring vessels and personnel to locate and recover floating sensors manually.",
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "A Confidence-Aware Multi-Layer Framework for Drone Forensic Inference Using Heterogeneous Digital Evidence Sources and Flight Logs Analysis",
+      "url": "https://doi.org/10.14569/ijacsa.2026.0170202",
+      "year": 2026,
+      "matches": {},
+      "domain": true,
+      "excerpt": "insufficient attention has been given to uncertainty modelling and confidence quantification in forensic inference. This study addresses this",
+      "basis": "标题与摘要",
+      "sources": []
+    }
+  ]
+}

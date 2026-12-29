@@ -1,0 +1,72 @@
+{
+  "source": "Crossref",
+  "query": "winding number robot trajectory",
+  "errors": [],
+  "status": "ok",
+  "hits": [
+    {
+      "title": "Simulation Study on the Cutting Trajectory of Ball-End Tools Based on Winding Number",
+      "url": "https://doi.org/10.2139/ssrn.4775108",
+      "year": 2024,
+      "matches": {
+        "绕向": "Winding Number"
+      },
+      "domain": false,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "NURBS based trajectory generation for an industrial five axis needle winding robot",
+      "url": "https://doi.org/10.1109/iccar.2018.8384640",
+      "year": 2018,
+      "matches": {},
+      "domain": true,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Trajectory Planning for Winding Process of Small-Sized Motor Stator Winding Robot",
+      "url": "https://doi.org/10.1007/978-981-32-9941-2_91",
+      "year": 2019,
+      "matches": {},
+      "domain": true,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Research on trajectory planning of robot automatic winding",
+      "url": "https://doi.org/10.1117/12.2687089",
+      "year": 2023,
+      "matches": {},
+      "domain": true,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Winding Time Reduction in Robotized Filament Winding: Winding Trajectory Planning by Die Boundary Offsetting",
+      "url": "https://doi.org/10.1115/detc2005-85540",
+      "year": 2005,
+      "matches": {},
+      "domain": true,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "The winding number",
+      "url": "https://doi.org/10.1090/stml/076/03",
+      "year": 2015,
+      "matches": {
+        "绕向": "winding number"
+      },
+      "domain": false,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": []
+    }
+  ]
+}
