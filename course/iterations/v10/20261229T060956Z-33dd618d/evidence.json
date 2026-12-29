@@ -1,0 +1,82 @@
+[
+  [
+    "B04",
+    "Baran, Adaptive Algorithms for Problems Involving Black-Box Lipschitz Functions (2004)",
+    "https://erikdemaine.org/theses/ibaran.pdf#page=35",
+    "§3.3，命题 13、图 3-3、定理 6",
+    "A closed Lipschitz curve is sampled around a single origin. Only intervals whose reachable ellipse contains the origin in its interior need new samples. The split depends on both endpoint distances. Once all intervals are resolved the polygon gives the winding number.",
+    "有界速度曲线、椭圆判别、选择性补采和绕数停止条件均已有先例。原文按端点距离取样，不是固定时间中点。"
+  ],
+  [
+    "W18",
+    "Wang & Bhattacharya, A Topological Approach to Workspace and Motion Planning for a Cable-controlled Robot in Cluttered Environments",
+    "https://www.lehigh.edu/~sub216/local-files/workspace_planning_v2_9d525.pdf#page=3",
+    "图 5，路径标记",
+    "Trajectories in a robot workspace use a vector of winding numbers around two obstacles to distinguish paths.",
+    "多目标绕数向量已用于路径区分，不能只靠增加参考点主张首创。"
+  ],
+  [
+    "R18",
+    "Proving the existence of loops in robot trajectories",
+    "https://arxiv.org/abs/1712.01341",
+    "摘要",
+    "Topological degree establishes loop existence for robot trajectories under bounded errors using proprioceptive data.",
+    "已能验证误差范围内存在回路。需区分是否按要求环绕特定对象。"
+  ],
+  [
+    "E13",
+    "An Adaptive Sampling Approach for Trajectories Based on the Concept of Error Ellipses",
+    "https://doi.org/10.1553/giscience2013s169",
+    "摘要",
+    "The trajectory sampling rate is adapted using error ellipses and an uncertainty threshold.",
+    "用误差椭圆控制采样已有先例。"
+  ],
+  [
+    "H12",
+    "Homotopic Polygonal Line Simplification",
+    "https://pure.au.dk/portal/en/publications/homotopic-polygonal-line-simplification/",
+    "摘要",
+    "The objective is to reduce the number of path points while preserving homotopy relative to point obstacles.",
+    "已知路径的保形简化与主动读取缺失观测的问题不同。"
+  ],
+  [
+    "CN114095130B",
+    "无人机、地面站及数据传输",
+    "https://patents.google.com/patent/CN114095130B/zh#claims",
+    "权利要求 1",
+    "Ground station requests retransmission of missing UAV data packets and stops requesting when the buffer cannot supply them.",
+    "无人机丢包按需重传和缓存不可用时停止已公开。"
+  ],
+  [
+    "CN112180955B",
+    "自动巡检无人机的基于视觉反馈的二次复查方法和系统",
+    "https://patents.google.com/patent/CN112180955B/zh#claims",
+    "权利要求 1",
+    "Unresolved inspection points trigger a new inspection request and replanned flight to take another image.",
+    "证据不足触发重新检查已有先例，复飞拍照与读取机载记录仍有区别。"
+  ],
+  [
+    "CN113112640A",
+    "无人机飞行日志上传方法",
+    "https://patents.google.com/patent/CN113112640A/zh#claims",
+    "权利要求 1",
+    "On startup, flight logs are passed to the onboard system and uploaded to a server through a streaming channel.",
+    "机载飞行日志流式上传属于已有方案。"
+  ],
+  [
+    "CN120913292A",
+    "基于 UTM 云端的多源无人机飞行记录分析方法",
+    "https://patents.google.com/patent/CN120913292A/zh#claims",
+    "权利要求 1",
+    "Flight anomalies trigger retrieval of historical and real-time data for attribution of pilot error.",
+    "异常触发调阅历史记录已有先例。这里的判定目标是操作归因。"
+  ],
+  [
+    "CN111781954A",
+    "无人机巡检控制方法及装置",
+    "https://patents.google.com/patent/CN111781954A/zh#claims",
+    "权利要求 1",
+    "Inspection routes are split into ordered subtasks according to waypoint counts and uploaded for execution.",
+    "按航点数量分割任务涉及执行前调度，不能直接当作缺测核验。"
+  ]
+]
