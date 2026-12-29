@@ -76,6 +76,11 @@ class TestScreening(unittest.TestCase):
         with self.assertRaises(ValueError):
             crosscheck.conflicts(tags,[research.item("other","b","")])
 
+    def test_bibliographic_prefix(self):
+        rows=[research.item("adaptive algorithms for problems involving black-box Lipschitz functions","a","")]
+        self.assertEqual(crosscheck.priority(rows,research.load("prior_art.json"))[0]["seed"],"B04")
+        self.assertEqual(crosscheck.citation_title("Unrelated article (appendix)"),"Unrelated article (appendix)")
+
     def test_no_duplicate_reads_or_wrong_direction(self):
         missing=set(range(4,17))
         for name,expected in [("reverse","FAIL"),("full","PASS")]:

@@ -14,9 +14,15 @@ def normalized(s):
     return " ".join(re.findall(r"\w+",s.casefold()))
 
 
+def citation_title(title):
+    # Our English notes sometimes include a surname prefix and publication year.
+    title=re.sub(r"^[A-Z][a-z]+(?: & [A-Z][a-z]+)?, (?=[A-Z])","",title)
+    return re.sub(r" \((?:19|20)\d\d\)$","",title)
+
+
 def priority(rows,notes):
     # Exact normalized titles only. Title agreement is a lead, not an identity proof.
-    known={normalized(title):code for code,title,*_ in notes}
+    known={normalized(t):code for code,title,*_ in notes for t in (title,citation_title(title))}
     out=[]
     for i,row in enumerate(rows,1):
         title=normalized(row["title"])
