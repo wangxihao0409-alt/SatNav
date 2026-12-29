@@ -1,0 +1,13 @@
+{
+  "content": "{\n    \"category\": \"other\",\n    \"evidence\": \"inspection points, new inspection request, replanned flight, another image\"\n  }",
+  "model": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+  "finish": "stop",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 147,
+    "total_tokens": 187,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    }
+  }
+}

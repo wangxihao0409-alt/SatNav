@@ -1,0 +1,13 @@
+{
+  "content": "{\n  \"category\": \"other\",\n  \"evidence\": \"Ground station requests retransmission of missing UAV data packets and stops requesting when the buffer cannot supply them.\"\n}",
+  "model": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+  "finish": "stop",
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 150,
+    "total_tokens": 193,
+    "prompt_tokens_details": {
+      "cached_tokens": 131
+    }
+  }
+}

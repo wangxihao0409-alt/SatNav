@@ -1,0 +1,13 @@
+{
+  "content": "{\n  \"geometry\": \"verify UAV loop, winding vector, ellipse\",\n  \"telemetry\": \"UAV telemetry, data retrieval, combined\",\n  \"combined\": \"UAV inspection, position error, speed correction\"\n}",
+  "model": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+  "finish": "stop",
+  "usage": {
+    "completion_tokens": 47,
+    "prompt_tokens": 143,
+    "total_tokens": 190,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

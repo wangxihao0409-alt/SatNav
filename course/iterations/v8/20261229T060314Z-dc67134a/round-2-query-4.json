@@ -1,0 +1,62 @@
+{
+  "source": "Crossref",
+  "query": "retrieve position error telemetry",
+  "errors": [],
+  "status": "ok",
+  "hits": [
+    {
+      "title": "Telemetry Error Measurements Using Pseudo-Random Signals",
+      "url": "https://doi.org/10.1109/tset.1964.4335603",
+      "year": 1964,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Error Separation Techniques Based on Telemetry and Tracking Data for Ballistic Missile",
+      "url": "https://doi.org/10.5772/24761",
+      "year": 2011,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Figure 11: Position error.",
+      "url": "https://doi.org/10.7717/peerj-cs.3040/fig-11",
+      "year": null,
+      "matches": {},
+      "domain": false,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "PATSY: THE PULSED ACOUSTIC TELEMETRY SYSTEM",
+      "url": "https://doi.org/10.25144/21996",
+      "year": 2024,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "An Integrated \"Error-Free\" Communication System",
+      "url": "https://doi.org/10.1109/tset.1963.4337617",
+      "year": 1963,
+      "matches": {},
+      "domain": false,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Error Rate of PCM-FM Using Discriminator Detection",
+      "url": "https://doi.org/10.1109/tset.1963.4337627",
+      "year": 1963,
+      "matches": {},
+      "domain": false,
+      "basis": "仅标题",
+      "sources": []
+    }
+  ]
+}

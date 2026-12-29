@@ -1,0 +1,13 @@
+{
+  "content": "{\n  \"category\": \"other\",\n  \"evidence\": \"Unresolved inspection points trigger a new inspection request and replanned flight to take another image\"\n}",
+  "model": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+  "finish": "stop",
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 130,
+    "total_tokens": 172,
+    "prompt_tokens_details": {
+      "cached_tokens": 107
+    }
+  }
+}

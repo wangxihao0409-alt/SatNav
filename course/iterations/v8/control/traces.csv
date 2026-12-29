@@ -1,0 +1,442 @@
+group,case,radius,method,verdict,reads,timestamps
+original,full,35,midpoint,PASS,4,10 13 6 15
+original,full,35,baran_discrete,PASS,3,11 6 14
+original,full,35,joint,PASS,3,10 14 6
+early,full,35,midpoint,PASS,3,7 10 3
+early,full,35,baran_discrete,PASS,3,6 11 3
+early,full,35,joint,PASS,3,7 11 3
+early,reverse,35,midpoint,FAIL,3,7 10 3
+early,reverse,35,baran_discrete,FAIL,3,6 11 3
+early,reverse,35,joint,FAIL,3,7 11 3
+late,full,35,midpoint,PASS,3,24 27 20
+late,full,35,baran_discrete,PASS,3,23 28 20
+late,full,35,joint,PASS,3,24 28 20
+late,reverse,35,midpoint,FAIL,3,24 27 20
+late,reverse,35,baran_discrete,FAIL,3,23 28 20
+late,reverse,35,joint,FAIL,3,24 28 20
+split,full,35,midpoint,PASS,3,5 23 3
+split,full,35,baran_discrete,PASS,2,4 23
+split,full,35,joint,PASS,2,4 23
+split,reverse,35,midpoint,FAIL,3,5 23 3
+split,reverse,35,baran_discrete,FAIL,2,4 23
+split,reverse,35,joint,FAIL,2,4 23
+original,full,36,midpoint,PASS,3,10 13 6
+original,full,36,baran_discrete,PASS,3,11 6 14
+original,full,36,joint,PASS,3,10 14 6
+early,full,36,midpoint,PASS,3,7 10 3
+early,full,36,baran_discrete,PASS,3,6 11 3
+early,full,36,joint,PASS,3,7 11 3
+early,reverse,36,midpoint,FAIL,3,7 10 3
+early,reverse,36,baran_discrete,FAIL,3,6 11 3
+early,reverse,36,joint,FAIL,3,7 11 3
+late,full,36,midpoint,PASS,3,24 27 20
+late,full,36,baran_discrete,PASS,3,23 26 20
+late,full,36,joint,PASS,3,24 28 20
+late,reverse,36,midpoint,FAIL,3,24 27 20
+late,reverse,36,baran_discrete,FAIL,3,23 26 20
+late,reverse,36,joint,FAIL,3,24 28 20
+split,full,36,midpoint,PASS,2,5 23
+split,full,36,baran_discrete,PASS,2,4 23
+split,full,36,joint,PASS,2,4 23
+split,reverse,36,midpoint,FAIL,2,5 23
+split,reverse,36,baran_discrete,FAIL,2,4 23
+split,reverse,36,joint,FAIL,2,4 23
+original,full,37,midpoint,PASS,3,10 13 6
+original,full,37,baran_discrete,PASS,3,11 6 14
+original,full,37,joint,PASS,3,10 14 6
+early,full,37,midpoint,PASS,3,7 10 3
+early,full,37,baran_discrete,PASS,3,6 11 3
+early,full,37,joint,PASS,3,7 11 3
+early,reverse,37,midpoint,FAIL,3,7 10 3
+early,reverse,37,baran_discrete,FAIL,3,6 11 3
+early,reverse,37,joint,FAIL,3,7 11 3
+late,full,37,midpoint,PASS,3,24 27 20
+late,full,37,baran_discrete,PASS,3,23 26 20
+late,full,37,joint,PASS,3,24 28 20
+late,reverse,37,midpoint,FAIL,3,24 27 20
+late,reverse,37,baran_discrete,FAIL,3,23 26 20
+late,reverse,37,joint,FAIL,3,24 28 20
+split,full,37,midpoint,PASS,2,5 23
+split,full,37,baran_discrete,PASS,2,4 23
+split,full,37,joint,PASS,2,4 23
+split,reverse,37,midpoint,FAIL,2,5 23
+split,reverse,37,baran_discrete,FAIL,2,4 23
+split,reverse,37,joint,FAIL,2,4 23
+original,full,38,midpoint,PASS,3,10 13 6
+original,full,38,baran_discrete,PASS,3,11 6 14
+original,full,38,joint,PASS,3,10 14 6
+early,full,38,midpoint,PASS,3,7 10 3
+early,full,38,baran_discrete,PASS,3,6 11 3
+early,full,38,joint,PASS,3,7 11 3
+early,reverse,38,midpoint,FAIL,3,7 10 3
+early,reverse,38,baran_discrete,FAIL,3,6 11 3
+early,reverse,38,joint,FAIL,3,7 11 3
+late,full,38,midpoint,PASS,3,24 27 20
+late,full,38,baran_discrete,PASS,3,23 26 20
+late,full,38,joint,PASS,3,24 28 20
+late,reverse,38,midpoint,FAIL,3,24 27 20
+late,reverse,38,baran_discrete,FAIL,3,23 26 20
+late,reverse,38,joint,FAIL,3,24 28 20
+split,full,38,midpoint,PASS,2,5 23
+split,full,38,baran_discrete,PASS,2,4 23
+split,full,38,joint,PASS,2,4 23
+split,reverse,38,midpoint,FAIL,2,5 23
+split,reverse,38,baran_discrete,FAIL,2,4 23
+split,reverse,38,joint,FAIL,2,4 23
+original,full,39,midpoint,PASS,3,10 13 6
+original,full,39,baran_discrete,PASS,3,11 6 14
+original,full,39,joint,PASS,3,10 14 6
+early,full,39,midpoint,PASS,3,7 10 3
+early,full,39,baran_discrete,PASS,3,6 11 3
+early,full,39,joint,PASS,3,7 11 3
+early,reverse,39,midpoint,FAIL,3,7 10 3
+early,reverse,39,baran_discrete,FAIL,3,6 11 3
+early,reverse,39,joint,FAIL,3,7 11 3
+late,full,39,midpoint,PASS,3,24 27 20
+late,full,39,baran_discrete,PASS,3,23 28 20
+late,full,39,joint,PASS,3,24 28 20
+late,reverse,39,midpoint,FAIL,3,24 27 20
+late,reverse,39,baran_discrete,FAIL,3,23 28 20
+late,reverse,39,joint,FAIL,3,24 28 20
+split,full,39,midpoint,PASS,2,5 23
+split,full,39,baran_discrete,PASS,2,4 23
+split,full,39,joint,PASS,2,4 23
+split,reverse,39,midpoint,FAIL,2,5 23
+split,reverse,39,baran_discrete,FAIL,2,4 23
+split,reverse,39,joint,FAIL,2,4 23
+original,full,40,midpoint,PASS,3,10 13 6
+original,full,40,baran_discrete,PASS,3,11 6 14
+original,full,40,joint,PASS,3,10 14 6
+early,full,40,midpoint,PASS,3,7 10 3
+early,full,40,baran_discrete,PASS,3,6 11 3
+early,full,40,joint,PASS,3,7 11 3
+early,reverse,40,midpoint,FAIL,3,7 10 3
+early,reverse,40,baran_discrete,FAIL,3,6 11 3
+early,reverse,40,joint,FAIL,3,7 11 3
+late,full,40,midpoint,PASS,3,24 27 20
+late,full,40,baran_discrete,PASS,3,23 26 20
+late,full,40,joint,PASS,3,24 28 20
+late,reverse,40,midpoint,FAIL,3,24 27 20
+late,reverse,40,baran_discrete,FAIL,3,23 26 20
+late,reverse,40,joint,FAIL,3,24 28 20
+split,full,40,midpoint,PASS,2,5 23
+split,full,40,baran_discrete,PASS,2,4 23
+split,full,40,joint,PASS,2,4 23
+split,reverse,40,midpoint,FAIL,2,5 23
+split,reverse,40,baran_discrete,FAIL,2,4 23
+split,reverse,40,joint,FAIL,2,4 23
+original,full,41,midpoint,PASS,3,10 13 6
+original,full,41,baran_discrete,PASS,3,11 6 14
+original,full,41,joint,PASS,3,10 14 6
+early,full,41,midpoint,PASS,3,7 10 3
+early,full,41,baran_discrete,PASS,3,6 11 3
+early,full,41,joint,PASS,3,7 11 3
+early,reverse,41,midpoint,FAIL,3,7 10 3
+early,reverse,41,baran_discrete,FAIL,3,6 11 3
+early,reverse,41,joint,FAIL,3,7 11 3
+late,full,41,midpoint,PASS,3,24 27 20
+late,full,41,baran_discrete,PASS,3,23 26 20
+late,full,41,joint,PASS,3,24 28 20
+late,reverse,41,midpoint,FAIL,3,24 27 20
+late,reverse,41,baran_discrete,FAIL,3,23 26 20
+late,reverse,41,joint,FAIL,3,24 28 20
+split,full,41,midpoint,PASS,2,5 23
+split,full,41,baran_discrete,PASS,2,4 23
+split,full,41,joint,PASS,2,4 23
+split,reverse,41,midpoint,FAIL,2,5 23
+split,reverse,41,baran_discrete,FAIL,2,4 23
+split,reverse,41,joint,FAIL,2,4 23
+original,full,42,midpoint,PASS,3,10 13 6
+original,full,42,baran_discrete,PASS,3,11 6 14
+original,full,42,joint,PASS,3,10 14 6
+early,full,42,midpoint,PASS,3,7 10 3
+early,full,42,baran_discrete,PASS,3,6 11 3
+early,full,42,joint,PASS,3,7 11 3
+early,reverse,42,midpoint,FAIL,3,7 10 3
+early,reverse,42,baran_discrete,FAIL,3,6 11 3
+early,reverse,42,joint,FAIL,3,7 11 3
+late,full,42,midpoint,PASS,3,24 27 20
+late,full,42,baran_discrete,PASS,3,23 26 20
+late,full,42,joint,PASS,3,24 28 20
+late,reverse,42,midpoint,FAIL,3,24 27 20
+late,reverse,42,baran_discrete,FAIL,3,23 26 20
+late,reverse,42,joint,FAIL,3,24 28 20
+split,full,42,midpoint,PASS,2,5 23
+split,full,42,baran_discrete,PASS,2,4 23
+split,full,42,joint,PASS,2,4 23
+split,reverse,42,midpoint,FAIL,2,5 23
+split,reverse,42,baran_discrete,FAIL,2,4 23
+split,reverse,42,joint,FAIL,2,4 23
+original,full,43,midpoint,PASS,3,10 13 6
+original,full,43,baran_discrete,PASS,3,11 6 14
+original,full,43,joint,PASS,3,10 14 6
+early,full,43,midpoint,PASS,3,7 10 3
+early,full,43,baran_discrete,PASS,3,6 11 3
+early,full,43,joint,PASS,3,7 11 3
+early,reverse,43,midpoint,FAIL,3,7 10 3
+early,reverse,43,baran_discrete,FAIL,3,6 11 3
+early,reverse,43,joint,FAIL,3,7 11 3
+late,full,43,midpoint,PASS,2,24 20
+late,full,43,baran_discrete,PASS,3,23 26 20
+late,full,43,joint,PASS,2,24 20
+late,reverse,43,midpoint,FAIL,2,24 20
+late,reverse,43,baran_discrete,FAIL,3,23 26 20
+late,reverse,43,joint,FAIL,2,24 20
+split,full,43,midpoint,PASS,2,5 23
+split,full,43,baran_discrete,PASS,2,4 23
+split,full,43,joint,PASS,2,4 23
+split,reverse,43,midpoint,FAIL,2,5 23
+split,reverse,43,baran_discrete,FAIL,2,4 23
+split,reverse,43,joint,FAIL,2,4 23
+original,full,44,midpoint,PASS,3,10 13 6
+original,full,44,baran_discrete,PASS,3,11 6 14
+original,full,44,joint,PASS,3,10 14 6
+early,full,44,midpoint,PASS,3,7 10 3
+early,full,44,baran_discrete,PASS,3,6 11 3
+early,full,44,joint,PASS,3,7 11 3
+early,reverse,44,midpoint,FAIL,3,7 10 3
+early,reverse,44,baran_discrete,FAIL,3,6 11 3
+early,reverse,44,joint,FAIL,3,7 11 3
+late,full,44,midpoint,PASS,2,24 20
+late,full,44,baran_discrete,PASS,3,23 28 20
+late,full,44,joint,PASS,2,24 20
+late,reverse,44,midpoint,FAIL,2,24 20
+late,reverse,44,baran_discrete,FAIL,3,23 28 20
+late,reverse,44,joint,FAIL,2,24 20
+split,full,44,midpoint,PASS,2,5 23
+split,full,44,baran_discrete,PASS,2,4 23
+split,full,44,joint,PASS,2,4 23
+split,reverse,44,midpoint,FAIL,2,5 23
+split,reverse,44,baran_discrete,FAIL,2,4 23
+split,reverse,44,joint,FAIL,2,4 23
+original,full,45,midpoint,PASS,3,10 13 6
+original,full,45,baran_discrete,PASS,3,11 6 14
+original,full,45,joint,PASS,3,10 14 6
+early,full,45,midpoint,PASS,2,7 3
+early,full,45,baran_discrete,PASS,3,6 11 3
+early,full,45,joint,PASS,2,7 3
+early,reverse,45,midpoint,FAIL,2,7 3
+early,reverse,45,baran_discrete,FAIL,3,6 11 3
+early,reverse,45,joint,FAIL,2,7 3
+late,full,45,midpoint,PASS,2,24 20
+late,full,45,baran_discrete,PASS,3,23 26 20
+late,full,45,joint,PASS,2,24 20
+late,reverse,45,midpoint,FAIL,2,24 20
+late,reverse,45,baran_discrete,FAIL,3,23 26 20
+late,reverse,45,joint,FAIL,2,24 20
+split,full,45,midpoint,PASS,2,5 23
+split,full,45,baran_discrete,PASS,2,4 23
+split,full,45,joint,PASS,2,4 23
+split,reverse,45,midpoint,FAIL,2,5 23
+split,reverse,45,baran_discrete,FAIL,2,4 23
+split,reverse,45,joint,FAIL,2,4 23
+original,full,46,midpoint,PASS,3,10 13 6
+original,full,46,baran_discrete,PASS,2,11 6
+original,full,46,joint,PASS,3,10 14 6
+early,full,46,midpoint,PASS,2,7 3
+early,full,46,baran_discrete,PASS,3,6 11 3
+early,full,46,joint,PASS,2,7 3
+early,reverse,46,midpoint,FAIL,2,7 3
+early,reverse,46,baran_discrete,FAIL,3,6 11 3
+early,reverse,46,joint,FAIL,2,7 3
+late,full,46,midpoint,PASS,2,24 20
+late,full,46,baran_discrete,PASS,3,23 26 20
+late,full,46,joint,PASS,2,24 20
+late,reverse,46,midpoint,FAIL,2,24 20
+late,reverse,46,baran_discrete,FAIL,3,23 26 20
+late,reverse,46,joint,FAIL,2,24 20
+split,full,46,midpoint,PASS,2,5 23
+split,full,46,baran_discrete,PASS,2,4 23
+split,full,46,joint,PASS,2,4 23
+split,reverse,46,midpoint,FAIL,2,5 23
+split,reverse,46,baran_discrete,FAIL,2,4 23
+split,reverse,46,joint,FAIL,2,4 23
+original,full,47,midpoint,PASS,2,10 13
+original,full,47,baran_discrete,PASS,2,11 6
+original,full,47,joint,PASS,2,10 14
+early,full,47,midpoint,PASS,2,7 3
+early,full,47,baran_discrete,PASS,2,6 11
+early,full,47,joint,PASS,2,7 3
+early,reverse,47,midpoint,FAIL,2,7 3
+early,reverse,47,baran_discrete,FAIL,2,6 11
+early,reverse,47,joint,FAIL,2,7 3
+late,full,47,midpoint,PASS,2,24 20
+late,full,47,baran_discrete,PASS,3,23 26 20
+late,full,47,joint,PASS,2,24 20
+late,reverse,47,midpoint,FAIL,2,24 20
+late,reverse,47,baran_discrete,FAIL,3,23 26 20
+late,reverse,47,joint,FAIL,2,24 20
+split,full,47,midpoint,PASS,2,5 23
+split,full,47,baran_discrete,PASS,2,4 23
+split,full,47,joint,PASS,2,4 23
+split,reverse,47,midpoint,FAIL,2,5 23
+split,reverse,47,baran_discrete,FAIL,2,4 23
+split,reverse,47,joint,FAIL,2,4 23
+original,full,48,midpoint,PASS,2,10 13
+original,full,48,baran_discrete,PASS,2,11 6
+original,full,48,joint,PASS,2,10 14
+early,full,48,midpoint,PASS,2,7 3
+early,full,48,baran_discrete,PASS,2,6 11
+early,full,48,joint,PASS,2,7 3
+early,reverse,48,midpoint,FAIL,2,7 3
+early,reverse,48,baran_discrete,FAIL,2,6 11
+early,reverse,48,joint,FAIL,2,7 3
+late,full,48,midpoint,PASS,2,24 20
+late,full,48,baran_discrete,PASS,1,23
+late,full,48,joint,PASS,2,24 20
+late,reverse,48,midpoint,FAIL,2,24 20
+late,reverse,48,baran_discrete,FAIL,1,23
+late,reverse,48,joint,FAIL,2,24 20
+split,full,48,midpoint,PASS,2,5 23
+split,full,48,baran_discrete,PASS,2,4 23
+split,full,48,joint,PASS,2,4 23
+split,reverse,48,midpoint,FAIL,2,5 23
+split,reverse,48,baran_discrete,FAIL,2,4 23
+split,reverse,48,joint,FAIL,2,4 23
+original,full,49,midpoint,PASS,2,10 13
+original,full,49,baran_discrete,PASS,2,11 6
+original,full,49,joint,PASS,2,10 14
+early,full,49,midpoint,PASS,2,7 3
+early,full,49,baran_discrete,PASS,2,6 11
+early,full,49,joint,PASS,2,7 3
+early,reverse,49,midpoint,FAIL,2,7 3
+early,reverse,49,baran_discrete,FAIL,2,6 11
+early,reverse,49,joint,FAIL,2,7 3
+late,full,49,midpoint,PASS,2,24 20
+late,full,49,baran_discrete,PASS,1,23
+late,full,49,joint,PASS,2,24 20
+late,reverse,49,midpoint,FAIL,2,24 20
+late,reverse,49,baran_discrete,FAIL,1,23
+late,reverse,49,joint,FAIL,2,24 20
+split,full,49,midpoint,PASS,1,5
+split,full,49,baran_discrete,PASS,1,4
+split,full,49,joint,PASS,1,4
+split,reverse,49,midpoint,FAIL,1,5
+split,reverse,49,baran_discrete,FAIL,1,4
+split,reverse,49,joint,FAIL,1,4
+original,full,50,midpoint,PASS,2,10 13
+original,full,50,baran_discrete,PASS,2,11 6
+original,full,50,joint,PASS,2,10 14
+early,full,50,midpoint,PASS,2,7 3
+early,full,50,baran_discrete,PASS,1,6
+early,full,50,joint,PASS,2,7 3
+early,reverse,50,midpoint,FAIL,2,7 3
+early,reverse,50,baran_discrete,FAIL,1,6
+early,reverse,50,joint,FAIL,2,7 3
+late,full,50,midpoint,PASS,2,24 20
+late,full,50,baran_discrete,PASS,1,23
+late,full,50,joint,PASS,2,24 20
+late,reverse,50,midpoint,FAIL,2,24 20
+late,reverse,50,baran_discrete,FAIL,1,23
+late,reverse,50,joint,FAIL,2,24 20
+split,full,50,midpoint,PASS,1,5
+split,full,50,baran_discrete,PASS,1,4
+split,full,50,joint,PASS,1,4
+split,reverse,50,midpoint,FAIL,1,5
+split,reverse,50,baran_discrete,FAIL,1,4
+split,reverse,50,joint,FAIL,1,4
+original,full,51,midpoint,PASS,1,10
+original,full,51,baran_discrete,PASS,2,11 6
+original,full,51,joint,PASS,1,10
+early,full,51,midpoint,PASS,2,7 3
+early,full,51,baran_discrete,PASS,1,6
+early,full,51,joint,PASS,2,7 3
+early,reverse,51,midpoint,FAIL,2,7 3
+early,reverse,51,baran_discrete,FAIL,1,6
+early,reverse,51,joint,FAIL,2,7 3
+late,full,51,midpoint,PASS,2,24 20
+late,full,51,baran_discrete,PASS,1,23
+late,full,51,joint,PASS,2,24 20
+late,reverse,51,midpoint,FAIL,2,24 20
+late,reverse,51,baran_discrete,FAIL,1,23
+late,reverse,51,joint,FAIL,2,24 20
+split,full,51,midpoint,PASS,1,5
+split,full,51,baran_discrete,PASS,1,4
+split,full,51,joint,PASS,1,4
+split,reverse,51,midpoint,FAIL,1,5
+split,reverse,51,baran_discrete,FAIL,1,4
+split,reverse,51,joint,FAIL,1,4
+original,full,52,midpoint,PASS,1,10
+original,full,52,baran_discrete,PASS,1,11
+original,full,52,joint,PASS,1,10
+early,full,52,midpoint,PASS,1,7
+early,full,52,baran_discrete,PASS,1,6
+early,full,52,joint,PASS,1,7
+early,reverse,52,midpoint,FAIL,1,7
+early,reverse,52,baran_discrete,FAIL,1,6
+early,reverse,52,joint,FAIL,1,7
+late,full,52,midpoint,PASS,2,24 20
+late,full,52,baran_discrete,PASS,1,23
+late,full,52,joint,PASS,2,24 20
+late,reverse,52,midpoint,FAIL,2,24 20
+late,reverse,52,baran_discrete,FAIL,1,23
+late,reverse,52,joint,FAIL,2,24 20
+split,full,52,midpoint,PASS,1,5
+split,full,52,baran_discrete,PASS,1,4
+split,full,52,joint,PASS,1,4
+split,reverse,52,midpoint,FAIL,1,5
+split,reverse,52,baran_discrete,FAIL,1,4
+split,reverse,52,joint,FAIL,1,4
+original,full,53,midpoint,PASS,1,10
+original,full,53,baran_discrete,PASS,1,11
+original,full,53,joint,PASS,1,10
+early,full,53,midpoint,PASS,1,7
+early,full,53,baran_discrete,PASS,1,6
+early,full,53,joint,PASS,1,7
+early,reverse,53,midpoint,FAIL,1,7
+early,reverse,53,baran_discrete,FAIL,1,6
+early,reverse,53,joint,FAIL,1,7
+late,full,53,midpoint,PASS,1,24
+late,full,53,baran_discrete,PASS,1,23
+late,full,53,joint,PASS,1,24
+late,reverse,53,midpoint,FAIL,1,24
+late,reverse,53,baran_discrete,FAIL,1,23
+late,reverse,53,joint,FAIL,1,24
+split,full,53,midpoint,PASS,1,5
+split,full,53,baran_discrete,PASS,1,4
+split,full,53,joint,PASS,1,4
+split,reverse,53,midpoint,FAIL,1,5
+split,reverse,53,baran_discrete,FAIL,1,4
+split,reverse,53,joint,FAIL,1,4
+original,full,54,midpoint,PASS,1,10
+original,full,54,baran_discrete,PASS,1,11
+original,full,54,joint,PASS,1,10
+early,full,54,midpoint,PASS,1,7
+early,full,54,baran_discrete,PASS,1,6
+early,full,54,joint,PASS,1,7
+early,reverse,54,midpoint,FAIL,1,7
+early,reverse,54,baran_discrete,FAIL,1,6
+early,reverse,54,joint,FAIL,1,7
+late,full,54,midpoint,PASS,1,24
+late,full,54,baran_discrete,PASS,1,23
+late,full,54,joint,PASS,1,24
+late,reverse,54,midpoint,FAIL,1,24
+late,reverse,54,baran_discrete,FAIL,1,23
+late,reverse,54,joint,FAIL,1,24
+split,full,54,midpoint,PASS,1,5
+split,full,54,baran_discrete,PASS,1,4
+split,full,54,joint,PASS,1,4
+split,reverse,54,midpoint,FAIL,1,5
+split,reverse,54,baran_discrete,FAIL,1,4
+split,reverse,54,joint,FAIL,1,4
+original,full,55,midpoint,PASS,1,10
+original,full,55,baran_discrete,PASS,1,11
+original,full,55,joint,PASS,1,10
+early,full,55,midpoint,PASS,1,7
+early,full,55,baran_discrete,PASS,1,6
+early,full,55,joint,PASS,1,7
+early,reverse,55,midpoint,FAIL,1,7
+early,reverse,55,baran_discrete,FAIL,1,6
+early,reverse,55,joint,FAIL,1,7
+late,full,55,midpoint,PASS,1,24
+late,full,55,baran_discrete,PASS,1,23
+late,full,55,joint,PASS,1,24
+late,reverse,55,midpoint,FAIL,1,24
+late,reverse,55,baran_discrete,FAIL,1,23
+late,reverse,55,joint,FAIL,1,24
+split,full,55,midpoint,PASS,0,
+split,full,55,baran_discrete,PASS,0,
+split,full,55,joint,PASS,0,
+split,reverse,55,midpoint,FAIL,0,
+split,reverse,55,baran_discrete,FAIL,0,
+split,reverse,55,joint,FAIL,0,

@@ -1,0 +1,53 @@
+{
+  "source": "Crossref",
+  "query": "cross-domain method geometry telemetry",
+  "errors": [],
+  "status": "ok",
+  "hits": [
+    {
+      "title": "Standardized Cross-Domain Telemetry Pipelines for Real-Time AI-Driven Network Control Planes",
+      "url": "https://doi.org/10.2139/ssrn.5989194",
+      "year": 2026,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "A Method for Cross-Domain Non-Linear Approximation of Heterogeneous Cognitive Feature Spaces Based on Intelligent Mining of HCI Subject UAM Telemetry",
+      "url": "https://doi.org/10.3390/technologies0004751042",
+      "year": 2026,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "A Cross-Domain Graph Learning Protocol for Single-Step Molecular Geometry Refinement",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01080.s001",
+      "year": null,
+      "matches": {},
+      "domain": false,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Cross-Domain Structural Validation of HIMI: Deterministic State Classification Across Marine Telemetry, Energy Infrastructure, and Global Climate Time-Series",
+      "url": "https://doi.org/10.2139/ssrn.6937258",
+      "year": 2026,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Cross-Domain Structural Validation of HIMI: Deterministic State Classification Across Marine Telemetry, Energy Infrastructure, and Global Climate Time-Series",
+      "url": "https://doi.org/10.2139/ssrn.7263419",
+      "year": 2026,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    }
+  ]
+}

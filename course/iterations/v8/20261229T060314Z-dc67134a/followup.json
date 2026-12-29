@@ -1,0 +1,5 @@
+{
+  "geometry": "verify UAV loop geometry",
+  "telemetry": "retrieve position error telemetry",
+  "combined": "cross-domain method geometry telemetry"
+}

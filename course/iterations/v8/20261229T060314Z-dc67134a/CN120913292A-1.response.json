@@ -1,0 +1,13 @@
+{
+  "content": "{\n  \"category\": \"other\",\n  \"evidence\": \"Flight anomalies trigger retrieval of historical and real-time data for attribution of pilot error\"\n}",
+  "model": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+  "finish": "stop",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 128,
+    "total_tokens": 164,
+    "prompt_tokens_details": {
+      "cached_tokens": 107
+    }
+  }
+}

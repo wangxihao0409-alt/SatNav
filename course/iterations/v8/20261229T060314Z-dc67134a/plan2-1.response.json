@@ -1,0 +1,13 @@
+{
+  "content": "{\n  \"geometry\": \"verify UAV loop geometry\",\n  \"telemetry\": \"retrieve position error telemetry\",\n  \"combined\": \"cross-domain method geometry telemetry\"\n}",
+  "model": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+  "finish": "stop",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 355,
+    "total_tokens": 394,
+    "prompt_tokens_details": {
+      "cached_tokens": 137
+    }
+  }
+}

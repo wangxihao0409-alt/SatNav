@@ -1,0 +1,62 @@
+{
+  "source": "Crossref",
+  "query": "cross-domain method",
+  "errors": [],
+  "status": "ok",
+  "hits": [
+    {
+      "title": "Markov Chain based Method for In-Domain and Cross-Domain Sentiment Classification",
+      "url": "https://doi.org/10.5220/0005636001270137",
+      "year": 2015,
+      "matches": {},
+      "domain": false,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Lithium-Ion Battery Prognostic Method with Domain Adaptation in Cross-Domain Conditions",
+      "url": "https://doi.org/10.2139/ssrn.4311228",
+      "year": 2023,
+      "matches": {},
+      "domain": false,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Domain decomposition method for simulating the cracking of cross-laminated timber structures",
+      "url": "https://doi.org/10.70675/56cb7c0czb7f0z4585z9a5az3dbc17cf115a",
+      "year": null,
+      "matches": {},
+      "domain": false,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Cross-Domain Academic Paper Recommendation Method Using Master–Slave Knowledge Graphs",
+      "url": "https://doi.org/10.2139/ssrn.4379234",
+      "year": 2023,
+      "matches": {},
+      "domain": false,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Cross-Domain Image Quality Assessment Method Based on Adaptive Similarity Domain Selection",
+      "url": "https://doi.org/10.2139/ssrn.5210275",
+      "year": 2025,
+      "matches": {},
+      "domain": false,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Enhanced Cross-Domain Projection Based Heterogeneous Domain Adaptation Method for Cross-Domain Fault Diagnosis",
+      "url": "https://doi.org/10.1109/tim.2025.3619645",
+      "year": 2025,
+      "matches": {},
+      "domain": false,
+      "basis": "仅标题",
+      "sources": []
+    }
+  ]
+}
