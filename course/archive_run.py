@@ -23,7 +23,8 @@ def start(base, config):
     for name in ("agent.py","archive_run.py","research.py","sources.json",
                  "patents.json","requirements.txt","test_research.py","patent_search.py",
                  "semantic.py","requirements-semantic.txt","test_evidence.py","benchmark.json",
-                 "desk.py","desk.html","checked.json","survey.py"):
+                 "desk.py","desk.html","checked.json","survey.py","llm_agent.py","local_llm.py",
+                 "prior_art.json","test_llm.py","prior_compare.py"):
         if (ROOT/name).is_file():
             shutil.copyfile(ROOT/name, source/name)
     git = {}

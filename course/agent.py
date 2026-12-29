@@ -63,6 +63,9 @@ if __name__=="__main__":
     p=argparse.ArgumentParser()
     p.add_argument("--goal",default=DEFAULT)
     modes=p.add_mutually_exclusive_group()
+    modes.add_argument("--llm",action="store_true",help="Use real local Qwen generation for evidence screening")
+    p.add_argument("--download-llm",action="store_true",help="Install pinned Windows x64 llama.cpp and Qwen if absent")
+    p.add_argument("--search-live",action="store_true",help="Run model-generated queries on Crossref and OpenAlex")
     modes.add_argument("--survey",action="store_true",help="Rebuild the Chinese review from the archived course results")
     modes.add_argument("--desk",action="store_true",help="Build an offline review page")
     p.add_argument("--papers",type=Path,help="Run directory containing ranked.json")
@@ -85,7 +88,15 @@ if __name__=="__main__":
         p.error("--download-model and --focus require --semantic")
     if (args.papers or args.claims) and not args.desk:
         p.error("--papers and --claims require --desk")
-    if args.survey:
+    if (args.download_llm or args.search_live) and not args.llm:
+        p.error("--download-llm and --search-live require --llm")
+    if args.llm:
+        if __package__:
+            from . import llm_agent
+        else:
+            import llm_agent
+        llm_agent.run(args.out,args.download_llm,args.search_live)
+    elif args.survey:
         if __package__:
             from . import survey
         else:
