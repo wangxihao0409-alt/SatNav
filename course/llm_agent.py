@@ -5,10 +5,10 @@ import re
 from concurrent.futures import ThreadPoolExecutor
 import requests
 if __package__:
-    from . import local_llm, research, screening
+    from . import local_llm, research, screening, crosscheck
     from .archive_run import start, dump
 else:
-    import local_llm, research, screening
+    import local_llm, research, screening, crosscheck
     from archive_run import start, dump
 
 GOAL = ("Verify a UAV inspection loop with a specified winding vector around multiple targets. "
@@ -86,7 +86,7 @@ def retrieve(folder,queries,round_no):
 
 
 def run(out,download=False,online=False):
-    folder=start(out,dict(version=9,mode="local-llm",goal=GOAL,online=online,
+    folder=start(out,dict(version=10,mode="local-llm",goal=GOAL,online=online,
                           model=local_llm.ALIAS,revision=local_llm.REV,build=local_llm.BUILD,
                           temperature=0,seed=42))
     records=research.load("prior_art.json")
@@ -121,8 +121,9 @@ def run(out,download=False,online=False):
                     tag=identify(client,folder,(f"live{i}",None,None,None,snippet,None))
                     live.append(dict(rank=i,url=p["url"],title=p["title"],**tag))
             dump(folder/"screened.json",live)
-        dump(folder/"audit.json",dict(goal=GOAL,queries=queries,followup=followup,
-                                     records=papers,events=events,predictions=predictions))
+        audit=dict(goal=GOAL,queries=queries,followup=followup,records=papers,events=events,predictions=predictions)
+        dump(folder/"audit.json",audit)
+        crosscheck.write(folder,audit,records,live)
         (folder/"review.md").write_text(report(records,predictions,queries,followup,papers,events,live),encoding="utf8")
     except Exception as exc:
         dump(folder/"failure.json",dict(error=type(exc).__name__,stage="generation or retrieval"))
@@ -131,14 +132,14 @@ def run(out,download=False,online=False):
 
 
 def report(records,predictions,queries,followup,papers,events,live):
-    lines=["# 本地大模型反证检索","",local_llm.ALIAS+"，固定随机种子 42。每次返回的提示、输出和用量均保存在同一目录。",
+    lines=["# 本地大模型反证检索","","[先看关键反证与模型误判](crosscheck.md)","",local_llm.ALIAS+"，固定随机种子 42。每次返回的提示、输出和用量均保存在同一目录。",
            "","## 模型从候选词表中选择的检索词","","主题 | 首轮 | 反馈后","---|---|---"]
     for k in queries:
         lines.append(f"{k}|{queries[k]}|{followup[k]}")
     lines.extend(["",f"在线请求成功 {sum(e['status']=='ok' for e in events)}/{len(events)} 组，去重在线记录 {len(papers)} 条。"
                   if events else "本轮仅运行本地模型，没有执行网络检索。",
                   "","## 已核资料的模型分类","","以下资料来自另行核读的来源。模型只看英文摘要笔记，"
-                  "用句号编号选择笔记原句。笔记是转述。模型结论需人工判读。",
+                  "按句子编号选择笔记原句。笔记是转述。模型结论需人工判读。",
                   "","证据 | 首要类别 | 命中笔记短语 | 原文核读","---|---|---|---"])
     for code,_,url,section,_,note in records:
         pred=predictions[code]

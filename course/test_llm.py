@@ -4,7 +4,7 @@ import unittest
 from unittest.mock import patch
 from pathlib import Path
 from tempfile import TemporaryDirectory
-from course import llm_agent as agent, research, screening
+from course import llm_agent as agent, research, screening, crosscheck
 from course.prior_compare import pick, simulate
 from course.experiment import cases
 
@@ -61,6 +61,20 @@ class TestScreening(unittest.TestCase):
     def test_discrete_shift(self):
         self.assertEqual(pick((0,40,0),(8,16,0),[(0,0)],"baran_discrete"),5)
         self.assertEqual(pick((0,16,0),(8,40,0),[(0,0)],"baran_discrete"),3)
+
+    def test_out_of_domain_reference_without_seeds(self):
+        rows=[research.item("UAV navigation","a",""),research.item("Black-box Lipschitz","b","winding number")]
+        top=crosscheck.priority(rows,[])[0]
+        self.assertEqual(top["previous"],2)
+        self.assertFalse(top["seed"])
+
+    def test_conflict_is_flagged_not_deleted(self):
+        rows=[research.item("UAV retransmission","a","")]
+        tags=[dict(rank=1,url="a",category="adaptive_winding")]
+        self.assertEqual(crosscheck.conflicts(tags,rows),[1])
+        self.assertEqual(tags[0]["category"],"adaptive_winding")
+        with self.assertRaises(ValueError):
+            crosscheck.conflicts(tags,[research.item("other","b","")])
 
     def test_no_duplicate_reads_or_wrong_direction(self):
         missing=set(range(4,17))
