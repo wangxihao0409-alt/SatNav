@@ -1,0 +1,77 @@
+{
+  "source": "OpenAlex",
+  "query": "winding number adaptive sampling",
+  "errors": [
+    429
+  ],
+  "status": "ok",
+  "hits": [
+    {
+      "title": "Optimal design of winding transposition of power transformer using adaptive co-kriging surrogate model",
+      "url": "https://doi.org/10.1109/cefc.2016.7816137",
+      "year": 2016,
+      "matches": {},
+      "domain": false,
+      "excerpt": "An adaptive co-Kriging model is developed and in-corporated into heuristic optimization algorithm to be applied to optimal transposition",
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Optimal Design of Winding Transposition of Power Transformer Using Adaptive Co-Kriging Surrogate Model",
+      "url": "https://doi.org/10.1109/tmag.2017.2659705",
+      "year": 2017,
+      "matches": {},
+      "domain": false,
+      "excerpt": "An adaptive co-Kriging surrogate model, which is numerically more efficient and accurate than a conventional co-Kriging model, is",
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "An adaptive sampling technique to correct large passivity violations",
+      "url": "https://openalex.org/W2142120557",
+      "year": 2008,
+      "matches": {
+        "补查": "adaptive sampling"
+      },
+      "domain": false,
+      "excerpt": "enforce passivity. This paper presents an adaptive sampling technique for passivity enforcement as a post-processing tool. This approach",
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Neural Quadrature Rule and Autoregressive Adaptive Sampling",
+      "url": "https://doi.org/10.1145/3811318",
+      "year": 2026,
+      "matches": {
+        "绕向": "winding number",
+        "补查": "Adaptive Sampling"
+      },
+      "domain": false,
+      "excerpt": "diverse applications in lighting, transmittance, generalized winding number, and walk-on-spheres, spanning both linear and nonlinear cases, and a",
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Adaptive winding pin and hooking capacity model for coreless filament winding",
+      "url": "https://doi.org/10.1177/07316844221094777",
+      "year": 2022,
+      "matches": {},
+      "domain": false,
+      "excerpt": "Coreless filament winding is a manufacturing process used for fiber-reinforced composites, resulting in high-performance lightweight lattice structures. Load",
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Real-space representation of the winding number for a one-dimensional chiral-symmetric topological insulator",
+      "url": "https://doi.org/10.1103/physrevb.103.224208",
+      "year": 2021,
+      "matches": {
+        "绕向": "winding number"
+      },
+      "domain": false,
+      "excerpt": "The winding number has been widely used as an invariant for diagnosing topological phases in one-dimensional chiral-symmetric systems.",
+      "basis": "标题与摘要",
+      "sources": []
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "content": "{\n  \"category\": \"other\",\n  \"evidence\": \"On startup, flight logs are passed to the onboard system and uploaded to a server through a streaming channel.\"\n}",
+  "model": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+  "finish": "stop",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 133,
+    "total_tokens": 174,
+    "prompt_tokens_details": {
+      "cached_tokens": 107
+    }
+  }
+}

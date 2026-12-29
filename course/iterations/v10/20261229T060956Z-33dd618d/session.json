@@ -1,0 +1,10 @@
+{
+  "utc": "2026-12-29T06:09:56.987070+00:00",
+  "git": {
+    "head": "b657ddf7dbc4ccc4699b836aabc2acb12eecc158",
+    "changes": ""
+  },
+  "version": 10,
+  "mode": "audit-llm",
+  "parent": "20261229T060552Z-c03d101b"
+}

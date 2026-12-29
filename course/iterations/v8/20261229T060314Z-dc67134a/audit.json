@@ -1,0 +1,566 @@
+{
+  "goal": "Verify a UAV inspection loop with a specified winding vector around multiple targets. Bound position error and speed. If an ellipse for a missing segment could change winding, request a stored log sample at the midpoint, repeat until resolved, else defer on budget exhaustion.",
+  "queries": {
+    "geometry": "verify UAV loop",
+    "telemetry": "retrieve position error",
+    "combined": "cross-domain method"
+  },
+  "followup": {
+    "geometry": "verify UAV loop geometry",
+    "telemetry": "retrieve position error telemetry",
+    "combined": "cross-domain method geometry telemetry"
+  },
+  "records": [
+    {
+      "title": "Geometry-Guided RGB–Depth Handover for Terrain-Aware UAV Landing: A Software-in-the-Loop Study",
+      "url": "https://doi.org/10.47852/bonviewlvdc620212119",
+      "year": 2026,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "Optimized Falcon Verify on Cortex-M4 for Post-Quantum secure UAV communications",
+      "url": "https://doi.org/10.1016/j.icte.2024.11.002",
+      "year": 2025,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "UAV-GeoLoc: A Large-vocabulary Dataset and Geometry-Transformed Method for UAV Geo-Localization_supp1-3588061.avi",
+      "url": "https://doi.org/10.1109/lra.2025.3588061/mm1",
+      "year": null,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "Design–Verify–Validate Framework for Additively Manufactured Polymer Lifting Attachments in UAV Cargo Systems",
+      "url": "https://doi.org/10.3390/drones10070514",
+      "year": 2026,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "Error Separation Techniques Based on Telemetry and Tracking Data for Ballistic Missile",
+      "url": "https://doi.org/10.5772/24761",
+      "year": 2011,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "It is better to Verify: Semi-Supervised Learning with a human in the loop for large-scale NLU models",
+      "url": "https://doi.org/10.18653/v1/2021.dash-1.2",
+      "year": 2021,
+      "matches": {},
+      "domain": false,
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "UAV-Mounted Multichannel Subsurface Imaging System: Impact of Flight Path Deviations and Positioning Errors",
+      "url": "https://doi.org/10.23919/eucap68105.2026.11612640",
+      "year": 2026,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "Multi-model hypothesize-and-verify approach for incremental loop closure verification",
+      "url": "https://doi.org/10.1109/sii.2016.7844091",
+      "year": 2016,
+      "matches": {},
+      "domain": false,
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "Telemetry Error Measurements Using Pseudo-Random Signals",
+      "url": "https://doi.org/10.1109/tset.1964.4335603",
+      "year": 1964,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "Standardized Cross-Domain Telemetry Pipelines for Real-Time AI-Driven Network Control Planes",
+      "url": "https://doi.org/10.2139/ssrn.5989194",
+      "year": 2026,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "Cross-Domain Structural Validation of HIMI: Deterministic State Classification Across Marine Telemetry, Energy Infrastructure, and Global Climate Time-Series",
+      "url": "https://doi.org/10.2139/ssrn.6937258",
+      "year": 2026,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "Cross-Domain Structural Validation of HIMI: Deterministic State Classification Across Marine Telemetry, Energy Infrastructure, and Global Climate Time-Series",
+      "url": "https://doi.org/10.2139/ssrn.7263419",
+      "year": 2026,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "PATSY: THE PULSED ACOUSTIC TELEMETRY SYSTEM",
+      "url": "https://doi.org/10.25144/21996",
+      "year": 2024,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "A Method for Cross-Domain Non-Linear Approximation of Heterogeneous Cognitive Feature Spaces Based on Intelligent Mining of HCI Subject UAM Telemetry",
+      "url": "https://doi.org/10.3390/technologies0004751042",
+      "year": 2026,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "Testing the VEMCO Positioning System: spatial distribution of the probability of location and the positioning error in a reservoir",
+      "url": "https://doi.org/10.1186/2050-3385-2-1",
+      "year": 2014,
+      "matches": {},
+      "domain": false,
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "Position error in profiles retrieved from MIPAS observations with a 1-D algorithm",
+      "url": "https://doi.org/10.5194/amt-6-419-2013",
+      "year": 2013,
+      "matches": {},
+      "domain": false,
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "Figure 6: Position error for six legs.",
+      "url": "https://doi.org/10.7717/peerj-cs.2892/fig-6",
+      "year": null,
+      "matches": {},
+      "domain": false,
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "Figure 3: Position error for different Rk.",
+      "url": "https://doi.org/10.7717/peerj-cs.3040/fig-3",
+      "year": null,
+      "matches": {},
+      "domain": false,
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "Figure 11: (A) The knee joint position tracking based on RAPDC. (B) Position error of knee.",
+      "url": "https://doi.org/10.7717/peerj-cs.394/fig-11",
+      "year": null,
+      "matches": {},
+      "domain": false,
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "Figure 5: Position and attitude error norm dynamics.",
+      "url": "https://doi.org/10.7717/peerj-cs.3976/fig-5",
+      "year": null,
+      "matches": {},
+      "domain": false,
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "Position Error in VMR Profiles Retrieved from MIPAS Observations with a 1-D Algorithm",
+      "url": "https://openalex.org/W3033571199",
+      "year": 2012,
+      "matches": {},
+      "domain": false,
+      "basis": "仅标题",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "TBV Radar SLAM - trust but verify loop candidates_supp1-3268040.mp4",
+      "url": "https://doi.org/10.1109/lra.2023.3268040/mm1",
+      "year": null,
+      "matches": {},
+      "domain": false,
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "TOPOLOGICAL QUANTUM FIELD THEORIES AND GEOMETRY OF LOOP SPACES",
+      "url": "https://doi.org/10.1142/9789814536622",
+      "year": 1992,
+      "matches": {},
+      "domain": false,
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "Analysis of the Impact of Positioning Errors and the Coherence Time on the Performance of a Millimeter-Wave Freehand Imaging System",
+      "url": "https://doi.org/10.23919/eucap68105.2026.11612131",
+      "year": 2026,
+      "matches": {},
+      "domain": false,
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "Markov Chain based Method for In-Domain and Cross-Domain Sentiment Classification",
+      "url": "https://doi.org/10.5220/0005636001270137",
+      "year": 2015,
+      "matches": {},
+      "domain": false,
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "CADMorph: Geometry‑Driven Parametric CAD Editing via a Plan–Generate–Verify Loop",
+      "url": "https://doi.org/10.52202/085713-3352",
+      "year": 2025,
+      "matches": {},
+      "domain": false,
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "Domain decomposition method for simulating the cracking of cross-laminated timber structures",
+      "url": "https://doi.org/10.70675/56cb7c0czb7f0z4585z9a5az3dbc17cf115a",
+      "year": null,
+      "matches": {},
+      "domain": false,
+      "basis": "标题与摘要",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "Figure 11: Position error.",
+      "url": "https://doi.org/10.7717/peerj-cs.3040/fig-11",
+      "year": null,
+      "matches": {},
+      "domain": false,
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "Table 6: Contrasts (error rate) Simon × hand position.",
+      "url": "https://doi.org/10.7717/peerj.15286/table-6",
+      "year": null,
+      "matches": {},
+      "domain": false,
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "A Cross-Domain Graph Learning Protocol for Single-Step Molecular Geometry Refinement",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01080.s001",
+      "year": null,
+      "matches": {},
+      "domain": false,
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "Enhanced Cross-Domain Projection Based Heterogeneous Domain Adaptation Method for Cross-Domain Fault Diagnosis",
+      "url": "https://doi.org/10.1109/tim.2025.3619645",
+      "year": 2025,
+      "matches": {},
+      "domain": false,
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "An Integrated \"Error-Free\" Communication System",
+      "url": "https://doi.org/10.1109/tset.1963.4337617",
+      "year": 1963,
+      "matches": {},
+      "domain": false,
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "Error Rate of PCM-FM Using Discriminator Detection",
+      "url": "https://doi.org/10.1109/tset.1963.4337627",
+      "year": 1963,
+      "matches": {},
+      "domain": false,
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "Lithium-Ion Battery Prognostic Method with Domain Adaptation in Cross-Domain Conditions",
+      "url": "https://doi.org/10.2139/ssrn.4311228",
+      "year": 2023,
+      "matches": {},
+      "domain": false,
+      "basis": "标题与摘要",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "Using Seismic Data to Verify 3D Geometry - Some New Approaches to Field QC",
+      "url": "https://doi.org/10.3997/2214-4609.201407677",
+      "year": 1999,
+      "matches": {},
+      "domain": false,
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "Far field reconstruction from positioning errors affected plane-polar measurements: A SVD approach",
+      "url": "https://doi.org/10.1109/iceaa.2015.7297099",
+      "year": 2015,
+      "matches": {},
+      "domain": false,
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "Cross-Domain Academic Paper Recommendation Method Using Master–Slave Knowledge Graphs",
+      "url": "https://doi.org/10.2139/ssrn.4379234",
+      "year": 2023,
+      "matches": {},
+      "domain": false,
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "Cross-Domain Image Quality Assessment Method Based on Adaptive Similarity Domain Selection",
+      "url": "https://doi.org/10.2139/ssrn.5210275",
+      "year": 2025,
+      "matches": {},
+      "domain": false,
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "source": "OpenAlex",
+      "query": "verify UAV loop",
+      "errors": [
+        429,
+        429
+      ],
+      "status": "failed"
+    },
+    {
+      "source": "Crossref",
+      "query": "verify UAV loop",
+      "errors": [],
+      "status": "ok"
+    },
+    {
+      "source": "OpenAlex",
+      "query": "retrieve position error",
+      "errors": [
+        429
+      ],
+      "status": "ok"
+    },
+    {
+      "source": "Crossref",
+      "query": "retrieve position error",
+      "errors": [],
+      "status": "ok"
+    },
+    {
+      "source": "OpenAlex",
+      "query": "cross-domain method",
+      "errors": [
+        429,
+        429
+      ],
+      "status": "failed"
+    },
+    {
+      "source": "Crossref",
+      "query": "cross-domain method",
+      "errors": [],
+      "status": "ok"
+    },
+    {
+      "source": "OpenAlex",
+      "query": "verify UAV loop geometry",
+      "errors": [
+        429,
+        429
+      ],
+      "status": "failed"
+    },
+    {
+      "source": "Crossref",
+      "query": "verify UAV loop geometry",
+      "errors": [],
+      "status": "ok"
+    },
+    {
+      "source": "OpenAlex",
+      "query": "retrieve position error telemetry",
+      "errors": [
+        429,
+        429
+      ],
+      "status": "failed"
+    },
+    {
+      "source": "Crossref",
+      "query": "retrieve position error telemetry",
+      "errors": [],
+      "status": "ok"
+    },
+    {
+      "source": "OpenAlex",
+      "query": "cross-domain method geometry telemetry",
+      "errors": [
+        429,
+        429
+      ],
+      "status": "failed"
+    },
+    {
+      "source": "Crossref",
+      "query": "cross-domain method geometry telemetry",
+      "errors": [],
+      "status": "ok"
+    }
+  ],
+  "predictions": {
+    "B04": {
+      "category": "unverified",
+      "evidence": ""
+    },
+    "W18": {
+      "category": "unverified",
+      "evidence": ""
+    },
+    "R18": {
+      "category": "unverified",
+      "evidence": ""
+    },
+    "E13": {
+      "category": "unverified",
+      "evidence": ""
+    },
+    "H12": {
+      "category": "unverified",
+      "evidence": ""
+    },
+    "CN114095130B": {
+      "category": "unverified",
+      "evidence": ""
+    },
+    "CN112180955B": {
+      "category": "unverified",
+      "evidence": ""
+    },
+    "CN113112640A": {
+      "category": "unverified",
+      "evidence": ""
+    },
+    "CN120913292A": {
+      "category": "unverified",
+      "evidence": ""
+    },
+    "CN111781954A": {
+      "category": "unverified",
+      "evidence": ""
+    }
+  }
+}

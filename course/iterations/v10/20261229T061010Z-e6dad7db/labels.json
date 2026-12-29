@@ -1,0 +1,42 @@
+{
+  "B04": {
+    "category": "adaptive_winding",
+    "evidence": "Once all intervals are resolved the polygon gives the winding number."
+  },
+  "W18": {
+    "category": "multiple_targets",
+    "evidence": "Trajectories in a robot workspace use a vector of winding numbers around two obstacles to distinguish paths."
+  },
+  "R18": {
+    "category": "other",
+    "evidence": "Topological degree establishes loop existence for robot trajectories under bounded errors using proprioceptive data."
+  },
+  "E13": {
+    "category": "adaptive_winding",
+    "evidence": "The trajectory sampling rate is adapted using error ellipses and an uncertainty threshold."
+  },
+  "H12": {
+    "category": "adaptive_winding",
+    "evidence": "The objective is to reduce the number of path points while preserving homotopy relative to point obstacles."
+  },
+  "CN114095130B": {
+    "category": "other",
+    "evidence": "Ground station requests retransmission of missing UAV data packets and stops requesting when the buffer cannot supply them."
+  },
+  "CN112180955B": {
+    "category": "other",
+    "evidence": "Unresolved inspection points trigger a new inspection request and replanned flight to take another image."
+  },
+  "CN113112640A": {
+    "category": "other",
+    "evidence": "On startup, flight logs are passed to the onboard system and uploaded to a server through a streaming channel."
+  },
+  "CN120913292A": {
+    "category": "other",
+    "evidence": "Flight anomalies trigger retrieval of historical and real-time data for attribution of pilot error."
+  },
+  "CN111781954A": {
+    "category": "other",
+    "evidence": "Inspection routes are split into ordered subtasks according to waypoint counts and uploaded for execution."
+  }
+}

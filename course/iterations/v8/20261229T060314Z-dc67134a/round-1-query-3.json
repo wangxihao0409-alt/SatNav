@@ -1,0 +1,64 @@
+{
+  "source": "OpenAlex",
+  "query": "retrieve position error",
+  "errors": [
+    429
+  ],
+  "status": "ok",
+  "hits": [
+    {
+      "title": "Position error in profiles retrieved from MIPAS observations with a 1-D algorithm",
+      "url": "https://doi.org/10.5194/amt-6-419-2013",
+      "year": 2013,
+      "matches": {},
+      "domain": false,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Position Error in VMR Profiles Retrieved from MIPAS Observations with a 1-D Algorithm",
+      "url": "https://openalex.org/W3033571199",
+      "year": 2012,
+      "matches": {},
+      "domain": false,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Analysis of the Impact of Positioning Errors and the Coherence Time on the Performance of a Millimeter-Wave Freehand Imaging System",
+      "url": "https://doi.org/10.23919/eucap68105.2026.11612131",
+      "year": 2026,
+      "matches": {},
+      "domain": false,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "UAV-Mounted Multichannel Subsurface Imaging System: Impact of Flight Path Deviations and Positioning Errors",
+      "url": "https://doi.org/10.23919/eucap68105.2026.11612640",
+      "year": 2026,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Far field reconstruction from positioning errors affected plane-polar measurements: A SVD approach",
+      "url": "https://doi.org/10.1109/iceaa.2015.7297099",
+      "year": 2015,
+      "matches": {},
+      "domain": false,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Testing the VEMCO Positioning System: spatial distribution of the probability of location and the positioning error in a reservoir",
+      "url": "https://doi.org/10.1186/2050-3385-2-1",
+      "year": 2014,
+      "matches": {},
+      "domain": false,
+      "basis": "标题与摘要",
+      "sources": []
+    }
+  ]
+}

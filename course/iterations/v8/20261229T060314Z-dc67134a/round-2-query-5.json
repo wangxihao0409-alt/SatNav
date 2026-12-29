@@ -1,0 +1,10 @@
+{
+  "source": "OpenAlex",
+  "query": "cross-domain method geometry telemetry",
+  "errors": [
+    429,
+    429
+  ],
+  "status": "failed",
+  "hits": []
+}

@@ -7,7 +7,9 @@ echo 3. Background literature and patent notes
 echo 4. Search patents and inspect claims
 echo 5. CPU semantic ranking - downloads MiniLM on first use
 echo 6. Open interactive evidence desk - no installation needed
-choice /c 123456 /n /m "Select 1-6: "
+echo 7. Local Qwen with live paper search - first run downloads about 1.2 GB
+echo 8. Local Qwen only - requires cached model and runtime
+choice /c 12345678 /n /m "Select 1-8: "
 set "MODE=%ERRORLEVEL%"
 if "%MODE%"=="6" (
   start "" "%CD%\course\iterations\v7\20261228T164305Z-3779eedc\review.html"
@@ -21,12 +23,20 @@ if errorlevel 1 (
   pause
   exit /b 1
 )
+if "%MODE%"=="7" goto llmlive
+if "%MODE%"=="8" goto llm
 if "%MODE%"=="5" goto semantic
 if "%MODE%"=="4" goto patents
 if "%MODE%"=="3" goto seed
 if "%MODE%"=="2" goto replay
 if not "%MODE%"=="1" exit /b 1
 "%PY%" -X utf8 course\agent.py --online
+goto done
+:llmlive
+"%PY%" -X utf8 course\agent.py --llm --download-llm --search-live
+goto done
+:llm
+"%PY%" -X utf8 course\agent.py --llm
 goto done
 :patents
 "%PY%" -X utf8 course\agent.py --patents

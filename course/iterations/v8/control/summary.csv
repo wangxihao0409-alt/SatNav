@@ -1,0 +1,10 @@
+group,method,reads,pass,fail,review
+original,midpoint,50,21,0,0
+original,baran_discrete,49,21,0,0
+original,joint,49,21,0,0
+full,midpoint,130,63,0,0
+full,baran_discrete,129,63,0,0
+full,joint,129,63,0,0
+reverse,midpoint,130,0,63,0
+reverse,baran_discrete,129,0,63,0
+reverse,joint,129,0,63,0

@@ -1,0 +1,13 @@
+{
+  "content": "{\n  \"category\": \"other\",\n  \"evidence\": \"trajectory sampling rate is adapted using error ellipses and an uncertainty threshold\"\n}",
+  "model": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+  "finish": "stop",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 128,
+    "total_tokens": 163,
+    "prompt_tokens_details": {
+      "cached_tokens": 107
+    }
+  }
+}

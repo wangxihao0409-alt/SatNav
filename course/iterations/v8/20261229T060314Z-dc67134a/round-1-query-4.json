@@ -1,0 +1,62 @@
+{
+  "source": "Crossref",
+  "query": "retrieve position error",
+  "errors": [],
+  "status": "ok",
+  "hits": [
+    {
+      "title": "Figure 11: Position error.",
+      "url": "https://doi.org/10.7717/peerj-cs.3040/fig-11",
+      "year": null,
+      "matches": {},
+      "domain": false,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Figure 6: Position error for six legs.",
+      "url": "https://doi.org/10.7717/peerj-cs.2892/fig-6",
+      "year": null,
+      "matches": {},
+      "domain": false,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Figure 3: Position error for different Rk.",
+      "url": "https://doi.org/10.7717/peerj-cs.3040/fig-3",
+      "year": null,
+      "matches": {},
+      "domain": false,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Table 6: Contrasts (error rate) Simon × hand position.",
+      "url": "https://doi.org/10.7717/peerj.15286/table-6",
+      "year": null,
+      "matches": {},
+      "domain": false,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Figure 5: Position and attitude error norm dynamics.",
+      "url": "https://doi.org/10.7717/peerj-cs.3976/fig-5",
+      "year": null,
+      "matches": {},
+      "domain": false,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Figure 11: (A) The knee joint position tracking based on RAPDC. (B) Position error of knee.",
+      "url": "https://doi.org/10.7717/peerj-cs.394/fig-11",
+      "year": null,
+      "matches": {},
+      "domain": false,
+      "basis": "仅标题",
+      "sources": []
+    }
+  ]
+}

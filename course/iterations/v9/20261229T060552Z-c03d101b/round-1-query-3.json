@@ -1,0 +1,72 @@
+{
+  "source": "OpenAlex",
+  "query": "UAV selective retransmission",
+  "errors": [],
+  "status": "ok",
+  "hits": [
+    {
+      "title": "Selective Early Retransmissions Based on Channel Classification for UAV Control Link",
+      "url": "https://doi.org/10.1109/pimrc59610.2024.10817360",
+      "year": 2024,
+      "matches": {
+        "补查": "Retransmissions"
+      },
+      "domain": true,
+      "excerpt": "be suitably set. In particular, packet retransmission can significantly improve the reliability but risks compromising latency requirements. In",
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Reliable and energy-efficient UAV-assisted air-to-ground transmission: Design, modeling and analysis",
+      "url": "https://doi.org/10.1016/j.comcom.2023.03.019",
+      "year": 2023,
+      "matches": {},
+      "domain": true,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "A Survey of Channel Modeling for UAV Communications",
+      "url": "https://doi.org/10.1109/comst.2018.2856587",
+      "year": 2018,
+      "matches": {},
+      "domain": true,
+      "excerpt": "Unmanned aerial vehicles (UAVs) have attracted great interest in rapid deployment for both civil and military applications. UAV",
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Energy-Calibrated Task-Oriented Communication for Cooperative Multi-UAV Edge Inference",
+      "url": "https://doi.org/10.1109/lwc.2026.3762316",
+      "year": 2026,
+      "matches": {
+        "补查": "selective retransmission"
+      },
+      "domain": true,
+      "excerpt": "observations. We further develop a selective retransmission strategy to progressively refine unreliable semantic features by requesting additional transmissions",
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "A Survey on Spectrum Management for Unmanned Aerial Vehicles (UAVs)",
+      "url": "https://doi.org/10.1109/access.2021.3138048",
+      "year": 2021,
+      "matches": {},
+      "domain": true,
+      "excerpt": "nature of UAV networks that require adaptive spectrum decisions and robust schemes that provide seamless and reliable services.",
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "A novel federated learning-based IDS for enhancing UAVs privacy and security",
+      "url": "https://doi.org/10.1016/j.iot.2025.101592",
+      "year": 2025,
+      "matches": {},
+      "domain": true,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": []
+    }
+  ]
+}

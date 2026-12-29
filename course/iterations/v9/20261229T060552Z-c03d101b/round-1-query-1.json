@@ -1,0 +1,82 @@
+{
+  "source": "OpenAlex",
+  "query": "winding number Lipschitz",
+  "errors": [
+    429
+  ],
+  "status": "ok",
+  "hits": [
+    {
+      "title": "Finding the number of roots of a polynomial in a plane region using the winding number",
+      "url": "https://doi.org/10.1016/j.camwa.2013.11.013",
+      "year": 2013,
+      "matches": {
+        "绕向": "winding number"
+      },
+      "domain": false,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "**Winding number forces universal synchronisation**",
+      "url": "https://doi.org/10.48550/arxiv.2610.15686",
+      "year": 2026,
+      "matches": {
+        "绕向": "Winding number"
+      },
+      "domain": false,
+      "excerpt": "rates. The mechanism is topological: the winding of the asymptotic phase gradient forces phase advances and delays, and",
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Adaptive algorithms for problems involving black-box Lipschitz functions",
+      "url": "https://openalex.org/W1587715662",
+      "year": 2004,
+      "matches": {
+        "绕向": "winding number"
+      },
+      "domain": false,
+      "excerpt": "at a given point) for a Lipschitz function with a known Lipschitz constant. We consider queries that can",
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "A sharp winding bound for free-centre Föppl–von Kármán cones",
+      "url": "https://doi.org/10.5281/zenodo.25672120",
+      "year": 2026,
+      "matches": {
+        "绕向": "winding number"
+      },
+      "domain": false,
+      "excerpt": "conical clamp on a bounded planar Lipschitz domain containing the origin, we prove liminf_{h->0} m_h / (h^2 log(1/h))",
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "Winding Number, Density of States, and Acceleration",
+      "url": "https://doi.org/10.1093/imrn/rnae018",
+      "year": 2024,
+      "matches": {
+        "绕向": "Winding Number"
+      },
+      "domain": false,
+      "excerpt": "Winding number and density of states are two fundamental physical quantities for non-self-adjoint quasi-periodic Schrödinger operators, which reflect",
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "On Numerical Evaluation of the Winding Number of a Plane Vector Field",
+      "url": "https://openalex.org/W2272214232",
+      "year": 2000,
+      "matches": {
+        "绕向": "Winding Number"
+      },
+      "domain": false,
+      "excerpt": "numerically evaluating line integrals of continuous Lipschitzian functions.",
+      "basis": "标题与摘要",
+      "sources": []
+    }
+  ]
+}

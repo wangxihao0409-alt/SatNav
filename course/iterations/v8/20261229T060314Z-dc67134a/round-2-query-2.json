@@ -1,0 +1,62 @@
+{
+  "source": "Crossref",
+  "query": "verify UAV loop geometry",
+  "errors": [],
+  "status": "ok",
+  "hits": [
+    {
+      "title": "CADMorph: Geometry‑Driven Parametric CAD Editing via a Plan–Generate–Verify Loop",
+      "url": "https://doi.org/10.52202/085713-3352",
+      "year": 2025,
+      "matches": {},
+      "domain": false,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "TBV Radar SLAM - trust but verify loop candidates_supp1-3268040.mp4",
+      "url": "https://doi.org/10.1109/lra.2023.3268040/mm1",
+      "year": null,
+      "matches": {},
+      "domain": false,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Geometry-Guided RGB–Depth Handover for Terrain-Aware UAV Landing: A Software-in-the-Loop Study",
+      "url": "https://doi.org/10.47852/bonviewlvdc620212119",
+      "year": 2026,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "TOPOLOGICAL QUANTUM FIELD THEORIES AND GEOMETRY OF LOOP SPACES",
+      "url": "https://doi.org/10.1142/9789814536622",
+      "year": 1992,
+      "matches": {},
+      "domain": false,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Using Seismic Data to Verify 3D Geometry - Some New Approaches to Field QC",
+      "url": "https://doi.org/10.3997/2214-4609.201407677",
+      "year": 1999,
+      "matches": {},
+      "domain": false,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "UAV-GeoLoc: A Large-vocabulary Dataset and Geometry-Transformed Method for UAV Geo-Localization_supp1-3588061.avi",
+      "url": "https://doi.org/10.1109/lra.2025.3588061/mm1",
+      "year": null,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": []
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SatNav 论文与专利复核</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#142d40;background:#f5f7f7;font:16px/1.6 "Microsoft YaHei",sans-serif}
+main,header>div{width:min(1140px,93vw);margin:auto}header{background:#123044;color:white;padding:28px 0}
+h1{margin:0 0 8px;font-size:30px}header span{color:#8be4cf}p{margin:6px 0 10px}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 12px}input,button,textarea,select,label.load{border:1px solid #aabac0;background:white;color:inherit;padding:9px 12px;border-radius:5px;font:inherit}
+button,label.load,select{cursor:pointer}button{background:#007160;color:white;border-color:#007160}
+input{flex:1;min-width:160px}section{background:white;padding:22px;border-top:1px solid #d8e1e4;display:grid;grid-template-columns:1.6fr 1fr;gap:25px}
+a{font-weight:bold;font-size:18px;color:#005c56;overflow-wrap:anywhere;text-decoration:none}a:hover{text-decoration:underline}
+aside select,textarea{width:100%}textarea{margin-top:9px;min-height:74px;resize:vertical}
+small,#summary{color:#4f6675}#summary{margin:10px 0}#feedback{color:#94600f}strong{color:#007160}footer{padding:22px 0}
+@media(max-width:730px){section{grid-template-columns:1fr;gap:6px}h1{font-size:24px}}
+</style>
+<header><div><h1>SatNav 论文与专利复核</h1><span id="counts"></span>
+<p>核查技术触发条件、补读位置与停止条件是否同时出现。点击题名查看原文。</p></div></header>
+<main><div class="tools">
+<input type="search" id="query" placeholder="搜索题名、公开号、命中词或笔记" aria-label="搜索">
+<select id="kind" aria-label="类型"><option value="">全部资料</option><option>论文</option><option>专利</option></select>
+<select id="topic" aria-label="方向"><option value="">全部方向</option></select>
+<select id="state" aria-label="结论"><option value="">全部结论</option></select>
+<button id="save">导出复核记录</button><label class="load">导入记录<input hidden type="file" accept=".json" id="load"></label></div>
+<small>笔记只保存在当前页面，关闭前请导出。系统核读摘要与个人结论分别记录。自动请求失败不等于无相关技术。</small>
+<div id="feedback" role="status"></div><div id="summary"></div><div id="list"></div>
+<footer>关键词和语义相似度只用于安排阅读顺序。标记“高度相关”时，请记录具体章节、权项及公开日期。</footer></main>
+<script type="application/json" id="records">__RECORDS__</script>
+<script>
+const $=id=>document.getElementById(id),rows=JSON.parse($("records").textContent)
+const choices=["待核查","高度相关","部分重合","低相关","证据不足"]
+let notes=new Map(),unsaved=false
+choices.forEach(s=>$("state").add(new Option(s,s)))
+for(const s of new Set(rows.map(r=>r.topic)))$("topic").add(new Option(s,s))
+function stats(){
+ const n=rows.filter(r=>r.kind==="论文").length
+ $("counts").textContent=n+" 篇论文　"+(rows.length-n)+" 件专利　"+[...notes.values()].filter(x=>x.state!==choices[0]).length+" 条已标记"
+}
+function element(parent,tag,str){const el=document.createElement(tag);el.textContent=str;parent.append(el);return el}
+function show(){
+ stats();$("list").replaceChildren();let total=0
+ for(const r of rows){
+  const entry=notes.get(r.key)||{state:choices[0],note:""}
+  if(["kind","topic"].some(k=>$(k).value&&r[k]!==$(k).value))continue
+  if($("state").value&&entry.state!==$("state").value)continue
+  if(![r.title,r.info,r.checked,r.topic,entry.note].join(" ").toLowerCase().includes($("query").value.trim().toLowerCase()))continue
+  total++
+  const section=element($("list"),"section",""),body=element(section,"div","")
+  element(body,"strong",r.kind+"　"+r.topic)
+  const a=element(element(body,"p",""),"a",r.title);a.href=r.url;a.target="_blank";a.rel="noopener noreferrer"
+  element(body,"small",r.info)
+  if(r.checked)element(body,"p","原文核读　"+r.checked)
+  const aside=element(section,"aside",""),sel=element(aside,"select","")
+  choices.forEach(s=>sel.add(new Option(s,s)));sel.value=entry.state;sel.ariaLabel="相关性"
+  const t=element(aside,"textarea","");t.value=entry.note;t.placeholder="记录原文位置、相同点和差异";t.ariaLabel="复核笔记"
+  sel.onchange=t.oninput=()=>{unsaved=true;notes.set(r.key,{state:sel.value,note:t.value});stats();$("feedback").textContent="还有未导出的修改"}
+ }
+ $("summary").textContent="显示 "+total+" / "+rows.length+" 条"
+}
+for(const k of ["query","kind","topic","state"])$(k).oninput=show
+$("save").onclick=()=>{
+ const data={version:1,items:[...notes].map(([key,v])=>({key,...v}))}
+ const url=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:"application/json"}))
+ const a=document.createElement("a");a.href=url;a.download="SatNav-review-"+Date.now()+".json";a.click()
+ setTimeout(()=>URL.revokeObjectURL(url),5000);unsaved=false;$("feedback").textContent="已请求导出 "+notes.size+" 条记录，请确认下载完成。"
+}
+$("load").onchange=async e=>{
+ try{
+  const d=JSON.parse(await e.target.files[0].text())
+  if(d.version!==1||!Array.isArray(d.items))throw Error()
+  const next=new Map(notes);let added=0
+  for(const v of d.items){
+   if(!choices.includes(v.state)||typeof v.note!=="string")throw Error()
+   if(!next.has(v.key)&&rows.some(r=>r.key===v.key)){next.set(v.key,v);added++}
+  }
+  notes=next;show();$("feedback").textContent="已导入 "+added+" 条，跳过重复或未匹配的记录。"
+ }catch{$("feedback").textContent="无法识别该文件，已保留原笔记。"}
+ e.target.value=""
+}
+window.onbeforeunload=e=>{if(unsaved){e.preventDefault();e.returnValue=""}}
+show()
+</script></html>

@@ -1,0 +1,5 @@
+{
+  "geometry": "winding number adaptive sampling",
+  "telemetry": "drone flight log retrieval",
+  "combined": "homotopy trajectory uncertainty"
+}

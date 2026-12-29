@@ -1,0 +1,78 @@
+{
+  "source": "Crossref",
+  "query": "homotopy trajectory uncertainty",
+  "errors": [
+    429
+  ],
+  "status": "ok",
+  "hits": [
+    {
+      "title": "Homotopy method for optimal control of linear systems with parameter uncertainty",
+      "url": "https://doi.org/10.17918/00008173",
+      "year": null,
+      "matches": {
+        "绕向": "Homotopy"
+      },
+      "domain": false,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Trajectory optimization under uncertainty for autonomous vehicles",
+      "url": "https://doi.org/10.70675/2a7d2c9fz08c8z439fza245zb84ef5c3c479",
+      "year": null,
+      "matches": {},
+      "domain": true,
+      "excerpt": "Optimisation sous incertitude de trajectoires pour le véhicule autonome Des progrès significatifs ont été réalisés dans le domaine",
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "A Second-Order Gradient Solver using a Homotopy Method for Space Trajectory Problems",
+      "url": "https://doi.org/10.2514/6.2010-7827",
+      "year": 2010,
+      "matches": {
+        "绕向": "Homotopy"
+      },
+      "domain": true,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Uncertainty-Aware Trajectory Planning: Using Uncertainty Quantification and Propagation in Traversability Prediction of Planetary Rovers_supp1-3341289.pdf",
+      "url": "https://doi.org/10.1109/mra.2023.3341289/mm1",
+      "year": null,
+      "matches": {},
+      "domain": true,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Strategic 4D Trajectory Deconfliction Considering Trajectory Uncertainty",
+      "url": "https://doi.org/10.1061/9780784481523.243",
+      "year": 2018,
+      "matches": {
+        "缺测": "Trajectory Uncertainty"
+      },
+      "domain": true,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Trajectory-based operations — Robust planning under trajectory uncertainty",
+      "url": "https://doi.org/10.1109/dasc.2016.7778019",
+      "year": 2016,
+      "matches": {
+        "缺测": "trajectory uncertainty"
+      },
+      "domain": true,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": []
+    }
+  ]
+}

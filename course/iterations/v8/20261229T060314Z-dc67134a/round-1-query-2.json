@@ -1,0 +1,62 @@
+{
+  "source": "Crossref",
+  "query": "verify UAV loop",
+  "errors": [],
+  "status": "ok",
+  "hits": [
+    {
+      "title": "TBV Radar SLAM - trust but verify loop candidates_supp1-3268040.mp4",
+      "url": "https://doi.org/10.1109/lra.2023.3268040/mm1",
+      "year": null,
+      "matches": {},
+      "domain": false,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Multi-model hypothesize-and-verify approach for incremental loop closure verification",
+      "url": "https://doi.org/10.1109/sii.2016.7844091",
+      "year": 2016,
+      "matches": {},
+      "domain": false,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "It is better to Verify: Semi-Supervised Learning with a human in the loop for large-scale NLU models",
+      "url": "https://doi.org/10.18653/v1/2021.dash-1.2",
+      "year": 2021,
+      "matches": {},
+      "domain": false,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Optimized Falcon Verify on Cortex-M4 for Post-Quantum secure UAV communications",
+      "url": "https://doi.org/10.1016/j.icte.2024.11.002",
+      "year": 2025,
+      "matches": {},
+      "domain": true,
+      "basis": "仅标题",
+      "sources": []
+    },
+    {
+      "title": "Design–Verify–Validate Framework for Additively Manufactured Polymer Lifting Attachments in UAV Cargo Systems",
+      "url": "https://doi.org/10.3390/drones10070514",
+      "year": 2026,
+      "matches": {},
+      "domain": true,
+      "basis": "标题与摘要",
+      "sources": []
+    },
+    {
+      "title": "CADMorph: Geometry‑Driven Parametric CAD Editing via a Plan–Generate–Verify Loop",
+      "url": "https://doi.org/10.52202/085713-3352",
+      "year": 2025,
+      "matches": {},
+      "domain": false,
+      "basis": "仅标题",
+      "sources": []
+    }
+  ]
+}

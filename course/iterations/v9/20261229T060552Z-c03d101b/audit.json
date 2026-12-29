@@ -1,0 +1,1030 @@
+{
+  "goal": "Verify a UAV inspection loop with a specified winding vector around multiple targets. Bound position error and speed. If an ellipse for a missing segment could change winding, request a stored log sample at the midpoint, repeat until resolved, else defer on budget exhaustion.",
+  "queries": {
+    "geometry": "winding number Lipschitz",
+    "telemetry": "UAV selective retransmission",
+    "combined": "winding number robot trajectory"
+  },
+  "followup": {
+    "geometry": "winding number adaptive sampling",
+    "telemetry": "drone flight log retrieval",
+    "combined": "homotopy trajectory uncertainty"
+  },
+  "records": [
+    {
+      "title": "A Unified Closed-Loop Motion Planning Approach For An I-AUV In Cluttered Environment With Localization Uncertainty",
+      "url": "https://doi.org/10.1109/icra.2019.8794300",
+      "year": 2019,
+      "matches": {
+        "绕向": "homotopy"
+      },
+      "domain": true,
+      "excerpt": "in a cluttered environment with localization uncertainty. With the uncertainty being propagated by an information filter, a trajectory",
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "Symmetry-Breaking in Multi-Agent Navigation: Winding Number-Aware MPC with a Learned Topological Strategy",
+      "url": "https://doi.org/10.1109/iros61738.2026.11776354",
+      "year": 2026,
+      "matches": {
+        "绕向": "Winding Number"
+      },
+      "domain": true,
+      "excerpt": "strategies via a topological invariant, the winding number, and learns such strategies through reinforcement learning. The learning-based Planner",
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "Energy-Calibrated Task-Oriented Communication for Cooperative Multi-UAV Edge Inference",
+      "url": "https://doi.org/10.1109/lwc.2026.3762316",
+      "year": 2026,
+      "matches": {
+        "补查": "selective retransmission"
+      },
+      "domain": true,
+      "excerpt": "observations. We further develop a selective retransmission strategy to progressively refine unreliable semantic features by requesting additional transmissions",
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "Selective Early Retransmissions Based on Channel Classification for UAV Control Link",
+      "url": "https://doi.org/10.1109/pimrc59610.2024.10817360",
+      "year": 2024,
+      "matches": {
+        "补查": "Retransmissions"
+      },
+      "domain": true,
+      "excerpt": "be suitably set. In particular, packet retransmission can significantly improve the reliability but risks compromising latency requirements. In",
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "Neural Quadrature Rule and Autoregressive Adaptive Sampling",
+      "url": "https://doi.org/10.1145/3811318",
+      "year": 2026,
+      "matches": {
+        "绕向": "winding number",
+        "补查": "Adaptive Sampling"
+      },
+      "domain": false,
+      "excerpt": "diverse applications in lighting, transmittance, generalized winding number, and walk-on-spheres, spanning both linear and nonlinear cases, and a",
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "Homotopy Route Generation Model for Robust Trajectory Planning",
+      "url": "https://doi.org/10.1007/978-4-431-56423-2_4",
+      "year": 2017,
+      "matches": {
+        "绕向": "Homotopy"
+      },
+      "domain": true,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "Three-stage homotopy approach for asteroid landing desensitized trajectory optimization initialized via quadratic programming",
+      "url": "https://doi.org/10.1016/j.asr.2025.11.117",
+      "year": 2025,
+      "matches": {
+        "绕向": "homotopy"
+      },
+      "domain": true,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "Topological Trajectory Prediction with Homotopy Classes",
+      "url": "https://doi.org/10.1109/icra48891.2023.10160250",
+      "year": 2023,
+      "matches": {
+        "绕向": "Homotopy"
+      },
+      "domain": true,
+      "excerpt": "of trajectories under consideration, we utilise homotopy classes to partition the space into countably many mathematically equivalent classes.",
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "UAV trajectory design based on retransmission",
+      "url": "https://doi.org/10.1117/12.2685480",
+      "year": 2023,
+      "matches": {
+        "补查": "retransmission"
+      },
+      "domain": true,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "A Second-Order Gradient Solver using a Homotopy Method for Space Trajectory Problems",
+      "url": "https://doi.org/10.2514/6.2010-7827",
+      "year": 2010,
+      "matches": {
+        "绕向": "Homotopy"
+      },
+      "domain": true,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "Angles, Logarithms, and the Winding Number",
+      "url": "https://doi.org/10.1017/9781108505468.010",
+      "year": 2018,
+      "matches": {
+        "绕向": "Winding Number"
+      },
+      "domain": false,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "Angles, logarithms, and the winding number",
+      "url": "https://doi.org/10.1017/cbo9781139171632.009",
+      "year": 1983,
+      "matches": {
+        "绕向": "winding number"
+      },
+      "domain": false,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "Strategic 4D Trajectory Deconfliction Considering Trajectory Uncertainty",
+      "url": "https://doi.org/10.1061/9780784481523.243",
+      "year": 2018,
+      "matches": {
+        "缺测": "Trajectory Uncertainty"
+      },
+      "domain": true,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "Integrals and the winding number",
+      "url": "https://doi.org/10.1090/stml/076/05",
+      "year": 2015,
+      "matches": {
+        "绕向": "winding number"
+      },
+      "domain": false,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "Real-space representation of the winding number for a one-dimensional chiral-symmetric topological insulator",
+      "url": "https://doi.org/10.1103/physrevb.103.224208",
+      "year": 2021,
+      "matches": {
+        "绕向": "winding number"
+      },
+      "domain": false,
+      "excerpt": "The winding number has been widely used as an invariant for diagnosing topological phases in one-dimensional chiral-symmetric systems.",
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "Aircraft trajectory planning under wind uncertainties",
+      "url": "https://doi.org/10.1109/dasc.2016.7777955",
+      "year": 2016,
+      "matches": {
+        "绕向": "homotopy"
+      },
+      "domain": true,
+      "excerpt": "planning is difficult due to the uncertainties linked to wind data. Based on the current weather situation, weather",
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "Trajectory-based operations — Robust planning under trajectory uncertainty",
+      "url": "https://doi.org/10.1109/dasc.2016.7778019",
+      "year": 2016,
+      "matches": {
+        "缺测": "trajectory uncertainty"
+      },
+      "domain": true,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "Homotopy-Aware Corridor Generation Without Predefined Reference Paths",
+      "url": "https://doi.org/10.1109/lra.2026.3723318",
+      "year": 2026,
+      "matches": {
+        "绕向": "Homotopy"
+      },
+      "domain": true,
+      "excerpt": "corridor geometry and implicitly limit the homotopy classes that can be explored. We propose a reference-path-free corridor generation",
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "Error-Bounded Adaptive Generalized Winding Number Evaluation for B-Reps_supp1-3744785.pdf",
+      "url": "https://doi.org/10.1109/tvcg.2026.3744785/mm1",
+      "year": null,
+      "matches": {
+        "绕向": "Winding Number"
+      },
+      "domain": false,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "A sharp winding bound for free-centre Föppl–von Kármán cones",
+      "url": "https://doi.org/10.5281/zenodo.25672120",
+      "year": 2026,
+      "matches": {
+        "绕向": "winding number"
+      },
+      "domain": false,
+      "excerpt": "conical clamp on a bounded planar Lipschitz domain containing the origin, we prove liminf_{h->0} m_h / (h^2 log(1/h))",
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "On Numerical Evaluation of the Winding Number of a Plane Vector Field",
+      "url": "https://openalex.org/W2272214232",
+      "year": 2000,
+      "matches": {
+        "绕向": "Winding Number"
+      },
+      "domain": false,
+      "excerpt": "numerically evaluating line integrals of continuous Lipschitzian functions.",
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "Finding the number of roots of a polynomial in a plane region using the winding number",
+      "url": "https://doi.org/10.1016/j.camwa.2013.11.013",
+      "year": 2013,
+      "matches": {
+        "绕向": "winding number"
+      },
+      "domain": false,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "Influence of winding speed and winding trajectory on tension in robotized filament winding of full section parts",
+      "url": "https://doi.org/10.1016/j.compscitech.2005.01.007",
+      "year": 2005,
+      "matches": {},
+      "domain": true,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "Vinnicombe's winding number condition is not transitive: Impacts for adaptive control",
+      "url": "https://doi.org/10.1016/s1474-6670(17)31565-3",
+      "year": 2004,
+      "matches": {
+        "绕向": "winding number"
+      },
+      "domain": false,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "The winding number",
+      "url": "https://doi.org/10.1090/stml/076/03",
+      "year": 2015,
+      "matches": {
+        "绕向": "winding number"
+      },
+      "domain": false,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "Winding Number, Density of States, and Acceleration",
+      "url": "https://doi.org/10.1093/imrn/rnae018",
+      "year": 2024,
+      "matches": {
+        "绕向": "Winding Number"
+      },
+      "domain": false,
+      "excerpt": "Winding number and density of states are two fundamental physical quantities for non-self-adjoint quasi-periodic Schrödinger operators, which reflect",
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "A performance analysis of selective-repeat ARQ with multicopy retransmission",
+      "url": "https://doi.org/10.1109/icupc.1995.496944",
+      "year": null,
+      "matches": {
+        "补查": "retransmission"
+      },
+      "domain": false,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "Design Choices for Selective-Repeat Retransmission Protocols",
+      "url": "https://doi.org/10.1109/tcom.1981.1095078",
+      "year": 1981,
+      "matches": {
+        "补查": "Retransmission"
+      },
+      "domain": false,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "Homotopy method for optimal control of linear systems with parameter uncertainty",
+      "url": "https://doi.org/10.17918/00008173",
+      "year": null,
+      "matches": {
+        "绕向": "Homotopy"
+      },
+      "domain": false,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "Multi-Functional Autonomous Power Line Retrieval Drone with In-Flight Charging for Enhanced Emergency Response and Smart City Applications",
+      "url": "https://doi.org/10.2514/6.2024-85684",
+      "year": 2024,
+      "matches": {},
+      "domain": true,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "A Non-Geodesic Trajectory Design Method and Its Post-Processing for Robotic Filament Winding of Composite Tee Pipes",
+      "url": "https://doi.org/10.3390/ma14040847",
+      "year": 2021,
+      "matches": {},
+      "domain": true,
+      "excerpt": "and civilian fields. The robotic filament winding technology is suitable for forming complex shape parts. This paper aims",
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "Linking number (L; topological winding number, α)",
+      "url": "https://doi.org/10.1002/9783527678679.dg06867",
+      "year": 2015,
+      "matches": {
+        "绕向": "winding number"
+      },
+      "domain": false,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "Trajectory Planning for Winding Process of Small-Sized Motor Stator Winding Robot",
+      "url": "https://doi.org/10.1007/978-981-32-9941-2_91",
+      "year": 2019,
+      "matches": {},
+      "domain": true,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "Reliable and energy-efficient UAV-assisted air-to-ground transmission: Design, modeling and analysis",
+      "url": "https://doi.org/10.1016/j.comcom.2023.03.019",
+      "year": 2023,
+      "matches": {},
+      "domain": true,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "A novel federated learning-based IDS for enhancing UAVs privacy and security",
+      "url": "https://doi.org/10.1016/j.iot.2025.101592",
+      "year": 2025,
+      "matches": {},
+      "domain": true,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "Autonomous drone system with integrated vision-based control for marine buoy retrieval",
+      "url": "https://doi.org/10.1051/matecconf/202541710003",
+      "year": 2025,
+      "matches": {},
+      "domain": true,
+      "excerpt": "Retrieving marine drifter buoys is often resource-intensive, requiring vessels and personnel to locate and recover floating sensors manually.",
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "Motion and Trajectory Planning and Simulation of a High Frequency Transformer Winding Robot Pose",
+      "url": "https://doi.org/10.1088/1742-6596/2501/1/012044",
+      "year": 2023,
+      "matches": {},
+      "domain": true,
+      "excerpt": "the fast and agile performance of winding knots in the system operation platform is crucial to the production",
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "Drone Flight Log Forensics with BERT-based Entity Recognition",
+      "url": "https://doi.org/10.1109/asiancomnet68615.2025.11579570",
+      "year": 2025,
+      "matches": {},
+      "domain": true,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "A Survey of Channel Modeling for UAV Communications",
+      "url": "https://doi.org/10.1109/comst.2018.2856587",
+      "year": 2018,
+      "matches": {},
+      "domain": true,
+      "excerpt": "Unmanned aerial vehicles (UAVs) have attracted great interest in rapid deployment for both civil and military applications. UAV",
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "Analysis of Selective Retransmission Techniques for Differentially Encoded Data",
+      "url": "https://doi.org/10.1109/icc.2009.5198746",
+      "year": 2009,
+      "matches": {
+        "补查": "Selective Retransmission"
+      },
+      "domain": false,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "NURBS based trajectory generation for an industrial five axis needle winding robot",
+      "url": "https://doi.org/10.1109/iccar.2018.8384640",
+      "year": 2018,
+      "matches": {},
+      "domain": true,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "Consideration of SCTP selective retransmission under the endpoints time non-synchronization",
+      "url": "https://doi.org/10.1109/isac.2010.5671370",
+      "year": 2010,
+      "matches": {
+        "补查": "selective retransmission"
+      },
+      "domain": false,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "TFRC and RTT thresholds interdependence in a selective retransmission scheme",
+      "url": "https://doi.org/10.1109/iscc.2009.5202239",
+      "year": 2009,
+      "matches": {
+        "补查": "selective retransmission"
+      },
+      "domain": false,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "Need for Adaptive Sampling",
+      "url": "https://doi.org/10.1201/b15675-5",
+      "year": 2014,
+      "matches": {
+        "补查": "Adaptive Sampling"
+      },
+      "domain": false,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "A Confidence-Aware Multi-Layer Framework for Drone Forensic Inference Using Heterogeneous Digital Evidence Sources and Flight Logs Analysis",
+      "url": "https://doi.org/10.14569/ijacsa.2026.0170202",
+      "year": 2026,
+      "matches": {},
+      "domain": true,
+      "excerpt": "insufficient attention has been given to uncertainty modelling and confidence quantification in forensic inference. This study addresses this",
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "A Metamorphic Artificial Age Score (AAS) Decision-Support Prototype for Flight-Log-Based Drone Propeller Health Monitoring",
+      "url": "https://doi.org/10.21203/rs.3.rs-9907110/v1",
+      "year": 2026,
+      "matches": {},
+      "domain": true,
+      "excerpt": "Abstract Drone propeller faults can create safety and reliability risks when their effects are distributed across multiple flight-log",
+      "basis": "标题与摘要",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "Beyond Flight: Enhancing the Internet of Drones with Blockchain Technologies",
+      "url": "https://doi.org/10.3390/drones8060219",
+      "year": 2024,
+      "matches": {},
+      "domain": true,
+      "excerpt": "The Internet of Drones (IoD) is a decentralized network linking drones’ access to controlled airspace, providing high adaptability",
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "Drone Forensics: Investigating the Challenges and Solutions in the Age of UAVs",
+      "url": "https://doi.org/10.46254/in04.20240186",
+      "year": 2024,
+      "matches": {},
+      "domain": true,
+      "excerpt": "nature of these devices, including data retrieval, analysis of flight logs, and evidence preservation. This paper explores the",
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "**Winding number forces universal synchronisation**",
+      "url": "https://doi.org/10.48550/arxiv.2610.15686",
+      "year": 2026,
+      "matches": {
+        "绕向": "Winding number"
+      },
+      "domain": false,
+      "excerpt": "rates. The mechanism is topological: the winding of the asymptotic phase gradient forces phase advances and delays, and",
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "Figure 2: Drone flight protocols for the three drone approach tests.",
+      "url": "https://doi.org/10.7717/peerj.8129/fig-2",
+      "year": null,
+      "matches": {},
+      "domain": true,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "Adaptive algorithms for problems involving black-box Lipschitz functions",
+      "url": "https://openalex.org/W1587715662",
+      "year": 2004,
+      "matches": {
+        "绕向": "winding number"
+      },
+      "domain": false,
+      "excerpt": "at a given point) for a Lipschitz function with a known Lipschitz constant. We consider queries that can",
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "DFLER: Drone Flight Log Entity Recognizer to support forensic investigation on drone device",
+      "url": "https://doi.org/10.1016/j.simpa.2022.100457",
+      "year": 2023,
+      "matches": {},
+      "domain": true,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "A Survey on Spectrum Management for Unmanned Aerial Vehicles (UAVs)",
+      "url": "https://doi.org/10.1109/access.2021.3138048",
+      "year": 2021,
+      "matches": {},
+      "domain": true,
+      "excerpt": "nature of UAV networks that require adaptive spectrum decisions and robust schemes that provide seamless and reliable services.",
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "Drone Flight Log Anomaly Severity Classification via Sentence Embedding",
+      "url": "https://doi.org/10.1109/icoabcd59879.2023.10390959",
+      "year": 2023,
+      "matches": {},
+      "domain": true,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "Uncertainty-Aware Trajectory Planning: Using Uncertainty Quantification and Propagation in Traversability Prediction of Planetary Rovers_supp1-3341289.pdf",
+      "url": "https://doi.org/10.1109/mra.2023.3341289/mm1",
+      "year": null,
+      "matches": {},
+      "domain": true,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "Winding Time Reduction in Robotized Filament Winding: Winding Trajectory Planning by Die Boundary Offsetting",
+      "url": "https://doi.org/10.1115/detc2005-85540",
+      "year": 2005,
+      "matches": {},
+      "domain": true,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "Research on trajectory planning of robot automatic winding",
+      "url": "https://doi.org/10.1117/12.2687089",
+      "year": 2023,
+      "matches": {},
+      "domain": true,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "Proving the existence of loops in robot trajectories",
+      "url": "https://doi.org/10.1177/0278364918808367",
+      "year": 2018,
+      "matches": {},
+      "domain": true,
+      "excerpt": "the existence of loops along the uncertain trajectory of a robot, based on proprioceptive measurements only, within a",
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "Monitoring Selective Logging in a Pine-Dominated Forest in Central Germany with Repeated Drone Flights Utilizing A Low Cost RTK Quadcopter",
+      "url": "https://doi.org/10.3390/drones4020011",
+      "year": 2020,
+      "matches": {},
+      "domain": true,
+      "excerpt": "There is no doubt that unmanned aerial systems (UAS) will play an increasing role in Earth observation in",
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "Fabrication of High-Quality Polymer Composite Frame by a New Method of Fiber Winding Process",
+      "url": "https://doi.org/10.3390/polym12051037",
+      "year": 2020,
+      "matches": {},
+      "domain": true,
+      "excerpt": "of accurate and optimum method of winding process that lead to preparation of uniform fiber arrangement in critical",
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "Trajectory optimization under uncertainty for autonomous vehicles",
+      "url": "https://doi.org/10.70675/2a7d2c9fz08c8z439fza245zb84ef5c3c479",
+      "year": null,
+      "matches": {},
+      "domain": true,
+      "excerpt": "Optimisation sous incertitude de trajectoires pour le véhicule autonome Des progrès significatifs ont été réalisés dans le domaine",
+      "basis": "标题与摘要",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "An adaptive sampling technique to correct large passivity violations",
+      "url": "https://openalex.org/W2142120557",
+      "year": 2008,
+      "matches": {
+        "补查": "adaptive sampling"
+      },
+      "domain": false,
+      "excerpt": "enforce passivity. This paper presents an adaptive sampling technique for passivity enforcement as a post-processing tool. This approach",
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "Severity-Oriented Multiclass Drone Flight Logs Anomaly Detection",
+      "url": "https://doi.org/10.1109/access.2024.3396926",
+      "year": 2024,
+      "matches": {},
+      "domain": true,
+      "excerpt": "The availability of log data recorded by computer-based systems such as operating system and network logs, makes it",
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "Adaptive winding pin and hooking capacity model for coreless filament winding",
+      "url": "https://doi.org/10.1177/07316844221094777",
+      "year": 2022,
+      "matches": {},
+      "domain": false,
+      "excerpt": "Coreless filament winding is a manufacturing process used for fiber-reinforced composites, resulting in high-performance lightweight lattice structures. Load",
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "Optimal design of winding transposition of power transformer using adaptive co-kriging surrogate model",
+      "url": "https://doi.org/10.1109/cefc.2016.7816137",
+      "year": 2016,
+      "matches": {},
+      "domain": false,
+      "excerpt": "An adaptive co-Kriging model is developed and in-corporated into heuristic optimization algorithm to be applied to optimal transposition",
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "Optimal Design of Winding Transposition of Power Transformer Using Adaptive Co-Kriging Surrogate Model",
+      "url": "https://doi.org/10.1109/tmag.2017.2659705",
+      "year": 2017,
+      "matches": {},
+      "domain": false,
+      "excerpt": "An adaptive co-Kriging surrogate model, which is numerically more efficient and accurate than a conventional co-Kriging model, is",
+      "basis": "标题与摘要",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "The winding number in functional analysis",
+      "url": "https://doi.org/10.1090/stml/076/07",
+      "year": 2015,
+      "matches": {
+        "绕向": "winding number"
+      },
+      "domain": false,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
+      "title": "Simulation Study on the Cutting Trajectory of Ball-End Tools Based on Winding Number",
+      "url": "https://doi.org/10.2139/ssrn.4775108",
+      "year": 2024,
+      "matches": {
+        "绕向": "Winding Number"
+      },
+      "domain": false,
+      "excerpt": "",
+      "basis": "仅标题",
+      "sources": [
+        "Crossref"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "source": "OpenAlex",
+      "query": "winding number Lipschitz",
+      "errors": [
+        429
+      ],
+      "status": "ok"
+    },
+    {
+      "source": "Crossref",
+      "query": "winding number Lipschitz",
+      "errors": [],
+      "status": "ok"
+    },
+    {
+      "source": "OpenAlex",
+      "query": "UAV selective retransmission",
+      "errors": [],
+      "status": "ok"
+    },
+    {
+      "source": "Crossref",
+      "query": "UAV selective retransmission",
+      "errors": [],
+      "status": "ok"
+    },
+    {
+      "source": "OpenAlex",
+      "query": "winding number robot trajectory",
+      "errors": [],
+      "status": "ok"
+    },
+    {
+      "source": "Crossref",
+      "query": "winding number robot trajectory",
+      "errors": [],
+      "status": "ok"
+    },
+    {
+      "source": "OpenAlex",
+      "query": "winding number adaptive sampling",
+      "errors": [
+        429
+      ],
+      "status": "ok"
+    },
+    {
+      "source": "Crossref",
+      "query": "winding number adaptive sampling",
+      "errors": [],
+      "status": "ok"
+    },
+    {
+      "source": "OpenAlex",
+      "query": "drone flight log retrieval",
+      "errors": [],
+      "status": "ok"
+    },
+    {
+      "source": "Crossref",
+      "query": "drone flight log retrieval",
+      "errors": [],
+      "status": "ok"
+    },
+    {
+      "source": "OpenAlex",
+      "query": "homotopy trajectory uncertainty",
+      "errors": [],
+      "status": "ok"
+    },
+    {
+      "source": "Crossref",
+      "query": "homotopy trajectory uncertainty",
+      "errors": [
+        429
+      ],
+      "status": "ok"
+    }
+  ],
+  "predictions": {
+    "B04": {
+      "category": "adaptive_winding",
+      "evidence": "Once all intervals are resolved the polygon gives the winding number."
+    },
+    "W18": {
+      "category": "multiple_targets",
+      "evidence": "Trajectories in a robot workspace use a vector of winding numbers around two obstacles to distinguish paths."
+    },
+    "R18": {
+      "category": "other",
+      "evidence": "Topological degree establishes loop existence for robot trajectories under bounded errors using proprioceptive data."
+    },
+    "E13": {
+      "category": "adaptive_winding",
+      "evidence": "The trajectory sampling rate is adapted using error ellipses and an uncertainty threshold."
+    },
+    "H12": {
+      "category": "adaptive_winding",
+      "evidence": "The objective is to reduce the number of path points while preserving homotopy relative to point obstacles."
+    },
+    "CN114095130B": {
+      "category": "other",
+      "evidence": "Ground station requests retransmission of missing UAV data packets and stops requesting when the buffer cannot supply them."
+    },
+    "CN112180955B": {
+      "category": "other",
+      "evidence": "Unresolved inspection points trigger a new inspection request and replanned flight to take another image."
+    },
+    "CN113112640A": {
+      "category": "other",
+      "evidence": "On startup, flight logs are passed to the onboard system and uploaded to a server through a streaming channel."
+    },
+    "CN120913292A": {
+      "category": "other",
+      "evidence": "Flight anomalies trigger retrieval of historical and real-time data for attribution of pilot error."
+    },
+    "CN111781954A": {
+      "category": "other",
+      "evidence": "Inspection routes are split into ordered subtasks according to waypoint counts and uploaded for execution."
+    }
+  }
+}
