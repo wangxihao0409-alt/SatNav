@@ -63,6 +63,7 @@ if __name__=="__main__":
     p=argparse.ArgumentParser()
     p.add_argument("--goal",default=DEFAULT)
     modes=p.add_mutually_exclusive_group()
+    modes.add_argument("--survey",action="store_true",help="Rebuild the Chinese review from the archived course results")
     modes.add_argument("--desk",action="store_true",help="Build an offline review page")
     p.add_argument("--papers",type=Path,help="Run directory containing ranked.json")
     p.add_argument("--claims",type=Path,help="Run directory containing patent-audit.json")
@@ -84,7 +85,13 @@ if __name__=="__main__":
         p.error("--download-model and --focus require --semantic")
     if (args.papers or args.claims) and not args.desk:
         p.error("--papers and --claims require --desk")
-    if args.desk:
+    if args.survey:
+        if __package__:
+            from . import survey
+        else:
+            import survey
+        survey.write()
+    elif args.desk:
         if __package__:
             from . import desk
         else:

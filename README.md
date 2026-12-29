@@ -1,6 +1,6 @@
 # SatNav 无人机视觉语言导航与整圈任务核验
 
-[Agent 使用指南](course/AGENT.md) · [V1 至 V7 过程档案](course/iterations/) · [语义排序](course/iterations/v6/20261228T164043Z-fa08f22a/review.md) · [离线复核页](course/iterations/v7/20261228T164305Z-3779eedc/review.html)
+[Agent 生成的相关进展综述](相关进展综述.md) · [Agent 使用指南](course/AGENT.md) · [V1 至 V7 过程档案](course/iterations/) · [语义排序](course/iterations/v6/20261228T164043Z-fa08f22a/review.md) · [离线复核页](course/iterations/v7/20261228T164305Z-3779eedc/review.html)
 
 [汇报 PPT](course/SatNav.pptx) · [课堂讲稿](course/defense.md) · [首版检索记录](course/evidence/review.md) · [测试明细](course/results/orbit.json) · [原项目说明](README-upstream.md)
 
