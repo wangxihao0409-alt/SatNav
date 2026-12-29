@@ -1,0 +1,72 @@
+[
+  {
+    "rank": 1,
+    "url": "https://doi.org/10.1109/icra.2019.8794300",
+    "title": "A Unified Closed-Loop Motion Planning Approach For An I-AUV In Cluttered Environment With Localization Uncertainty",
+    "category": "other",
+    "evidence": "in a cluttered environment with localization uncertainty."
+  },
+  {
+    "rank": 2,
+    "url": "https://doi.org/10.1109/iros61738.2026.11776354",
+    "title": "Symmetry-Breaking in Multi-Agent Navigation: Winding Number-Aware MPC with a Learned Topological Strategy",
+    "category": "other",
+    "evidence": "The learning-based Planner"
+  },
+  {
+    "rank": 3,
+    "url": "https://doi.org/10.1109/lwc.2026.3762316",
+    "title": "Energy-Calibrated Task-Oriented Communication for Cooperative Multi-UAV Edge Inference",
+    "category": "other",
+    "evidence": "observations."
+  },
+  {
+    "rank": 4,
+    "url": "https://doi.org/10.1109/pimrc59610.2024.10817360",
+    "title": "Selective Early Retransmissions Based on Channel Classification for UAV Control Link",
+    "category": "adaptive_winding",
+    "evidence": "Selective Early Retransmissions Based on Channel Classification for UAV Control Link."
+  },
+  {
+    "rank": 5,
+    "url": "https://doi.org/10.1145/3811318",
+    "title": "Neural Quadrature Rule and Autoregressive Adaptive Sampling",
+    "category": "adaptive_winding",
+    "evidence": "Neural Quadrature Rule and Autoregressive Adaptive Sampling."
+  },
+  {
+    "rank": 6,
+    "url": "https://doi.org/10.1007/978-4-431-56423-2_4",
+    "title": "Homotopy Route Generation Model for Robust Trajectory Planning",
+    "category": "other",
+    "evidence": "Homotopy Route Generation Model for Robust Trajectory Planning"
+  },
+  {
+    "rank": 7,
+    "url": "https://doi.org/10.1016/j.asr.2025.11.117",
+    "title": "Three-stage homotopy approach for asteroid landing desensitized trajectory optimization initialized via quadratic programming",
+    "category": "adaptive_winding",
+    "evidence": "Three-stage homotopy approach for asteroid landing desensitized trajectory optimization initialized via quadratic programming"
+  },
+  {
+    "rank": 8,
+    "url": "https://doi.org/10.1109/icra48891.2023.10160250",
+    "title": "Topological Trajectory Prediction with Homotopy Classes",
+    "category": "other",
+    "evidence": "of trajectories under consideration, we utilise homotopy classes to partition the space into countably many mathematically equivalent classes."
+  },
+  {
+    "rank": 9,
+    "url": "https://doi.org/10.1117/12.2685480",
+    "title": "UAV trajectory design based on retransmission",
+    "category": "adaptive_winding",
+    "evidence": "UAV trajectory design based on retransmission"
+  },
+  {
+    "rank": 10,
+    "url": "https://doi.org/10.2514/6.2010-7827",
+    "title": "A Second-Order Gradient Solver using a Homotopy Method for Space Trajectory Problems",
+    "category": "other",
+    "evidence": "A Second-Order Gradient Solver using a Homotopy Method for Space Trajectory Problems"
+  }
+]

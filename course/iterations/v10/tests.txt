@@ -1,0 +1,41 @@
+test_bad_times (course.test_course.Checks.test_bad_times) ... ok
+test_direction (course.test_course.Checks.test_direction) ... ok
+test_five_classes (course.test_course.Checks.test_five_classes) ... ok
+test_indistinguishable (course.test_course.Checks.test_indistinguishable) ... ok
+test_missing_segment (course.test_course.Checks.test_missing_segment) ... ok
+test_original_false_positive (course.test_course.Checks.test_original_false_positive) ... ok
+test_repair (course.test_course.Checks.test_repair) ... ok
+test_speed_violation (course.test_course.Checks.test_speed_violation) ... ok
+test_tags (course.test_course.Checks.test_tags) ... ok
+test_abstract_order (course.test_research.ResearchTests.test_abstract_order) ... ok
+test_empty_search (course.test_research.ResearchTests.test_empty_search) ... ok
+test_failed_request (course.test_research.ResearchTests.test_failed_request) ... ok
+test_false_match (course.test_research.ResearchTests.test_false_match) ... ok
+test_feedback (course.test_research.ResearchTests.test_feedback) ... ok
+test_missed_titles (course.test_research.ResearchTests.test_missed_titles) ... ok
+test_no_false_negative_claim (course.test_research.ResearchTests.test_no_false_negative_claim) ... ok
+test_no_overwrite (course.test_research.ResearchTests.test_no_overwrite) ... ok
+test_two_sources_one_work (course.test_research.ResearchTests.test_two_sources_one_work) ... ok
+test_abstract_excluded (course.test_evidence.Evidence.test_abstract_excluded) ... ok
+test_archived_metrics (course.test_evidence.Evidence.test_archived_metrics) ... ok
+test_bad_cache (course.test_evidence.Evidence.test_bad_cache) ... ok
+test_bad_link (course.test_evidence.Evidence.test_bad_link) ... ok
+test_fusion_tie (course.test_evidence.Evidence.test_fusion_tie) ... ok
+test_invalid_number (course.test_evidence.Evidence.test_invalid_number) ... ok
+test_retry_reuses_success (course.test_evidence.Evidence.test_retry_reuses_success) ... ok
+test_separate_claims (course.test_evidence.Evidence.test_separate_claims) ... ok
+test_alternative_queries (course.test_llm.TestScreening.test_alternative_queries) ... ok
+test_conflict_is_flagged_not_deleted (course.test_llm.TestScreening.test_conflict_is_flagged_not_deleted) ... ok
+test_discrete_shift (course.test_llm.TestScreening.test_discrete_shift) ... ok
+test_doi_merge_preserves_snippet (course.test_llm.TestScreening.test_doi_merge_preserves_snippet) ... ok
+test_empty_coverage_does_not_prove_novelty (course.test_llm.TestScreening.test_empty_coverage_does_not_prove_novelty) ... ok
+test_failed_generation_cannot_be_mistaken_for_rules (course.test_llm.TestScreening.test_failed_generation_cannot_be_mistaken_for_rules) ... ok
+test_hallucinated_evidence_rejected (course.test_llm.TestScreening.test_hallucinated_evidence_rejected) ... ok
+test_no_duplicate_reads_or_wrong_direction (course.test_llm.TestScreening.test_no_duplicate_reads_or_wrong_direction) ... ok
+test_out_of_domain_reference_without_seeds (course.test_llm.TestScreening.test_out_of_domain_reference_without_seeds) ... ok
+test_wrong_span_kept_and_retried (course.test_llm.TestScreening.test_wrong_span_kept_and_retried) ... ok
+
+----------------------------------------------------------------------
+Ran 36 tests in 1.595s
+
+OK

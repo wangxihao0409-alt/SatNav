@@ -1,0 +1,559 @@
+{
+  "queue": [
+    {
+      "previous": 58,
+      "seed": "R18",
+      "reason": "机器人回路存在性",
+      "url": "https://doi.org/10.1177/0278364918808367",
+      "title": "Proving the existence of loops in robot trajectories",
+      "priority": 0
+    },
+    {
+      "previous": 3,
+      "seed": null,
+      "reason": "回传或日志调取",
+      "url": "https://doi.org/10.1109/lwc.2026.3762316",
+      "title": "Energy-Calibrated Task-Oriented Communication for Cooperative Multi-UAV Edge Inference",
+      "priority": 1
+    },
+    {
+      "previous": 4,
+      "seed": null,
+      "reason": "回传或日志调取",
+      "url": "https://doi.org/10.1109/pimrc59610.2024.10817360",
+      "title": "Selective Early Retransmissions Based on Channel Classification for UAV Control Link",
+      "priority": 1
+    },
+    {
+      "previous": 5,
+      "seed": null,
+      "reason": "绕数与自适应取样或函数界同现",
+      "url": "https://doi.org/10.1145/3811318",
+      "title": "Neural Quadrature Rule and Autoregressive Adaptive Sampling",
+      "priority": 1
+    },
+    {
+      "previous": 9,
+      "seed": null,
+      "reason": "回传或日志调取",
+      "url": "https://doi.org/10.1117/12.2685480",
+      "title": "UAV trajectory design based on retransmission",
+      "priority": 1
+    },
+    {
+      "previous": 20,
+      "seed": null,
+      "reason": "绕数与自适应取样或函数界同现",
+      "url": "https://doi.org/10.5281/zenodo.25672120",
+      "title": "A sharp winding bound for free-centre Föppl–von Kármán cones",
+      "priority": 1
+    },
+    {
+      "previous": 21,
+      "seed": null,
+      "reason": "绕数与自适应取样或函数界同现",
+      "url": "https://openalex.org/W2272214232",
+      "title": "On Numerical Evaluation of the Winding Number of a Plane Vector Field",
+      "priority": 1
+    },
+    {
+      "previous": 51,
+      "seed": null,
+      "reason": "绕数与自适应取样或函数界同现",
+      "url": "https://openalex.org/W1587715662",
+      "title": "Adaptive algorithms for problems involving black-box Lipschitz functions",
+      "priority": 1
+    },
+    {
+      "previous": 1,
+      "seed": null,
+      "reason": "原始排序",
+      "url": "https://doi.org/10.1109/icra.2019.8794300",
+      "title": "A Unified Closed-Loop Motion Planning Approach For An I-AUV In Cluttered Environment With Localization Uncertainty",
+      "priority": 2
+    },
+    {
+      "previous": 2,
+      "seed": null,
+      "reason": "原始排序",
+      "url": "https://doi.org/10.1109/iros61738.2026.11776354",
+      "title": "Symmetry-Breaking in Multi-Agent Navigation: Winding Number-Aware MPC with a Learned Topological Strategy",
+      "priority": 2
+    },
+    {
+      "previous": 6,
+      "seed": null,
+      "reason": "原始排序",
+      "url": "https://doi.org/10.1007/978-4-431-56423-2_4",
+      "title": "Homotopy Route Generation Model for Robust Trajectory Planning",
+      "priority": 2
+    },
+    {
+      "previous": 7,
+      "seed": null,
+      "reason": "原始排序",
+      "url": "https://doi.org/10.1016/j.asr.2025.11.117",
+      "title": "Three-stage homotopy approach for asteroid landing desensitized trajectory optimization initialized via quadratic programming",
+      "priority": 2
+    },
+    {
+      "previous": 8,
+      "seed": null,
+      "reason": "原始排序",
+      "url": "https://doi.org/10.1109/icra48891.2023.10160250",
+      "title": "Topological Trajectory Prediction with Homotopy Classes",
+      "priority": 2
+    },
+    {
+      "previous": 10,
+      "seed": null,
+      "reason": "原始排序",
+      "url": "https://doi.org/10.2514/6.2010-7827",
+      "title": "A Second-Order Gradient Solver using a Homotopy Method for Space Trajectory Problems",
+      "priority": 2
+    },
+    {
+      "previous": 11,
+      "seed": null,
+      "reason": "原始排序",
+      "url": "https://doi.org/10.1017/9781108505468.010",
+      "title": "Angles, Logarithms, and the Winding Number",
+      "priority": 2
+    },
+    {
+      "previous": 12,
+      "seed": null,
+      "reason": "原始排序",
+      "url": "https://doi.org/10.1017/cbo9781139171632.009",
+      "title": "Angles, logarithms, and the winding number",
+      "priority": 2
+    },
+    {
+      "previous": 13,
+      "seed": null,
+      "reason": "原始排序",
+      "url": "https://doi.org/10.1061/9780784481523.243",
+      "title": "Strategic 4D Trajectory Deconfliction Considering Trajectory Uncertainty",
+      "priority": 2
+    },
+    {
+      "previous": 14,
+      "seed": null,
+      "reason": "原始排序",
+      "url": "https://doi.org/10.1090/stml/076/05",
+      "title": "Integrals and the winding number",
+      "priority": 2
+    },
+    {
+      "previous": 15,
+      "seed": null,
+      "reason": "原始排序",
+      "url": "https://doi.org/10.1103/physrevb.103.224208",
+      "title": "Real-space representation of the winding number for a one-dimensional chiral-symmetric topological insulator",
+      "priority": 2
+    },
+    {
+      "previous": 16,
+      "seed": null,
+      "reason": "原始排序",
+      "url": "https://doi.org/10.1109/dasc.2016.7777955",
+      "title": "Aircraft trajectory planning under wind uncertainties",
+      "priority": 2
+    },
+    {
+      "previous": 17,
+      "seed": null,
+      "reason": "原始排序",
+      "url": "https://doi.org/10.1109/dasc.2016.7778019",
+      "title": "Trajectory-based operations — Robust planning under trajectory uncertainty",
+      "priority": 2
+    },
+    {
+      "previous": 18,
+      "seed": null,
+      "reason": "原始排序",
+      "url": "https://doi.org/10.1109/lra.2026.3723318",
+      "title": "Homotopy-Aware Corridor Generation Without Predefined Reference Paths",
+      "priority": 2
+    },
+    {
+      "previous": 19,
+      "seed": null,
+      "reason": "原始排序",
+      "url": "https://doi.org/10.1109/tvcg.2026.3744785/mm1",
+      "title": "Error-Bounded Adaptive Generalized Winding Number Evaluation for B-Reps_supp1-3744785.pdf",
+      "priority": 2
+    },
+    {
+      "previous": 22,
+      "seed": null,
+      "reason": "原始排序",
+      "url": "https://doi.org/10.1016/j.camwa.2013.11.013",
+      "title": "Finding the number of roots of a polynomial in a plane region using the winding number",
+      "priority": 2
+    },
+    {
+      "previous": 23,
+      "seed": null,
+      "reason": "原始排序",
+      "url": "https://doi.org/10.1016/j.compscitech.2005.01.007",
+      "title": "Influence of winding speed and winding trajectory on tension in robotized filament winding of full section parts",
+      "priority": 2
+    },
+    {
+      "previous": 24,
+      "seed": null,
+      "reason": "原始排序",
+      "url": "https://doi.org/10.1016/s1474-6670(17)31565-3",
+      "title": "Vinnicombe's winding number condition is not transitive: Impacts for adaptive control",
+      "priority": 2
+    },
+    {
+      "previous": 25,
+      "seed": null,
+      "reason": "原始排序",
+      "url": "https://doi.org/10.1090/stml/076/03",
+      "title": "The winding number",
+      "priority": 2
+    },
+    {
+      "previous": 26,
+      "seed": null,
+      "reason": "原始排序",
+      "url": "https://doi.org/10.1093/imrn/rnae018",
+      "title": "Winding Number, Density of States, and Acceleration",
+      "priority": 2
+    },
+    {
+      "previous": 27,
+      "seed": null,
+      "reason": "原始排序",
+      "url": "https://doi.org/10.1109/icupc.1995.496944",
+      "title": "A performance analysis of selective-repeat ARQ with multicopy retransmission",
+      "priority": 2
+    },
+    {
+      "previous": 28,
+      "seed": null,
+      "reason": "原始排序",
+      "url": "https://doi.org/10.1109/tcom.1981.1095078",
+      "title": "Design Choices for Selective-Repeat Retransmission Protocols",
+      "priority": 2
+    },
+    {
+      "previous": 29,
+      "seed": null,
+      "reason": "原始排序",
+      "url": "https://doi.org/10.17918/00008173",
+      "title": "Homotopy method for optimal control of linear systems with parameter uncertainty",
+      "priority": 2
+    },
+    {
+      "previous": 30,
+      "seed": null,
+      "reason": "原始排序",
+      "url": "https://doi.org/10.2514/6.2024-85684",
+      "title": "Multi-Functional Autonomous Power Line Retrieval Drone with In-Flight Charging for Enhanced Emergency Response and Smart City Applications",
+      "priority": 2
+    },
+    {
+      "previous": 31,
+      "seed": null,
+      "reason": "原始排序",
+      "url": "https://doi.org/10.3390/ma14040847",
+      "title": "A Non-Geodesic Trajectory Design Method and Its Post-Processing for Robotic Filament Winding of Composite Tee Pipes",
+      "priority": 2
+    },
+    {
+      "previous": 32,
+      "seed": null,
+      "reason": "原始排序",
+      "url": "https://doi.org/10.1002/9783527678679.dg06867",
+      "title": "Linking number (L; topological winding number, α)",
+      "priority": 2
+    },
+    {
+      "previous": 33,
+      "seed": null,
+      "reason": "原始排序",
+      "url": "https://doi.org/10.1007/978-981-32-9941-2_91",
+      "title": "Trajectory Planning for Winding Process of Small-Sized Motor Stator Winding Robot",
+      "priority": 2
+    },
+    {
+      "previous": 34,
+      "seed": null,
+      "reason": "原始排序",
+      "url": "https://doi.org/10.1016/j.comcom.2023.03.019",
+      "title": "Reliable and energy-efficient UAV-assisted air-to-ground transmission: Design, modeling and analysis",
+      "priority": 2
+    },
+    {
+      "previous": 35,
+      "seed": null,
+      "reason": "原始排序",
+      "url": "https://doi.org/10.1016/j.iot.2025.101592",
+      "title": "A novel federated learning-based IDS for enhancing UAVs privacy and security",
+      "priority": 2
+    },
+    {
+      "previous": 36,
+      "seed": null,
+      "reason": "原始排序",
+      "url": "https://doi.org/10.1051/matecconf/202541710003",
+      "title": "Autonomous drone system with integrated vision-based control for marine buoy retrieval",
+      "priority": 2
+    },
+    {
+      "previous": 37,
+      "seed": null,
+      "reason": "原始排序",
+      "url": "https://doi.org/10.1088/1742-6596/2501/1/012044",
+      "title": "Motion and Trajectory Planning and Simulation of a High Frequency Transformer Winding Robot Pose",
+      "priority": 2
+    },
+    {
+      "previous": 38,
+      "seed": null,
+      "reason": "原始排序",
+      "url": "https://doi.org/10.1109/asiancomnet68615.2025.11579570",
+      "title": "Drone Flight Log Forensics with BERT-based Entity Recognition",
+      "priority": 2
+    },
+    {
+      "previous": 39,
+      "seed": null,
+      "reason": "原始排序",
+      "url": "https://doi.org/10.1109/comst.2018.2856587",
+      "title": "A Survey of Channel Modeling for UAV Communications",
+      "priority": 2
+    },
+    {
+      "previous": 40,
+      "seed": null,
+      "reason": "原始排序",
+      "url": "https://doi.org/10.1109/icc.2009.5198746",
+      "title": "Analysis of Selective Retransmission Techniques for Differentially Encoded Data",
+      "priority": 2
+    },
+    {
+      "previous": 41,
+      "seed": null,
+      "reason": "原始排序",
+      "url": "https://doi.org/10.1109/iccar.2018.8384640",
+      "title": "NURBS based trajectory generation for an industrial five axis needle winding robot",
+      "priority": 2
+    },
+    {
+      "previous": 42,
+      "seed": null,
+      "reason": "原始排序",
+      "url": "https://doi.org/10.1109/isac.2010.5671370",
+      "title": "Consideration of SCTP selective retransmission under the endpoints time non-synchronization",
+      "priority": 2
+    },
+    {
+      "previous": 43,
+      "seed": null,
+      "reason": "原始排序",
+      "url": "https://doi.org/10.1109/iscc.2009.5202239",
+      "title": "TFRC and RTT thresholds interdependence in a selective retransmission scheme",
+      "priority": 2
+    },
+    {
+      "previous": 44,
+      "seed": null,
+      "reason": "原始排序",
+      "url": "https://doi.org/10.1201/b15675-5",
+      "title": "Need for Adaptive Sampling",
+      "priority": 2
+    },
+    {
+      "previous": 45,
+      "seed": null,
+      "reason": "原始排序",
+      "url": "https://doi.org/10.14569/ijacsa.2026.0170202",
+      "title": "A Confidence-Aware Multi-Layer Framework for Drone Forensic Inference Using Heterogeneous Digital Evidence Sources and Flight Logs Analysis",
+      "priority": 2
+    },
+    {
+      "previous": 46,
+      "seed": null,
+      "reason": "原始排序",
+      "url": "https://doi.org/10.21203/rs.3.rs-9907110/v1",
+      "title": "A Metamorphic Artificial Age Score (AAS) Decision-Support Prototype for Flight-Log-Based Drone Propeller Health Monitoring",
+      "priority": 2
+    },
+    {
+      "previous": 47,
+      "seed": null,
+      "reason": "原始排序",
+      "url": "https://doi.org/10.3390/drones8060219",
+      "title": "Beyond Flight: Enhancing the Internet of Drones with Blockchain Technologies",
+      "priority": 2
+    },
+    {
+      "previous": 48,
+      "seed": null,
+      "reason": "原始排序",
+      "url": "https://doi.org/10.46254/in04.20240186",
+      "title": "Drone Forensics: Investigating the Challenges and Solutions in the Age of UAVs",
+      "priority": 2
+    },
+    {
+      "previous": 49,
+      "seed": null,
+      "reason": "原始排序",
+      "url": "https://doi.org/10.48550/arxiv.2610.15686",
+      "title": "**Winding number forces universal synchronisation**",
+      "priority": 2
+    },
+    {
+      "previous": 50,
+      "seed": null,
+      "reason": "原始排序",
+      "url": "https://doi.org/10.7717/peerj.8129/fig-2",
+      "title": "Figure 2: Drone flight protocols for the three drone approach tests.",
+      "priority": 2
+    },
+    {
+      "previous": 52,
+      "seed": null,
+      "reason": "原始排序",
+      "url": "https://doi.org/10.1016/j.simpa.2022.100457",
+      "title": "DFLER: Drone Flight Log Entity Recognizer to support forensic investigation on drone device",
+      "priority": 2
+    },
+    {
+      "previous": 53,
+      "seed": null,
+      "reason": "原始排序",
+      "url": "https://doi.org/10.1109/access.2021.3138048",
+      "title": "A Survey on Spectrum Management for Unmanned Aerial Vehicles (UAVs)",
+      "priority": 2
+    },
+    {
+      "previous": 54,
+      "seed": null,
+      "reason": "原始排序",
+      "url": "https://doi.org/10.1109/icoabcd59879.2023.10390959",
+      "title": "Drone Flight Log Anomaly Severity Classification via Sentence Embedding",
+      "priority": 2
+    },
+    {
+      "previous": 55,
+      "seed": null,
+      "reason": "原始排序",
+      "url": "https://doi.org/10.1109/mra.2023.3341289/mm1",
+      "title": "Uncertainty-Aware Trajectory Planning: Using Uncertainty Quantification and Propagation in Traversability Prediction of Planetary Rovers_supp1-3341289.pdf",
+      "priority": 2
+    },
+    {
+      "previous": 56,
+      "seed": null,
+      "reason": "原始排序",
+      "url": "https://doi.org/10.1115/detc2005-85540",
+      "title": "Winding Time Reduction in Robotized Filament Winding: Winding Trajectory Planning by Die Boundary Offsetting",
+      "priority": 2
+    },
+    {
+      "previous": 57,
+      "seed": null,
+      "reason": "原始排序",
+      "url": "https://doi.org/10.1117/12.2687089",
+      "title": "Research on trajectory planning of robot automatic winding",
+      "priority": 2
+    },
+    {
+      "previous": 59,
+      "seed": null,
+      "reason": "原始排序",
+      "url": "https://doi.org/10.3390/drones4020011",
+      "title": "Monitoring Selective Logging in a Pine-Dominated Forest in Central Germany with Repeated Drone Flights Utilizing A Low Cost RTK Quadcopter",
+      "priority": 2
+    },
+    {
+      "previous": 60,
+      "seed": null,
+      "reason": "原始排序",
+      "url": "https://doi.org/10.3390/polym12051037",
+      "title": "Fabrication of High-Quality Polymer Composite Frame by a New Method of Fiber Winding Process",
+      "priority": 2
+    },
+    {
+      "previous": 61,
+      "seed": null,
+      "reason": "原始排序",
+      "url": "https://doi.org/10.70675/2a7d2c9fz08c8z439fza245zb84ef5c3c479",
+      "title": "Trajectory optimization under uncertainty for autonomous vehicles",
+      "priority": 2
+    },
+    {
+      "previous": 62,
+      "seed": null,
+      "reason": "原始排序",
+      "url": "https://openalex.org/W2142120557",
+      "title": "An adaptive sampling technique to correct large passivity violations",
+      "priority": 2
+    },
+    {
+      "previous": 63,
+      "seed": null,
+      "reason": "原始排序",
+      "url": "https://doi.org/10.1109/access.2024.3396926",
+      "title": "Severity-Oriented Multiclass Drone Flight Logs Anomaly Detection",
+      "priority": 2
+    },
+    {
+      "previous": 64,
+      "seed": null,
+      "reason": "原始排序",
+      "url": "https://doi.org/10.1177/07316844221094777",
+      "title": "Adaptive winding pin and hooking capacity model for coreless filament winding",
+      "priority": 2
+    },
+    {
+      "previous": 65,
+      "seed": null,
+      "reason": "原始排序",
+      "url": "https://doi.org/10.1109/cefc.2016.7816137",
+      "title": "Optimal design of winding transposition of power transformer using adaptive co-kriging surrogate model",
+      "priority": 2
+    },
+    {
+      "previous": 66,
+      "seed": null,
+      "reason": "原始排序",
+      "url": "https://doi.org/10.1109/tmag.2017.2659705",
+      "title": "Optimal Design of Winding Transposition of Power Transformer Using Adaptive Co-Kriging Surrogate Model",
+      "priority": 2
+    },
+    {
+      "previous": 67,
+      "seed": null,
+      "reason": "原始排序",
+      "url": "https://doi.org/10.1090/stml/076/07",
+      "title": "The winding number in functional analysis",
+      "priority": 2
+    },
+    {
+      "previous": 68,
+      "seed": null,
+      "reason": "原始排序",
+      "url": "https://doi.org/10.2139/ssrn.4775108",
+      "title": "Simulation Study on the Cutting Trajectory of Ball-End Tools Based on Winding Number",
+      "priority": 2
+    }
+  ],
+  "disagree": [
+    "CN114095130B",
+    "CN120913292A",
+    "E13",
+    "H12"
+  ],
+  "unsupported": [
+    4,
+    7,
+    9
+  ]
+}
