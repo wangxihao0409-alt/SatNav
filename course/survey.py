@@ -1,7 +1,11 @@
-"""Build the course survey from the frozen V7 evidence and V4 controls."""
+"""Build the course survey and refresh the shared audit section from archived runs."""
 import csv
 import json
 from pathlib import Path
+if __package__:
+    from .findings import evidence
+else:
+    from findings import evidence
 
 ROOT = Path(__file__).resolve().parent.parent
 ARCHIVE = ROOT / "course/iterations"
@@ -26,6 +30,10 @@ def generate():
         "",
         "无人机接到“逆时针绕楼一圈后返回起点”的指令，飞过第一个拐角便原路折返，也能回到目标附近。"
         "要判断任务是否完成，需要同时回答两个问题。航迹是否按指定方向环绕了目标？如果中途丢失了定位记录，剩余证据还能否支持这一结论？",
+        "",
+        "## 本轮查新",
+        "",
+        evidence(),
         "",
         "## 1　从导航成功率到绕行核验",
         "",
@@ -91,15 +99,14 @@ def generate():
         f"在这批正例上，按需补读与固定补 4 点都确认了全部轨迹，按需策略少读了 {saving:.1%} 的位置记录。"
         "按需策略可能增加通信往返。实验尚未测量实际字节数和延迟，也无法用这批正例估算错误放行率。",
         "",
-        "## 5　检索范围与结论",
+        "## 5　早期检索范围（V4–V7）",
         "",
         f"本综述由 [SatNav Agent](course/agent.py) 根据[归档输入]({dataset.relative_to(ROOT).as_posix()})、"
         f"[核读笔记](course/checked.json)和实验结果生成。候选集包含 {len(papers)} 条论文记录和 {len(patents)} 件专利。"
         f"其中 {len(reviewed)} 篇论文有摘要核读笔记，{parsed} 件专利自动取得权项，其余自动请求失败，表中另列网页核读内容。"
         "论文候选来自 OpenAlex 与 Crossref，专利来自 Google Patents 及已知种子。未对所有候选进行全文或同族核查。",
         "",
-        "**结论**　现有证据支持进一步验证“由多参考点绕行判定的不确定性触发机载日志补读”这一组合。"
-        "下一步需要用反向、局部绕行和不规则缺测样本测量错误放行率，并检索相近的拓扑保真轨迹简化和主动查询方法。"
+        "**结论**　V8–V10 新增了直接的算法先例和反向缺测对照。不同版本的候选集可能重合，数量不相加。"
         "有限检索不能证明全球无人做过，也不能保证取得发明专利。",
         "",
         "在项目根目录运行 `python course/agent.py --survey` 可从相同快照重新生成本文件。",
@@ -111,3 +118,16 @@ def write():
     dest = ROOT / "相关进展综述.md"
     dest.write_text(generate(), encoding="utf8")
     print(dest.name)
+
+
+def sync():
+    report = ROOT / "report.md"
+    text = report.read_text(encoding="utf8")
+    begin,end="<!-- prior-art:start -->","<!-- prior-art:end -->"
+    if text.count(begin)!=1 or text.count(end)!=1 or text.index(begin)>text.index(end):
+        raise ValueError("Check prior-art section markers")
+    body=text.split(begin)[0]+begin+"\n"+evidence()+"\n"+end+text.split(end)[1]
+    write()
+    for path in (report,ROOT/"README.md"):
+        path.write_text(body,encoding="utf8")
+        print(path.name)

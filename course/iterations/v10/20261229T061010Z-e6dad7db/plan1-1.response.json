@@ -1,0 +1,13 @@
+{
+  "content": "{\n  \"geometry\": \"winding number Lipschitz\",\n  \"telemetry\": \"UAV selective retransmission\",\n  \"combined\": \"winding number robot trajectory\"\n}",
+  "model": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+  "finish": "stop",
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 197,
+    "total_tokens": 240,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

@@ -68,6 +68,7 @@ if __name__=="__main__":
     p.add_argument("--download-llm",action="store_true",help="Install pinned Windows x64 llama.cpp and Qwen if absent")
     p.add_argument("--search-live",action="store_true",help="Run model-generated queries on Crossref and OpenAlex")
     modes.add_argument("--survey",action="store_true",help="Rebuild the Chinese review from the archived course results")
+    modes.add_argument("--sync-docs",action="store_true",help="Refresh shared results in report, homepage and survey")
     modes.add_argument("--desk",action="store_true",help="Build an offline review page")
     p.add_argument("--papers",type=Path,help="Run directory containing ranked.json")
     p.add_argument("--claims",type=Path,help="Run directory containing patent-audit.json")
@@ -103,12 +104,15 @@ if __name__=="__main__":
         else:
             import llm_agent
         llm_agent.run(args.out,args.download_llm,args.search_live)
-    elif args.survey:
+    elif args.survey or args.sync_docs:
         if __package__:
             from . import survey
         else:
             import survey
-        survey.write()
+        if args.sync_docs:
+            survey.sync()
+        else:
+            survey.write()
     elif args.desk:
         if __package__:
             from . import desk

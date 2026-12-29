@@ -1,0 +1,13 @@
+{
+  "content": "{\n  \"geometry\": \"winding number adaptive sampling\",\n  \"telemetry\": \"drone flight log retrieval\",\n  \"combined\": \"homotopy trajectory uncertainty\"\n}",
+  "model": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+  "finish": "stop",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 291,
+    "total_tokens": 332,
+    "prompt_tokens_details": {
+      "cached_tokens": 124
+    }
+  }
+}

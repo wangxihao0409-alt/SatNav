@@ -1,5 +1,25 @@
 # SatNav 相关工作检索助手
 
+## V10 大模型与反证复核
+
+[关键反证及误判](iterations/v10/20261229T060956Z-33dd618d/crosscheck.md) · [联网检索记录](iterations/v9/20261229T060552Z-c03d101b/review.md) · [离线实测](iterations/v10/20261229T061010Z-e6dad7db/review.md)
+
+Windows x64 上在仓库根目录使用 Python 3.10+。安装 requests 后双击 Search-SatNav.cmd 选 7，已有缓存且不联网可选 8。也可直接执行下列命令。
+
+```powershell
+python -m pip install requests
+python -X utf8 course/agent.py --llm --download-llm --search-live
+python -X utf8 course/agent.py --llm
+python -X utf8 course/agent.py --audit-llm course/iterations/v9/20261229T060552Z-c03d101b
+```
+
+- 第一条模型命令从 [Qwen](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF) 和 [llama.cpp](https://github.com/ggml-org/llama.cpp/releases/tag/b13792) 下载约 1.2 GB 到 output/llm，核对 [SHA-256](local_llm.py)。推理用本机 CPU，临时服务仅监听 127.0.0.1，结束后关闭。模型文件不进 Git。联网时向 OpenAlex 和 Crossref 发送英文查询。专利检索另选 4。
+- 第二条模型命令仅分析 10 条核读笔记并规划检索，不会请求在线资料。最后一条只重放已有资料，不依赖本地模型。模型初始化失败会留下 failure.json 并停止。没有检索结果时须检查 audit.json 中各次请求状态。
+- V9 起，模型从 [分主题检索词](screening.py) 中选取几何、遥测和交叉领域查询。根据首轮结果改用不同词，按 URL 去重。规则排序后模型初筛前十条标题与可用片段。模型用句子编号选择证据，证据摘取准确不等于分类准确。V10 对全表另做跨领域筛查，并列出重点误判。点击原文逐项核实。
+- 每次运行在 course/iterations/runs 新建目录。保留 session.json、source、提示和响应、请求记录、audit.json、review.md、crosscheck.md 等适用文件。旧记录只读。先看 crosscheck.md，再看 review.md。重放只生成复核表和机器可读结果。
+- 查新对象为当前 SatNav 扩展。更改方案时同时调整 [技术描述](llm_agent.py)、检索词、[核读资料](prior_art.json)、人工标注及复核规则。人工资料与模型输出分开，不能直接把模型主类写为原文结论。
+- 更新课程材料时，在 [findings.py](findings.py) 指定已审阅快照并核对文字，执行 `python course/agent.py --sync-docs`。该命令仅替换 report.md 的标记区，随后以报告覆盖 README.md，并重建相关进展综述.md。先编辑报告正文，勿单独编辑首页。只生成综述可用 `--survey`。用 `git diff` 检查后再提交。
+
 **最快体验**　下载并解压项目，双击 Search-SatNav.cmd 选 6，或用浏览器打开 [review.html](iterations/v7/20261228T164305Z-3779eedc/review.html)。GitHub 文件页只能查看源码。页面完全离线，链接在点击后打开原文。筛选“回路核验”可查看机器人回路验证的近似工作。笔记保存在当前页面，关闭前请导出 JSON。导入不会替换已有记录。
 
 ## V5 至 V7 复现实验
