@@ -43,7 +43,13 @@ def item(title,url,body,year=None):
     raw=title+" "+body
     matches={k:m[0] for k,(pattern,_) in FEATURES.items() if (m:=re.search(pattern,raw,re.I))}
     related=bool(re.search(DOMAIN,raw,re.I)) and not re.search(UNRELATED,title,re.I)
+    # Retain one short context window for manual verification, not a full abstract.
+    words = body.split()
+    pos = next((i for i,w in enumerate(words) if re.search(
+        r"winding|lipschitz|homotop|retransmi|retriev|adaptive|uncertain",w,re.I)),0)
+    start = max(0,pos-6)
     return dict(title=title,url=url,year=year,matches=matches,domain=related,
+                excerpt=" ".join(words[start:start+18]),
                 basis="标题与摘要" if body else "仅标题",sources=[])
 
 
@@ -94,6 +100,9 @@ def merge(records,row,source):
     current["matches"].update(row["matches"])
     if row["basis"]=="标题与摘要":
         current["basis"]=row["basis"]
+        if not current.get("excerpt"):
+            current["excerpt"]=row.get("excerpt","")
+    current["domain"] |= row["domain"]
     if source not in current["sources"]:
         current["sources"].append(source)
 
