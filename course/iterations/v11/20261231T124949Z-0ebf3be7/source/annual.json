@@ -1,0 +1,74 @@
+[
+  {
+    "id": "2601.03707",
+    "v1": "2026-01-07",
+    "title": "AirNav: A Large-Scale UAV Vision-and-Language Navigation Dataset with Natural and Diverse Instructions",
+    "author": "Hengxing Cai",
+    "method": "AirNav",
+    "note": "AirNav benchmarks diverse natural instructions based on urban aerial data. Supervised training is followed by reinforcement fine-tuning."
+  },
+  {
+    "id": "2604.17190",
+    "v1": "2026-04-19",
+    "title": "LookasideVLN: Direction-Aware Aerial Vision-and-Language Navigation",
+    "author": "Yuwei Ning",
+    "method": "LookasideVLN",
+    "note": "A landmark graph captures relative directions in the current drone frame. Prior experience guides route planning."
+  },
+  {
+    "id": "2609.08442",
+    "v1": "2026-09-08",
+    "title": "AirAnchor: Bridging Local and Global Spatial Information for Zero-Shot Aerial Vision-and-Language Navigation",
+    "author": "Shanwei Fan",
+    "method": "AirAnchor",
+    "note": "Objects in the current view are linked to persistent global spatial memory through spatial anchors."
+  },
+  {
+    "id": "2609.31507",
+    "v1": "2026-09-25",
+    "title": "SatNav: A Scalable Benchmark for Long-Horizon UAV Vision-Language Navigation from Satellite Imagery",
+    "author": "Jiajun Jiang",
+    "method": "SatNav",
+    "note": "Satellite crops enable city-scale instructions including loops, landmarks and routes. Overlapping context helps retain prior progress."
+  },
+  {
+    "id": "2610.30609",
+    "v1": "2026-10-22",
+    "title": "KinoUAV: A Benchmark for Safe and Stable UAV Vision-Language Navigation with Kinodynamic Modeling",
+    "author": "Chenyao Yang",
+    "method": "KinoUAV",
+    "note": "Constrained trajectories and directional free-space distances support safer actions with fewer collisions."
+  },
+  {
+    "id": "2611.24247",
+    "v1": "2026-11-18",
+    "title": "Allocentric Memory, Egocentric Acting: A Dual-Frame VLA for Urban Aerial Navigation",
+    "author": "Haotian Xu",
+    "method": "CityNav-VLA",
+    "note": "A persistent north-up map connects changing views. A controller translates a stable map target to body-frame motion."
+  },
+  {
+    "id": "2612.01211",
+    "v1": "2026-12-01",
+    "title": "FaB-Fly: Foresight and Backtracking for Aerial Vision-and-Language Navigation",
+    "author": "Masanari Oi",
+    "method": "FaB-Fly",
+    "note": "Predicted flight videos help compare landmark candidates. Mismatched observations trigger backtracking to a previous decision point."
+  },
+  {
+    "id": "2612.12981",
+    "v1": "2026-12-08",
+    "title": "AeroWAM: Progress-Aware World Action Model for Long-Horizon Aerial Vision-Language Navigation",
+    "author": "Yucong Wang",
+    "method": "AeroWAM",
+    "note": "Temporal visual memory informs a joint prediction of actions, future states and sub-instruction termination."
+  },
+  {
+    "id": "2612.46016",
+    "v1": "2026-12-29",
+    "title": "Patch2Fly: Aligning Visual Tokens with Action Space for Aerial Vision-Language Navigation",
+    "author": "Yuqi Hu",
+    "method": "Patch2Fly",
+    "note": "Image patches represent candidate actions. Progress and clearance maps plus arrival probability guide motion."
+  }
+]
