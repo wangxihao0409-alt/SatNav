@@ -89,14 +89,19 @@ def cues(record):
 
 
 def classify(client,folder,record):
+    options=cues(record)
+    if not options:
+        return "待复核"
+    if len(options)==1:
+        return TOPICS[next(iter(options))]
     prompt=("Classify the contribution by the main research question, not the field. "
             "Example: Urban city data -> benchmark. Collision risk -> motion. "
             "Landmark memory -> spatial. Subtask termination -> progress. "
             "Title: "+record["title"]+"\nNote: "+record["note"]+
-            "\nSelect one topic from benchmark, spatial, progress, motion.")
+            "\nChoose one topic supported by the matched evidence: "+json.dumps(options))
     try:
         result=llm_agent.infer(client,folder,"paper-"+record["id"].replace(".","-"),prompt,
-                               dict(topic=list(TOPICS)),lambda a:a["topic"] in TOPICS)
+                               dict(topic=list(options)),lambda a:a["topic"] in options)
         key=result["topic"]
         return TOPICS[key]
     except ValueError:
@@ -127,13 +132,13 @@ def run(out,online=False,model=False,download=False,limit=8,focus=None):
             "failed":"在线请求失败，仅列出本地核读材料，详见 search.json"}[event["status"]]
     lines=["# 无人机视觉语言导航近期论文筛选","",
            f"arXiv v1 日期范围为 {since(end)} 至 {end}（UTC）。{status}。本地 {len(base)} 条，按编号合并后 {len(rows)} 条。",
-           "仅对入围记录做主题分类。本地输入为核读笔记，新候选使用摘要开头。模型标签供复核，未核读候选不自动写入综述。","",
-           "| 首次提交 | 题名 | 来源 | 模型初筛 | 题名及笔记线索 | 复核 |","|---|---|---|---|---|---|"]
+           "本地输入为核读笔记，新候选使用摘要开头。开启分类后，单主题按关键词归类，多主题由 Qwen 在有依据的选项中选择，缺少线索则待核。候选不自动写入综述。","",
+           "| 首次提交 | 题名 | 来源 | 初筛 | 题名及笔记线索 | 判定方式 |","|---|---|---|---|---|---|"]
     for r in rows:
         source="核读集" if r in base else "在线候选"
         evidence={TOPICS[k]:v for k,v in cues(r).items()}
         label=tags.get(r['id'],'未调用')
-        check=("待核" if label not in evidence else "有词面依据") if label!="未调用" else "未判断"
+        check=("待核" if label not in evidence else ("关键词" if len(evidence)==1 else "Qwen")) if model else "未判断"
         hints="、".join(f"{k}（{v}）" for k,v in evidence.items())
         lines.append(f"| {r['v1']} | [{research.safe(r['title'])}](https://arxiv.org/abs/{r['id']}) "
                      f"| {source} | {label} | {hints} | {check} |")

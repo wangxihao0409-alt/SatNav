@@ -30,6 +30,12 @@ class RecentPapers(unittest.TestCase):
             self.assertEqual(request.call_args.kwargs["params"]["max_results"],30)
             self.assertEqual(hits,[])
 
+    def test_evidence_before_model(self):
+        with patch.object(annual.llm_agent,"infer") as model:
+            self.assertEqual(annual.classify(None,None,dict(title="Aerial navigation",note="")),"待复核")
+            self.assertEqual(annual.classify(None,None,dict(title="A spatial memory",note="")),"空间与方向")
+            model.assert_not_called()
+
     def test_bibliography(self):
         records=annual.papers()
         self.assertEqual(len(records),11)
