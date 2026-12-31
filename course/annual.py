@@ -79,15 +79,26 @@ def fetch(end,limit,focus):
                        http=getattr(getattr(exc,"response",None),"status_code",None))
 
 
+def cues(record):
+    patterns={"benchmark":r"\b(?:dataset|benchmark\w*|paired trajectories|tasks)\b",
+              "spatial":r"\b(?:spatial|direction\w*|landmarks?|map|north-up|viewpoint)\b",
+              "progress":r"\b(?:backtrack\w*|termination|completion|evidence acquisition|progress|arrival)\b",
+              "motion":r"\b(?:kinodynamic|clearance|collisions?|risk|action space|avoidance)\b"}
+    words=record["title"]+" "+record["note"]
+    return {k:match[0] for k,p in patterns.items() if (match:=re.search(p,words,re.I))}
+
+
 def classify(client,folder,record):
-    prompt=("Pick the main contribution of the paper. benchmark: large dataset or tasks. "
-            "spatial: landmarks, direction or map memory. progress: stopping, progress tracking or backtracking. "
-            "motion: physical constraints and collision avoidance. "
-            "Use only the supplied data. Title: "+record["title"]+"\nNote: "+record["note"])
+    prompt=("Classify the contribution by the main research question, not the field. "
+            "Example: Urban city data -> benchmark. Collision risk -> motion. "
+            "Landmark memory -> spatial. Subtask termination -> progress. "
+            "Title: "+record["title"]+"\nNote: "+record["note"]+
+            "\nSelect one topic from benchmark, spatial, progress, motion.")
     try:
         result=llm_agent.infer(client,folder,"paper-"+record["id"].replace(".","-"),prompt,
                                dict(topic=list(TOPICS)),lambda a:a["topic"] in TOPICS)
-        return TOPICS[result["topic"]]
+        key=result["topic"]
+        return TOPICS[key]
     except ValueError:
         return "待复核"
 
@@ -117,11 +128,15 @@ def run(out,online=False,model=False,download=False,limit=8,focus=None):
     lines=["# 无人机视觉语言导航近期论文筛选","",
            f"arXiv v1 日期范围为 {since(end)} 至 {end}（UTC）。{status}。本地 {len(base)} 条，按编号合并后 {len(rows)} 条。",
            "仅对入围记录做主题分类。本地输入为核读笔记，新候选使用摘要开头。模型标签供复核，未核读候选不自动写入综述。","",
-           "| 首次提交 | 题名 | 来源 | 模型初筛 |","|---|---|---|---|"]
+           "| 首次提交 | 题名 | 来源 | 模型初筛 | 题名及笔记线索 | 复核 |","|---|---|---|---|---|---|"]
     for r in rows:
         source="核读集" if r in base else "在线候选"
+        evidence={TOPICS[k]:v for k,v in cues(r).items()}
+        label=tags.get(r['id'],'未调用')
+        check=("待核" if label not in evidence else "有词面依据") if label!="未调用" else "未判断"
+        hints="、".join(f"{k}（{v}）" for k,v in evidence.items())
         lines.append(f"| {r['v1']} | [{research.safe(r['title'])}](https://arxiv.org/abs/{r['id']}) "
-                     f"| {source} | {tags.get(r['id'],'未调用')} |")
+                     f"| {source} | {label} | {hints} | {check} |")
     (folder/"review.md").write_text("\n".join(lines)+"\n",encoding="utf8")
     print(lines[2])
     return folder

@@ -64,6 +64,22 @@
     "note": "Temporal visual memory informs a joint prediction of actions, future states and sub-instruction termination."
   },
   {
+    "id": "2612.22279",
+    "v1": "2026-12-14",
+    "title": "Bridging the Reachability-Completion Gap in Active UAV Vision-Language Navigation: A Benchmark and Framework",
+    "author": "Lin Zhao",
+    "method": "AirInspect",
+    "note": "AirInspect separates navigation success from visual evidence acquisition. ActUAV combines navigation and viewpoint refinement for inspection."
+  },
+  {
+    "id": "2612.32189",
+    "v1": "2026-12-19",
+    "title": "TriNav-UAV: Benchmarking Task-Dependent Behavior in Aerial Vision-Language Navigation",
+    "author": "Jie Qiu",
+    "method": "TriNav-UAV",
+    "note": "Paired trajectories in the same scene and initial pose compare task-dependent behavior across object and route instructions."
+  },
+  {
     "id": "2612.46016",
     "v1": "2026-12-29",
     "title": "Patch2Fly: Aligning Visual Tokens with Action Space for Aerial Vision-Language Navigation",
