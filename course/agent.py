@@ -63,10 +63,10 @@ if __name__=="__main__":
     p=argparse.ArgumentParser()
     p.add_argument("--goal",default=DEFAULT)
     modes=p.add_mutually_exclusive_group()
-    modes.add_argument("--llm",action="store_true",help="Use real local Qwen generation for evidence screening")
+    modes.add_argument("--llm",action="store_true",help="Classify recent papers with local Qwen")
     modes.add_argument("--audit-llm",type=Path,help="Cross-check an archived V9 or later local model run")
     p.add_argument("--download-llm",action="store_true",help="Install pinned Windows x64 llama.cpp and Qwen if absent")
-    p.add_argument("--search-live",action="store_true",help="Run model-generated queries on Crossref and OpenAlex")
+    p.add_argument("--search-live",action="store_true",help="Include recent arXiv candidates for Qwen screening")
     modes.add_argument("--survey",action="store_true",help="Rebuild the Chinese review from the archived course results")
     modes.add_argument("--sync-docs",action="store_true",help="Refresh shared results in report, homepage and survey")
     modes.add_argument("--desk",action="store_true",help="Build an offline review page")
@@ -79,7 +79,7 @@ if __name__=="__main__":
     modes.add_argument("--retry-patents",type=Path,help="Only retry failed patent requests from a saved run")
     p.add_argument("--patent-query",help="Optional custom patent query")
     p.add_argument("--patent-limit",type=int,default=2,choices=range(1,6))
-    modes.add_argument("--online",action="store_true",help="Query OpenAlex and Crossref")
+    modes.add_argument("--online",action="store_true",help="Search the last 12 months of arXiv UAV VLN")
     modes.add_argument("--replay",type=Path,help="Re-screen a V3/V4 run directory without sending requests")
     p.add_argument("--out",type=Path,default=Path("course/iterations/runs"))
     p.add_argument("--limit",type=int,default=8)
@@ -98,12 +98,6 @@ if __name__=="__main__":
         else:
             import crosscheck
         crosscheck.replay(args.audit_llm,args.out)
-    elif args.llm:
-        if __package__:
-            from . import llm_agent
-        else:
-            import llm_agent
-        llm_agent.run(args.out,args.download_llm,args.search_live)
     elif args.survey or args.sync_docs:
         if __package__:
             from . import survey
@@ -134,4 +128,9 @@ if __name__=="__main__":
     elif args.replay:
         replay(args.replay,args.out)
     else:
-        run(args.goal,args.online,args.out,args.limit)
+        if __package__:
+            from . import annual
+        else:
+            import annual
+        annual.run(args.out,args.online or args.search_live,args.llm,args.download_llm,
+                   args.limit,args.goal if args.goal!=DEFAULT else None)
