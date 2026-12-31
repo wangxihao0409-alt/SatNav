@@ -1,0 +1,13 @@
+{
+  "content": "{\"topic\": \"benchmark\"}",
+  "model": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+  "finish": "stop",
+  "usage": {
+    "completion_tokens": 7,
+    "prompt_tokens": 156,
+    "total_tokens": 163,
+    "prompt_tokens_details": {
+      "cached_tokens": 79
+    }
+  }
+}

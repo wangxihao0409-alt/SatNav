@@ -1,0 +1,13 @@
+{
+  "content": "{\"topic\": \"motion\"}",
+  "model": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+  "finish": "stop",
+  "usage": {
+    "completion_tokens": 7,
+    "prompt_tokens": 142,
+    "total_tokens": 149,
+    "prompt_tokens_details": {
+      "cached_tokens": 79
+    }
+  }
+}
