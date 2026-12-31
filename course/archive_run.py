@@ -20,11 +20,15 @@ def start(base, config):
     out.mkdir(parents=True, exist_ok=False)
     source = out / "source"
     source.mkdir()
-    for name in ("agent.py","archive_run.py","research.py","sources.json",
+    names = ("agent.py","archive_run.py","research.py","sources.json",
                  "patents.json","requirements.txt","test_research.py","patent_search.py",
                  "semantic.py","requirements-semantic.txt","test_evidence.py","benchmark.json",
                  "desk.py","desk.html","checked.json","survey.py","llm_agent.py","local_llm.py",
-                 "prior_art.json","test_llm.py","prior_compare.py","screening.py","findings.py","crosscheck.py"):
+                 "prior_art.json","test_llm.py","prior_compare.py","screening.py","findings.py","crosscheck.py")
+    if config.get("mode")=="recent":
+        names=("agent.py","annual.py","annual.json","archive_run.py","research.py","llm_agent.py",
+               "local_llm.py","screening.py","crosscheck.py","requirements.txt","test_annual.py")
+    for name in names:
         if (ROOT/name).is_file():
             shutil.copyfile(ROOT/name, source/name)
     git = {}

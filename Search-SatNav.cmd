@@ -1,14 +1,14 @@
 @echo off
 setlocal
 cd /d "%~dp0"
-echo 1. Online paper search - Crossref and OpenAlex
-echo 2. Offline V3 literature replay
-echo 3. Background literature and patent notes
-echo 4. Search patents and inspect claims
-echo 5. CPU semantic ranking - downloads MiniLM on first use
-echo 6. Open interactive evidence desk - no installation needed
-echo 7. Local Qwen with live paper search - first run downloads about 1.2 GB
-echo 8. Local Qwen only - requires cached model and runtime
+echo 1. Recent UAV papers - arXiv - last 12 months
+echo 2. [Archive mode] Offline V3 literature replay
+echo 3. Recent papers - local reviewed collection
+echo 4. [Archive mode] Search patents and inspect claims
+echo 5. [Archive mode] CPU semantic ranking - downloads MiniLM on first use
+echo 6. [Archive mode] Open interactive evidence desk - no installation needed
+echo 7. Recent papers with local Qwen - first run downloads about 1.2 GB
+echo 8. Recent local papers with Qwen - requires cached model and runtime
 choice /c 12345678 /n /m "Select 1-8: "
 set "MODE=%ERRORLEVEL%"
 if "%MODE%"=="6" (

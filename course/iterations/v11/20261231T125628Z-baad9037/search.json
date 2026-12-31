@@ -1,0 +1,56 @@
+{
+  "event": {
+    "query": "(abs:UAV OR abs:aerial OR abs:drone) AND (abs:\"vision-language navigation\" OR abs:\"vision-and-language navigation\" OR abs:VLN) AND submittedDate:[202601010000 TO 202612312359]",
+    "status": "ok"
+  },
+  "hits": [
+    {
+      "id": "2612.12981",
+      "v1": "2026-12-08",
+      "title": "AeroWAM: Progress-Aware World Action Model for Long-Horizon Aerial Vision-Language Navigation",
+      "note": "Aerial vision-language navigation opens new opportunities for greater UAV autonomy. However, existing methods focus largely on short-horizon instructions in open spaces and perform"
+    },
+    {
+      "id": "2612.16456",
+      "v1": "2026-12-10",
+      "title": "Adaptive Fast-Slow UAV Navigation with Scene Complexity Awareness",
+      "note": "Recent Unmanned Aerial Vehicle (UAV) Vision-Language Navigation (VLN) methods increasingly rely on complex Vision-Language Model (VLM) reasoning pipelines to improve navigation reliability. However,"
+    },
+    {
+      "id": "2612.17877",
+      "v1": "2026-12-11",
+      "title": "ViewFly: Semantic Viewpoint Goal Planning for Zero-Shot Aerial Vision-and-Language Navigation",
+      "note": "Zero-shot aerial vision-and-language navigation (AVLN) asks a UAV to follow free-form instructions in unseen scenes. Recent methods use vision-language models (VLMs) to locate"
+    },
+    {
+      "id": "2612.20084",
+      "v1": "2026-12-12",
+      "title": "IndoorUAV-v2: Benchmarking Indoor Vision-Language UAV Navigation at Larger Scale and Higher Fidelity",
+      "note": "Enabling UAVs to follow natural-language instructions and navigate safely through complex indoor environments remains a challenge. Although IndoorUAV provides an initial benchmark for"
+    },
+    {
+      "id": "2612.22279",
+      "v1": "2026-12-14",
+      "title": "Bridging the Reachability-Completion Gap in Active UAV Vision-Language Navigation: A Benchmark and Framework",
+      "note": "Vision-Language Navigation (VLN) is progressing toward instruction-driven UAV agents for autonomous inspection. Prevailing benchmarks focus on destination arrival, neglecting whether agents acquire task-valid"
+    },
+    {
+      "id": "2612.30655",
+      "v1": "2026-12-18",
+      "title": "AeroDive: Skydive as a Zero-Shot Pilot for Aerial Vision-Language Navigation",
+      "note": "In aerial vision-language navigation, a landmark that distinguishes a target may leave the camera's field of view before the target's finer details become"
+    },
+    {
+      "id": "2612.32189",
+      "v1": "2026-12-19",
+      "title": "TriNav-UAV: Benchmarking Task-Dependent Behavior in Aerial Vision-Language Navigation",
+      "note": "Indoor aerial Vision-and-Language Navigation (Aerial VLN) is a fundamental capability for autonomous drones operating in complex 3D environments. It encompasses three distinct tasks:"
+    },
+    {
+      "id": "2612.36200",
+      "v1": "2026-12-22",
+      "title": "SkyWard: Learning Visual Lookahead Risk When Local Geometry Fails in UAV-VLN",
+      "note": "Explicit local 3D geometry helps aerial vision-language models judge nearby obstacle clearance, yet training with reliable local cues can reduce the risk predictor's"
+    }
+  ]
+}
